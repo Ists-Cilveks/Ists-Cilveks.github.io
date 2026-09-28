@@ -23,6 +23,10 @@
       .unnatural-container {
         font-size: 130%;
       }
+      .unnatural-free-container {
+        border: 2px inset;
+        padding: 0.1em;
+      }
     </style>
   </head>
   <body class="main-content">
@@ -54,6 +58,15 @@
       <span class="output unnatural-container" id="out2"></span>
       =
       <span class="output unnatural-container" id="out3"></span>
+    </p>
+
+    <div class="hr"></div>
+
+    <p>
+      <!-- <textarea style="width: 100%; max-width: 100%;" name="in-free" id="in-free">43</textarea> -->
+      <div class="unnatural-free-container" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()">43</div>
+      <span style="margin-right: 1em;">Result:</span>
+      <span class="output unnatural-container" id="out-free"></span>
     </p>
     
     <script src="unnatural.js"></script>
@@ -92,11 +105,34 @@
 
       let elements = ["in1", "in2", "out0", "out1", "out2", "out3"].map((a)=>document.getElementById(a))
       let myCalcContainer = new CalcContainer(...elements)
-      myCalcContainer.update()
 
-      Unnatural.addOnFontLoadListener(function(){
-        myCalcContainer.update()
-      })
+      class FreeCalcContainer {
+        constructor(input, output) {
+          this.input = input
+          this.output = output
+          this.update()
+        }
+
+        readInputs() {
+          this.inputHTML = this.input.innerHTML
+          // console.log(this.inputHTML);
+          
+        }
+
+        
+
+        update() {
+          Unnatural.replaceDigits(this.input)
+          this.readInputs()
+          // this.res = phi**(Math.log(this.v1)*Math.log(this.v2)/logphi/logphi)
+          // this.output0.innerHTML = this.res
+          // Unnatural.writeUnnaturalToOutput(this.output1, this.v1)
+          // Unnatural.writeUnnaturalToOutput(this.output2, this.v2)
+          // Unnatural.writeUnnaturalToOutput(this.output3, this.res)
+        }
+      }
+
+      const myFreeCalcContainer = new FreeCalcContainer(document.getElementById("in-free"), document.getElementById("out-free"))
 
     </script>
     

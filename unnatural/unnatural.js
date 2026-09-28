@@ -7,6 +7,7 @@ const Unnatural = {
     "0":"1", "1":"φ", "2":"θ", "3":"ᘔ", "4":"ᘔ<sub>φ</sub>", "5":"ᘔ<sub>θ</sub>", "6":"ε", "7":"ε<sub>φ</sub>", "8":"ε<sub>θ</sub>",
     ".":".", "-":"/",
   },
+  inputTransformations: {"1":"0","2":"1","3":"2","4":"3","5":"4","6":"5","7":"6","8":"7","9":"8",".":"."},
 
   digit_utf8: function(d){
     if (d in this.UTF8Digits) {
@@ -89,6 +90,65 @@ const Unnatural = {
         el.appendChild(prettyNumber)
       }
     }
+  },
+  replaceDigitsInTextNode: function(node) {
+    let text = node.textContent
+    let resList = []
+    let chunk = ""
+    for (const char of text) {
+      if (char in this.inputTransformations) {
+        resList.push(document.createTextNode(chunk))
+        chunk = ""
+        resList.push(this.digit_svg(this.inputTransformations[char]))
+      }
+      else {
+        chunk += char
+      }
+    }
+    if (chunk != "") resList.push(document.createTextNode(chunk))
+
+    if (resList.length == 1 && resList[0].nodeType == Node.TEXT_NODE) {
+      return
+    }
+    else if (resList.length > 1) {
+      let res = document.createElement("span")
+      // res.contentEditable = "true"
+      for (const child of resList) {
+        res.appendChild(child)
+      }
+      node.replaceWith(res)
+    }
+    else return
+  },
+  replaceDigits: function(container) {
+    let unhandledStack = [null]
+    let el = container.firstChild
+    while (unhandledStack.length > 0) {
+      if (!el) {
+        el = unhandledStack.pop()
+      }
+      else if (el.nodeType == Node.TEXT_NODE) {
+        this.replaceDigitsInTextNode(el)
+        el = el.nextSibling
+      }
+      else {
+        unhandledStack.push(el.nextSibling)
+        el = el.firstChild
+      }
+    }
+    
+    // for (const digit of "012345678.") {
+    //   let classSuffix = digit
+    //   if (digit==".") classSuffix = "dot"
+    //   else classSuffix = String(Number(digit)+1)
+    //   for (let el of document.getElementsByClassName("unnatural-"+classSuffix)) {
+    //     let prettyNumber = this.digit_svg(digit)
+    //     el.innerHTML = ""
+    //     prettyNumber.style.fontSize = "163%"
+    //     prettyNumber.style.bottom = "-0.25em"
+    //     el.appendChild(prettyNumber)
+    //   }
+    // }
   },
 
   fontLoaded: false,
