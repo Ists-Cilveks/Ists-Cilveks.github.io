@@ -45,13 +45,6 @@ const Unnatural = {
       use.setAttributeNS("http://www.w3.org/1999/xlink", "xlink:href", "#"+id)
       svg.appendChild(use)
       return container
-      // var useSVG = document.createElementNS('http://www.w3.org/2000/svg', 'image');
-      // useSVG.setAttributeNS('http://www.w3.org/1999/xlink','href','http://ists-cilveks.github.io/buttons/me.png');
-      // useSVG.setAttribute('x','10');
-      // useSVG.setAttribute('y','40');
-      // useSVG.setAttribute('width','180');
-      // useSVG.setAttribute('height','120');
-      // return useSVG
     }
     return text
   },
@@ -97,4 +90,21 @@ const Unnatural = {
       }
     }
   },
+
+  fontLoaded: false,
+  onFontLoadFunctions: [],
+  onFontLoad: function() {
+    this.fontLoaded = true
+    for (const f of this.onFontLoadFunctions) {
+      f()
+    }
+  },
+  addOnFontLoadListener: function(f) {
+    if (!this.fontLoaded) this.onFontLoadFunctions.push(f)
+    else f()
+  },
 }
+
+insertSVG("images/unnatural font.svg", undefined, function(){
+  Unnatural.onFontLoad()
+})

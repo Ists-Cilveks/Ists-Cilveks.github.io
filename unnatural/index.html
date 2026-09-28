@@ -200,7 +200,7 @@
 
     <script>
       Unnatural.replaceSpecialElements(document)
-      insertSVG("images/unnatural font.svg", undefined, function(){
+      Unnatural.addOnFontLoadListener(function(){
         Unnatural.replaceSpecialElements(document)
       })
     </script>

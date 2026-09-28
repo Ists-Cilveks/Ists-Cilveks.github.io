@@ -20,6 +20,9 @@
         padding-right: 0.07em;
         line-break: anywhere;
       }
+      .unnatural-container {
+        font-size: 130%;
+      }
     </style>
   </head>
   <body class="main-content">
@@ -45,12 +48,12 @@
       =
       <span class="output" id="out0"></span>
     </p>
-    <p style="font-size: 130%;">
-      <span class="output" id="out1"></span>
+    <p>
+      <span class="output unnatural-container" id="out1"></span>
       ··
-      <span class="output" id="out2"></span>
+      <span class="output unnatural-container" id="out2"></span>
       =
-      <span class="output" id="out3"></span>
+      <span class="output unnatural-container" id="out3"></span>
     </p>
     
     <script src="unnatural.js"></script>
@@ -63,6 +66,11 @@
           this.output1 = output1
           this.output2 = output2
           this.output3 = output3
+          this.update()
+          let tempThis = this
+          Unnatural.addOnFontLoadListener(function(){
+            tempThis.update()
+          })
         }
 
         readInputs() {
@@ -86,7 +94,7 @@
       let myCalcContainer = new CalcContainer(...elements)
       myCalcContainer.update()
 
-      insertSVG("images/unnatural font.svg", undefined, function(){
+      Unnatural.addOnFontLoadListener(function(){
         myCalcContainer.update()
       })
 
