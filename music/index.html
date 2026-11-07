@@ -1,1143 +1,468 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Golden music</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="/css/style.css" rel="stylesheet">
-    <link href="keyboard.css" rel="stylesheet">
-    <style>
-      .settingsBar {
-        padding: 8px;
-        width: 100%;
-        display: flex;
-        font-size: 80%;
-      }
-
-      .volumes-container > span {
-        display: inline-block;
-        width: 25%;
-      }
-      .volumes-container > input {
-        display: inline-block;
-        width: 60%;
-      }
-
-      .volumes-container * {
-        vertical-align: middle;
-      }
-      
-      .pads {
-        display: flex;
-        width: 100%;
-      }
-
-      .pads>button {
-        height: 1.7em;
-        opacity: 20%;
-        background-color: var(--framing);
-        border: 1.5px solid var(--hc-bg);
-        padding: 0;
-        cursor: pointer;
-      }
-
-      button[data-selected] {
-        background-color: var(--framing);
-        opacity: 100%;
-      }
-
-      .round-btn {
-        width: 1.7em;
-        height: 1.7em;
-        padding: 0;
-        margin: 0px 1px;
-        /* border: 1px solid var(--deep-framing); */
-        min-width: 0;
-        border-radius: 100%;
-      }
-    </style>
-  </head>
-  <body class="main-content">
-    <script src="/js/Color.js"></script>
-    <script src="/css/palettize.js"></script>
-    <script src="/js/particles.js"></script>
-    <script src="/js/SVGRequests.js"></script>
-    
-    <a class="basic-btn home-btn" href="/" lang="en">home</a>
-    <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
-    <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
-    
-    <header id="main-header">
-      <h1 lang="en">Golden ratio music tests</h1>
-    </header>
-		<script src="/js/themes.js"></script>
-    <script src="/js/languages.js" data-page-languages="en"></script>
-    
-    <div class="landscape-row">
-			<div class="landscape-column">
-        <p>Warning: this won't work on some browsers, especially mobile, though in my experience you can generate the audio (without hearing it) and then listen to the recording.</p>
-
-        <canvas id="music-canvas" height="100" width="400"></canvas><br>
-
-        <div class="keyboard-container" style="max-width: 50vw;">
-          <div class="keyboard"></div>
-        </div>
-        <div class="settingsBar">
-          <div class="volumes-container" style="width: 50%;">
-            <span>Synths: </span>
-            <input
-              type="range"
-              min="0.0"
-              max="1.0"
-              step="0.01"
-              value="0.3"
-              list="synth-volumes"
-              name="synth-volume" />
-            <datalist id="synth-volumes">
-              <option value="0.0" label="Mute"></option>
-              <option value="1.0" label="100%"></option>
-            </datalist>
-            <br>
-            <span>Drums: </span>
-            <input
-              type="range"
-              min="0.0"
-              max="1.0"
-              step="0.01"
-              value="0.5"
-              list="drum-volumes"
-              name="drum-volume" />
-            <datalist id="drum-volumes">
-              <option value="0.0" label="Mute"></option>
-              <option value="1.0" label="100%"></option>
-            </datalist>
-            <br>
-            <span>Master: </span>
-            <input
-              type="range"
-              min="0.0"
-              max="1.0"
-              step="0.01"
-              value="0.2"
-              list="master-volumes"
-              name="master-volume" />
-            <datalist id="master-volumes">
-              <option value="0.0" label="Mute"></option>
-              <option value="1.0" label="100%"></option>
-            </datalist>
-          </div>
-          <div style="width: 50%;">
-            <span>Synth waveform: </span>
-            <select name="waveform">
-              <option value="sine">Sine</option>
-              <option value="square" selected>Square</option>
-              <option value="sawtooth">Sawtooth</option>
-              <option value="triangle">Triangle</option>
-              <option value="custom">Custom</option>
-            </select>
-          </div>
-        </div>
-        
-        <button style="font-size: 120%;" class="basic-btn" onclick="togglePlaying()">Play/Pause</button>
-        <p>(The keyboard doesn't work while the beat isn't playing. Also it'll end eventually, and then you have to refresh the page.)</p>
-        
-        <h2 lang="en">Pads</h2>
-        <div id="pad-container"></div>
-
-        <h2 lang="en">Recording</h2>
-        <p lang="en">This element will store the audio after you press pause. You can then save it as a file by right clicking.</p>
-        <audio id="audio-recording" controls></audio>
-
-      </div>
-
-      <div class="landscape-column" style="position: relative; height: 80vh;">
-        <div id="rhythm-container" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%;" tabindex="0">
-          <canvas id="rhythm-canvas">
-          </canvas>
-        </div>
-        <script src="/rhythm/rhythm.js"></script>
-      </div>
-    </div>
-    
-    <h2 lang="en">What?</h2>
-    <p lang="en">This is an experiment of <a href="https://www.youtube.com/watch?v=pM-e_csNupM">key patterns</a> with a ratio of φ. The music is made of long and short beats according to the <a href="https://en.wikipedia.org/wiki/Fibonacci_word">Fibonacci word</a>: <span style="font-family: monospace;">long short long, long short, long short long. long short long, long short. etc.</span> You can then think of the music as having long and short measures that follow that same pattern.</p>
-    <p>This idea came about while trying to come up with a <a href="../unnatural">number system that doesn't use natural numbers</a>.</p>
-    
-    <script src="/js/phinary.js"></script>
-    <script src="keyboard.js"></script>
-    <script>
-      const synthVolumeControl = document.querySelector("input[name='synth-volume']");
-      const drumVolumeControl = document.querySelector("input[name='drum-volume']");
-      const masterVolumeControl = document.querySelector("input[name='master-volume']");
-
-      const padContainer = document.getElementById("pad-container")
-      class PadSet {
-        constructor (name, level = 4, sublevel = 1, sampleTrack, defaultPattern = "") {
-          this.name = name
-          this.sampleTrack = sampleTrack
-          this.updateLevel(level)
-          this.updateSublevel(sublevel)
-          // padContainer
-          // > rowContainer
-          // > > [ ][][ ][ ][] actualPadContainer
-          // > > (-)(+) setupContainer
-          this.rowContainer = document.createElement("div")
-          this.rowContainer.className = "pads"
-          padContainer.appendChild(this.rowContainer)
-            this.actualPadContainer = document.createElement("div")
-            this.actualPadContainer.className = "pads"
-            this.rowContainer.appendChild(this.actualPadContainer)
-            this.setupContainer = document.createElement("div")
-            // this.setupContainer.className = "pads"
-            this.setupContainer.style = "display:flex;"
-            this.rowContainer.appendChild(this.setupContainer)
-              let padset = this
-              this.subBtn = document.createElement("button")
-              this.subBtn.innerHTML = "–"
-              this.subBtn.onclick = function(){padset.decreaseDivisions()}
-              this.subBtn.className = "basic-btn round-btn"
-              this.setupContainer.appendChild(this.subBtn)
-              this.addBtn = document.createElement("button")
-              this.addBtn.innerHTML = "+"
-              this.addBtn.onclick = function(){padset.increaseDivisions()}
-              this.addBtn.className = "basic-btn round-btn"
-              this.setupContainer.appendChild(this.addBtn)
-          this.pattern = defaultPattern
-          this.makePads()
-        }
-
-        padIsActive(n) {
-          return this.pads[n].hasAttribute("data-selected")
-        }
-
-        updateSampleTrack() {
-          let str = ""
-          for (let i = 0; i < this.numPads; i++) {
-            str += this.padIsActive(i) ? "#" : "."
-          }
-          this.sampleTrack.pattern = str
-        }
-
-        addNextPart(t = audioContext.currentTime) {
-          this.updateSampleTrack()
-          this.sampleTrack.addNextPart()
-        }
-
-        makePads() {
-          this.actualPadContainer.textContent = '' // Clear nodes if they've already been added
-          this.pads = []
-          let padset = this
-          for (let i = 0; i < this.numPads; i++) {
-            let btn = document.createElement("button")
-            btn.style.width = myTimer.getBeatLength(i, this.sublevel)/myTimer.getUnitLength(this.sublevel)*100+"%"
-            let btnid = this.name + "n" + (i+1)
-            btn.id = btnid
-            function disablePad() {
-              padset.pattern = padset.pattern.substring(0, i) + '.' + padset.pattern.substring(i+1)
-              btn.removeAttribute("data-selected")
-            }
-            function enablePad() {
-              padset.pattern = padset.pattern.substring(0, i) + '#' + padset.pattern.substring(i+1)
-              btn.setAttribute("data-selected", "")
-            }
-            btn.addEventListener("click", function() {
-              if (padset.pattern[i] == "#") disablePad()
-              else enablePad()
-            })
-            this.actualPadContainer.appendChild(btn)
-            this.pads[i] = btn
-            if (this.pattern[i] == "#") enablePad()
-          }
-        }
-
-        updateLengths() {
-          this.numPads = myTimer.beatsBetweenLevels(this.level, this.sublevel)
-          this.numPadsInShort = myTimer.beatsBetweenLevels(this.level-1, this.sublevel)
-        }
-        updateLevel(value) {
-          this.level = value
-          this.updateLengths()
-          // TODO: also change sampleTrack
-        }
-        updateSublevel(value) {
-          this.sublevel = value
-          this.sampleTrack.updateLongBeatLevel(value)
-          this.updateLengths()
-        }
-
-        increaseDivisions() {
-          this.updateSublevel(this.sublevel-1)
-          this.pattern = myTimer.refineRhythm(this.pattern)
-          this.makePads()
-        }
-        decreaseDivisions() {
-          this.updateSublevel(this.sublevel+1)
-          this.pattern = myTimer.thinOutRhythm(this.pattern)
-          this.makePads()
-        }
-      }
-
-      let myPadSet
-
-      const canvas = document.getElementById("music-canvas")
-      const context = canvas.getContext("2d")
-
-      let audioContext
-
-      // // recording example from https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/createMediaStreamDestination
-      let isRecording = false
-      let makeRecording = true
-      const chunks = [];
-      let recordingDestination
-      let mediaRecorder
-      
-      
-      // var myTimer.isPlaying = false
-      // var myTimer.barLength = 3.2
-      // var myTimer.beatLength = myTimer.barLength/ona
-
-      // The element that knows the metric hierarchy. Ideally everything should be written so that just by changing this you can also write songs in 4/4, 3/4, silver ratio etc.
-      const fibonacciTimer = {
-        isPlaying: false,
-        barLength: 3.6,
-        // get beatLength() {return this.barLength/ona},
-        getUnitLength(level = 0) {
-          return this.beatLength * phi**level
-        },
-        getBeatLength(n, level = 0) {
-          let len = this.getUnitLength(level)
-          if (!FIB.word[n]) len /= phi
-          return len
-        },
-        getNextBeat(level = 4, from = audioContext.currentTime) {
-          return new Phinary(from/this.beatLength).getNextAtLevel(level+1).v*this.beatLength
-        },
-        getBeatTime(n, level = 0) {
-          return Phinary.fromBeatNumber(n, level).v
-        },
-        beatsBetweenLevels(upper, lower) {
-          return FIB.sequence[upper-lower]
-        },
-        
-        extendRhythm(rhythm){
-          level = FIB.reverse[rhythm.length]
-          len = FIB.sequence[level-1]
-          return rhythm + rhythm.slice(0, len)
-        },
-        trimRhythm(rhythm){
-          level = FIB.reverse[rhythm.length]
-          len = FIB.sequence[level-1]
-          return rhythm.slice(0, len)
-        },
-        refineRhythm(rhythm){
-          let res = ""
-          for (let i = 0; i < rhythm.length; i++) {
-            const char = rhythm[i]
-            res += char
-            if (FIB.word[i]) res += "."
-          }
-          return res
-        },
-        thinOutRhythm(rhythm){
-          let res = ""
-          for (let i = 0; i < rhythm.length; i++) {
-            const char = rhythm[i]
-            if (FIB.word[i]) res += char
-          }
-          return res
-        },
-
-        getSubpattern(pattern, level, partIndex) {
-          return FIB.word[partIndex] ? pattern : this.trimRhythm(pattern)
-        },
-
-        playSequenceAtNextBeat(players, startTime = audioContext.currentTime) {
-          time = startTime
-          for (const player of players) {
-            player.playAtNextBeat(time)
-            time = player.endTime - 0.05 // TODO: may break i guess
-          }
-        },
-        playRepeatedPair(long, short, n, skips) {
-          // TODO: only works when starting at time 0
-          let order = []
-          let i = 0
-          for (; i < skips; i++) {
-            if (FIB.word[i]) order.push(pause(long.level))
-            else order.push(pause(short.level))
-          }
-          for (; i < n; i++) {
-            if (FIB.word[i]) order.push(long)
-            else order.push(short)
-          }
-          this.playSequenceAtNextBeat(order)
-        },
-      }
-      fibonacciTimer.beatLength=fibonacciTimer.barLength/ona
-
-      const binaryTimer = {
-        isPlaying: false,
-        barLength: 4,
-        // get beatLength() {return this.barLength/4},
-        getUnitLength(level = 0) {
-          return this.beatLength * 2**level
-        },
-        getBeatLength(n, level) {
-          let len = this.getUnitLength(level)
-          return len
-        },
-        getNextBeat(level = 4, from = audioContext.currentTime) {
-          return Math.ceil(from/this.getBeatLength(0, level))*this.getBeatLength(0, level)
-        },
-        getBeatTime(n, level = 0) {
-          return this.getUnitLength(level)*n
-        },
-        beatsBetweenLevels(upper, lower) {
-          return 2**(upper-lower)
-        },
-        
-        extendRhythm(rhythm){
-          return rhythm + rhythm
-        },
-        trimRhythm(rhythm){
-          return rhythm.slice(0, rhythm.length/2)
-        },
-        refineRhythm(rhythm){
-          let res = ""
-          for (let i = 0; i < rhythm.length; i++) {
-            const char = rhythm[i]
-            res += char
-            res += "."
-          }
-          return res
-        },
-        thinOutRhythm(rhythm){
-          let res = ""
-          for (let i = 0; i < rhythm.length; i++) {
-            const char = rhythm[i]
-            if (i%2==0) res += char
-          }
-          return res
-        },
-
-        getSubpattern(pattern, level, partIndex) {
-          return pattern
-        },
-
-        playSequenceAtNextBeat(players, startTime = audioContext.currentTime) {
-          time = startTime
-          for (const player of players) {
-            player.playAtNextBeat(time)
-            time = player.endTime - 0.05 // TODO: may break i guess
-          }
-        },
-        playRepeatedPair(long, short, n, skips) {
-          // TODO: only works when starting at time 0
-          let order = []
-          let i = 0
-          for (; i < skips; i++) {
-            order.push(pause(long.level))
-          }
-          for (; i < n; i++) {
-            order.push(long)
-          }
-          this.playSequenceAtNextBeat(order)
-        },
-      }
-      binaryTimer.beatLength=binaryTimer.barLength/4
-
-      const myTimer = fibonacciTimer
-      // const myTimer = binaryTimer
-
-      // Sample loading from https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Advanced_techniques
-      async function getFile(audioContext, filepath) {
-        const response = await fetch(filepath);
-        const arrayBuffer = await response.arrayBuffer();
-        const audioBuffer = await audioContext.decodeAudioData(arrayBuffer);
-        return audioBuffer;
-      }
-
-      async function setupSample(samplePath) {
-        const sample = await getFile(audioContext, samplePath);
-        return sample;
-      }
-
-      // setupSample("samples/clap1.wav").then((sample) => {
-      //   // loadingEl.style.display = "none";
-      //   playSample(audioContext, sample, 0)
-      // });
-
-      // let tempo = 60.0;
-      // let currentNote = 0; // The note we are currently playing
-      // let nextNoteTime = 0.0; // when the next note is due.
-      // function nextNote() {
-      //   const secondsPerBeat = 60.0 / tempo;
-
-      //   nextNoteTime += secondsPerBeat; // Add beat length to last beat time
-
-      //   // Advance the beat number, wrap to zero when reaching 4
-      //   currentNote = (currentNote + 1) % 4;
-      // }
-
-
-      let timerID;
-      const scheduleAheadTime = 0.1; // How far ahead to schedule audio (sec)
-      const lookahead = 25.0; // How frequently to call scheduling function (in milliseconds)
-      function scheduler() {
-        // While there are notes that will need to play before the next interval,
-        // schedule them and advance the pointer.
-        // while (nextNoteTime < audioContext.currentTime + scheduleAheadTime) {
-        //   // scheduleNote(currentNote, nextNoteTime);
-        //   nextNote();
-        // }
-        // for (const sampler of samplers) {
-        //   if (sampler.time < audioContext.currentTime + scheduleAheadTime) {
-        //     sampler.addNextPart()
-        //   }
-        // }
-        for (const name in padSets) {
-          const set = padSets[name]
-          if (set.sampleTrack.time < audioContext.currentTime + scheduleAheadTime) {
-            set.addNextPart()
-          }
-        }
-        timerID = setTimeout(scheduler, lookahead);
-      }
-
-
-      let playbackRate = 1;
-      function playSample(audioContext, audioBuffer, time, playbackRate, gainNode = mainGainNode) {
-        const sampleSource = new AudioBufferSourceNode(audioContext, {
-          buffer: audioBuffer,
-          playbackRate: playbackRate,
-        });
-        if (playbackRate) sampleSource.playbackRate.value = playbackRate;
-        sampleSource.connect(gainNode);
-        sampleSource.start(time);
-        return sampleSource;
-      }
-
-      let samplers = {}
-      let padSets = {}
-
-      // Synth from https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Simple_synth
-      function createNoteTable() {
-        const noteFreq = [
-          { A: 27.5, "A#": 29.13523509488062, B: 30.867706328507754 },
-          {
-            C: 32.70319566257483,
-            "C#": 34.64782887210901,
-            D: 36.70809598967595,
-            "D#": 38.89087296526011,
-            E: 41.20344461410874,
-            F: 43.65352892912549,
-            "F#": 46.2493028389543,
-            G: 48.99942949771866,
-            "G#": 51.91308719749314,
-            A: 55,
-            "A#": 58.27047018976124,
-            B: 61.73541265701551,
-          },
-        ];
-        for (let octave = 2; octave <= 7; octave++) {
-          noteFreq.push(
-            Object.fromEntries(
-              Object.entries(noteFreq[octave - 1]).map(([key, freq]) => [
-                key,
-                freq * 2,
-              ]),
-            ),
-          );
-        }
-        noteFreq.push({ C: 4186.009044809578 });
-        return noteFreq;
-      }
-      const noteFreq = createNoteTable();
-      let setupFuncs = [setupKeyboard];
-      function setup() {
-        audioContext = new AudioContext();
-        recordingDestination = audioContext.createMediaStreamDestination();
-        mediaRecorder = new MediaRecorder(recordingDestination.stream);
-        mediaRecorder.ondataavailable = (evt) => {
-          // Push each chunk (blobs) in an array
-          chunks.push(evt.data);
-        };
-        mediaRecorder.onstop = (evt) => {
-          // Make blob out of our blobs, and open it.
-          const blob = new Blob(chunks, { type: "audio/ogg; codecs=opus" });
-          document.getElementById("audio-recording").src = URL.createObjectURL(blob);
-        };
-
-        mainGainNode = audioContext.createGain();
-        mainGainNode.connect(audioContext.destination);
-        mainGainNode.connect(recordingDestination)
-        synthGainNode = audioContext.createGain();
-        synthGainNode.connect(mainGainNode)
-        drumGainNode = audioContext.createGain();
-        drumGainNode.connect(mainGainNode)
-        
-        function updateVolume(gainNode, controlNode) {
-          gainNode.gain.value = controlNode.value;
-        }
-        synthVolumeControl.addEventListener("change", event => {updateVolume(synthGainNode, synthVolumeControl)});
-        drumVolumeControl.addEventListener("change", event => {updateVolume(drumGainNode, drumVolumeControl)});
-        masterVolumeControl.addEventListener("change", event => {updateVolume(mainGainNode, masterVolumeControl)});
-        updateVolume(synthGainNode, synthVolumeControl)
-        updateVolume(drumGainNode, drumVolumeControl)
-        updateVolume(mainGainNode, masterVolumeControl)
-
-        
-        // for (const name in samplers) {
-        //   samplers[name].addUntilTime(300)
-        // }
-
-        function addSamplePadSet(name, sampleName, defaultPattern, level, sublevel, artist=undefined, preventOverlap=false) {
-          samplers[name] = new SampleTrack(sampleName, defaultPattern, sublevel, artist, preventOverlap, drumGainNode)
-          padSets[name] = new PadSet(name, level, sublevel, samplers[name], defaultPattern)
-        }
-
-        // golden
-        // addSamplePadSet('hat', "ch1.flac", "#.", -2, -3, new TimelineArtist("white"))
-        addSamplePadSet('hat', "closed-hat1", "#.", -2, -3, new TimelineArtist("white"))
-        addSamplePadSet('snare', "snare1", "..#...#.", 2, -2)
-        // addSamplePadSet('kick', "MSXKICK_019", "#.", 1, 0, undefined, true)
-        addSamplePadSet('kick', "kick1", "#..#.#..", 2, -2, undefined, true)
-        addSamplePadSet('clap', "clap1", "#....#....##.#..#.###", 4, -2, new TimelineArtist("#da4", 30, 7))
-        
-        // // binary (4/4)
-        // // addSamplePadSet('hat', "ch1.flac", "#.", -2, -3, new TimelineArtist("white"))
-        // addSamplePadSet('hat', "closed-hat1", "#.", -3, -4, new TimelineArtist("white"))
-        // addSamplePadSet('snare', "snare1", "..#...#.", 1, -2)
-        // // addSamplePadSet('kick', "MSXKICK_019", "#.", 1, 0, undefined, true)
-        // addSamplePadSet('kick', "kick1", "#..#.#..", 1, -2, undefined, true)
-        // // addSamplePadSet('clap', "clap1", "#....#....##.#..#.###", 4, -2, new TimelineArtist("#da4", 30, 7))
-
-        for (const f of setupFuncs) {
-          f()
-        }
-      }
-
-      class FixedPlayer {
-        constructor(level = 4) {
-          this.level = level
-          this.duration = myTimer.getUnitLength(this.level)
-        }
-
-        playAtNextBeat(from = undefined) {
-          let t = myTimer.getNextBeat(this.level, from)
-          this.play(t)
-        }
-
-        play(t) {
-          console.error("Undefined abstract method");
-        }
-      }
-
-      // class MySequence extends MyPlayer {
-      //   constructor(seq, level = 4) {
-      //     super(level)
-      //     this.seq = seq
-      //   }
-
-      //   play(time) {
-
-      //   }
-      // }
-      
-      class MonoMelody extends FixedPlayer {
-        constructor(pattern, level = 4, synth = new OscillatorSynth()) {
-          super(level)
-          this.pattern = pattern
-          if (typeof(synth) === "string") this.synth = new OscillatorSynth(synth)
-          else this.synth = synth
-        }
-        
-        play(time) {
-          this.endTime = time + this.duration
-          const unit = this.duration / myTimer.getBeatTime(this.pattern.length)
-          // console.log(this.duration);          
-          // console.log(myTimer.getBeatTime([this.pattern.length]);          
-          // console.log(this.pattern.length);          
-          // console.log(unit);          
-          let current = 0
-          let beat = 0
-          let activeNotes = []
-
-          function stopActiveNotes() {
-            for (const osc of activeNotes) {
-              osc.stop(time + current)
-            }
-          }
-
-          for (const note of this.pattern) {
-            beat++
-            let next = unit * myTimer.getBeatTime(beat)
-            if (note == "~") { // Keep playing
-
-            }
-            else {
-              stopActiveNotes()
-
-              if (note == ".") {
-                
-              }
-              else {
-                let freq
-                if (note.length==2) freq = noteFreq[note[1]][note[0]]
-                else if (note.length==3) freq = noteFreq[note[2]][note[0]+note[1]]
-                // activeNotes = this.synth.playFreq(time+current, freq, time+next)
-                activeNotes = this.synth.playFreq(time+current, freq, undefined)
-              }
-            }
-            current = next
-          }
-          stopActiveNotes()
-        }
-        // playSplicey(n, skips) {
-        //   // TODO: only works when starting at time 0
-        //   let order = []
-        //   let i = 0
-        //   let long = this.pattern.slice(0, FIB[this.level])
-        //   for (; i < skips; i++) {
-        //     if (FIB.word[i]) order.push(pause(this.level-1))
-        //     else order.push(pause(this.level-2))
-        //   }
-        //   for (; i < n; i++) {
-        //     if (FIB.word[i]) order.push(this.long)
-        //     else order.push(short)
-        //   }
-        //   myTimer.playSequenceAtNextBeat(order)
-        // }
-        // slice(start, end) {
-
-        // }
-      }
-
-      class RhythmChart extends FixedPlayer {
-        constructor(pattern, level = 4, game = rhythmGame) {
-          super(level)
-          this.pattern = pattern
-          this.game = game
-          this.data = {
-            "TimingPoints": [{
-              "t": 0,
-              // "Bpm": 170 // Not really well defined. I guess I could just take the long beat if I ever need to save stuff to a file.
-            }],
-            "HitObjects": [],
-          }
-        }
-        
-        play(time) {
-          this.data["HitObjects"] = []
-          this.endTime = time + this.duration
-          const unit = this.duration / myTimer.getBeatTime(this.pattern.length)
-          let current = 0
-          let beat = new Zeckendorf()
-          // let activeNotes = []
-
-          // function stopActiveNotes() {
-          //   for (const osc of activeNotes) {
-          //     osc.stop(time + current)
-          //   }
-          // }
-
-          for (const note of this.pattern) {
-            let level = beat.getLevel()
-            beat.increment()
-            let next = unit * myTimer.getBeatTime(beat.n)
-            if (note == "~") { // Keep playing
-
-            }
-            else {
-              // stopActiveNotes()
-              if (note == ".") {
-                
-              }
-              else {
-                this.addNote(Number(note), time + current, level)
-                // activeNotes = this.playFreq(freq, time+current, time+next)
-                // activeNotes = this.playFreq(freq, time+current, undefined)
-              }
-            }
-            current = next
-          }
-          // stopActiveNotes()
-          this.game.addNoteData(this.data)
-        }
-
-        addNote(note, time, level) {
-          let posName
-          if (level >= 2) posName = "onBeat"
-          else if (level >= 0) posName = "offBeat"
-          else if (level >= -2) posName = "quarter"
-          else posName = "other"
-          this.data["HitObjects"].push(
-            {
-              "t": time*1000,
-              "Lane": note,
-              "PositionName": posName,
-              // "KeySounds": []
-            },
-          )
-        }
-      }
-      
-
-      class Section {}
-      class MonoSection {
-        constructor(patterns, noteLevel, minLevel, soundType, rhythmChart, prominence=0) {
-          this.patterns = patterns
-          this.minLevel = minLevel
-          this.soundType = soundType
-          this.rhythmChart = rhythmChart
-          this.prominence = prominence
-          this.melodies = []
-          for (const pat of patterns) {
-            let level = noteLevel + FIB.reverse[pat.length]
-            this.melodies.push(new MonoMelody(pat, level, this.soundType))
-          }
-        }
-
-        playBasicPattern(n, skips) {
-          // TODO: only works when starting at time 0
-          let order = []
-          let i = 0
-          // Assumes [0] is long and [1] is short
-          let long = this.melodies[0]
-          let short = this.melodies[1]
-          for (; i < skips; i++) {
-            if (FIB.word[i]) order.push(pause(long.level))
-            else order.push(pause(short.level))
-          }
-          for (; i < n; i++) {
-            if (FIB.word[i]) order.push(long)
-            else order.push(short)
-          }
-          myTimer.playSequenceAtNextBeat(order)
-        }
-      }
-
-      rhythmGame.rhythmContainer.addEventListener("keydown", function (event) {
-        if (event.code == "Space") {
-          togglePlaying()
-          event.preventDefault()
-        }
-      });
-
-      class TimelineArtist {
-        static maxUsedY = 0
-        constructor(color="gray", y, height=3) {
-          this.color = color
-          if (y != undefined) { this.y = y }
-          else {
-            TimelineArtist.maxUsedY += 7
-            this.y = TimelineArtist.maxUsedY
-          }
-          this.height = height
-        }
-
-        draw(values, now) {
-          context.fillStyle = this.color
-          for (let i = 0; i < values.length; i++) {
-            const pair = values[i];
-            let time = pair[0] - now
-            context.fillRect(time_to_x(time), this.y, 2, this.height)
-          }
-        }
-      }
-
-      class Sampler {
-        constructor (samplePath, audioContext) {
-          this.samplePath = samplePath
-          this.audioContext = audioContext
-          this.sampler = this.makeSampler(this.samplePath)
-        }
-
-        
-        async makeSampler(samplePath) {
-          return await getFile(this.audioContext, samplePath);
-        }
-
-        play(audioContext, time, rate, stop=true) {
-          let preinstance = this.sampler.then((sample) => {
-            return playSample(audioContext, sample, time, rate)
-          })
-          let instance = new SampleInstance(preinstance, stop)
-          return instance
-        }
-      }
-      class SampleInstance {
-        constructor(instance, stop=true) {
-          this.instance = instance
-          this.stopAfterNoteEnd = stop
-        }
-
-        loop(value=true) {
-          this.instance.then((instance) => {
-            instance.loop = true
-          })
-        }
-        
-        stop(time) {
-          if (this.stopAfterNoteEnd) {
-            this.instance.then((instance) => {
-              instance.stop(time)
-            })
-          }
-        }
-      }
-
-      class Synth {
-        // currentlyPlaying = []
-
-        playFreq(time, freq, endTime, node = synthGainNode) {
-        }
-      }
-      class OscillatorSynth extends Synth {
-        constructor (type="square") {
-          super()
-          this.type = type
-        }
-        
-        playFreq(time, freq, endTime, node = synthGainNode) {
-          const osc = audioContext.createOscillator();
-          osc.connect(node);
-
-          const type = this.type;
-
-          if (type === "custom") {
-            osc.setPeriodicWave(customWaveform);
-          } else {
-            osc.type = type;
-          }
-
-          osc.frequency.value = freq;
-
-          osc.start(time);
-          if (endTime != undefined) {
-            osc.stop(endTime);
-          }
-          return [osc]
-        }
-      }
-      function getSamplePath(name) {
-        if (name.split(".").length == 1) name += ".wav"
-        if (name.split("/").length == 1) name = "samples/" + name
-        return name
-      }
-      class SampleSynth extends Synth {
-        constructor (sampleName, defaultFreq, loop=false, stop=true) {
-          super()
-          this.defaultFreq = defaultFreq
-          this.loop = loop
-          this.stopAfterNoteEnd = stop
-
-          let sampleSynth = this
-          
-          function setup() {sampleSynth.setupSample(sampleName)}
-          setupFuncs.push(setup)
-        }
-
-        setupSample(sampleName) {
-          this.sampler = new Sampler(getSamplePath(sampleName), audioContext)
-          // this.sampler = setupSample(getSamplePath(sampleName))
-        }
-
-        playFreq(time, freq, endTime, node = synthGainNode) {
-          let rate = freq / this.defaultFreq
-          let instance = this.sampler.play(audioContext, time, rate, this.stopAfterNoteEnd)
-          if (this.loop) instance.loop()
-          return [instance]
-        }
-      }
-
-      class SampleTrack {
-        constructor(sampleName, pattern, level=0, artist=new TimelineArtist(), preventOverlap=false, gainNode=mainGainNode) {
-          this.sampler = setupSample(getSamplePath(sampleName))
-          this.pattern = pattern
-          this.time = 0
-          this.partIndex = 0
-          this.level = level
-          this.storedValues = []
-          this.artist = artist
-          this.preventOverlap = preventOverlap
-          this.gainNode = gainNode
-        }
-
-        addNextPart() {
-          const pattern = myTimer.getSubpattern(this.pattern, this.level, this.partIndex)
-          let partValues = []
-          for (let beat = 0; beat < pattern.length; beat++) {
-            let symbol = pattern[beat]
-            let beatLength = myTimer.getBeatLength(beat, this.level)
-            let time = this.time
-            let nextTime = this.time + beatLength
-            if (symbol != ".") {
-              partValues.push([this.time, symbol])
-              this.storedValues.push([this.time, symbol])
-              let preventOverlap = this.preventOverlap
-              this.sampler.then((sample) => {
-                let sampleSource = playSample(audioContext, sample, time, undefined, this.gainNode)
-                if (preventOverlap) sampleSource.stop(nextTime)
-              })
-            }
-            this.time = nextTime
-          }
-          this.partIndex++
-        }
-        addUntilTime(time) {
-          while (this.time < time) {
-            this.addNextPart()
-          }
-        }
-        draw(now) {
-          this.artist.draw(this.storedValues, now)
-        }
-
-        updateLongBeatLevel(value) {
-          this.level = value
-        }
-      }
-
-      const m1  = new MonoMelody(["C4", "E4", "G4", "F4", "E4"], 3)
-      const m2  = new MonoMelody(["C4", "G4", "E4"], 2)
-      const m22 = new MonoMelody(["E4", "G4", "~"], 2)
-      const m3  = new MonoMelody(["C4", "D4", "G4"], 3)
-      const m4  = new MonoMelody(["F4", "E4", "D4"], 2)
-      const melodySynth = "triangle"
-      // const melodySynth = new SampleSynth("oldskool.wav", noteFreq[4]["C"])
-      const mm1 = new MonoMelody(["C4", "~", "G4", "F4", "~", "E4", "F4", "~"], 3, melodySynth)
-      // "C4 "
-      const mm2 = new MonoMelody([
-        "E4", "~", "~", "F4", "~", "~", "~", "~",
-        "G4", "F4", "~", "E4", "~", "~", "~", "~", "~", "~", "D4", "~", "~",
-        "~", "~", "E4", "D4", "~", "C4", "~", "~", "~", "~", "~", "~", "~"
-      ], 4, melodySynth)
-      const mm3 = new MonoMelody(["E4", "D4", "~", "~", "~"], 2, melodySynth)
-      // const mySampleSynth = new SampleSynth("oldskool.wav", noteFreq[4]["C"])
-      const mySampleSynth = new SampleSynth("Toytown-C3-127-SPOWting.wav", noteFreq[4]["C"])
-      // const mySampleSynth = "triangle"
-      // const mySampleSynth = new SampleSynth("Short Pluck For Arps-C4-127-4JLK_1.wav", noteFreq[4]["C"])
-      // const arp1 = new MonoMelody(["D2", "G2", "A2", "D2", "G2", "A2", "G2", "A2"], 2, mySampleSynth)
-      // const arp2 = new MonoMelody(["C3", "B2", "A2", "G2", "A2"], 1, mySampleSynth)
-      // const arp12 = arp1.concat(arp2)
-      // const arp12 = new MonoSection([["E3", "A3", "C#4", "E3", "A3", "C#4", "A3", "C#4"], ["D4", "C#4", "B3", "A3", "B3"]], -2, 1, mySampleSynth)
-      const arp12 = new MonoSection([["D3", "G3", "A3", "D3", "G3", "A3", "G3", "A3"], ["C4", "B3", "A3", "G3", "A3"]], -2, 1, mySampleSynth)
-      const over1 = new MonoMelody([""])
-      function pause(level) {
-        return new MonoMelody(["."], level)
-      }
-
-      // Keyboard, pitch significance
-      const arrows11 = new RhythmChart("12312323", 2)
-      const arrows12 = new RhythmChart("43212", 1)
-      // Maybe interesting dance with legs crossing
-      // const arrows11 = new MyRhythm("12442112", 2)
-      // const arrows12 = new MyRhythm("34124", 1)
-      const arrows21 = new RhythmChart("1.43.23.", 3)
-      const arrows22 = new RhythmChart("2..3....43.2......1....32.1.......", 4)
-      const arrows23 = new RhythmChart("21...", 2)
-      
-      function addMySong() {
-        // myTimer.playSequenceAtNextBeat([m1, m2, m1, m3, m22, m1, m4])
-        myTimer.playSequenceAtNextBeat([mm1, mm3, mm1, mm2, pause(5), mm1, mm3, mm1, mm2])
-        // myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22])
-        myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
-        arp12.playBasicPattern(200, 0)
-        // playRepeatedPair(arrows11, arrows12, 200, 8)
-
-        let changeTime = myTimer.getNextBeat(6, 1)
-        if (myTimer === binaryTimer) changeTime = myTimer.getNextBeat(4, 1)
-        
-
-        let hum = setupSample(getSamplePath("heaven_loop2.flac"))
-        hum.then((sample) => {
-          let sampleSource = playSample(audioContext, sample, changeTime, 2**(-2/12))
-          sampleSource.loop = true
-        })
-
-        let phaser = setupSample(getSamplePath("mid lifter Happy Hardcore FX 05"))
-        phaser.then((sample) => {
-          let sampleSource = playSample(audioContext, sample, changeTime-3.8)
-        })
-      }
-
-      function time_to_x(t) { return 50+t*50 }
-      function draw() {
-        context.clearRect(0, 0, canvas.width, canvas.height)
-        context.fillStyle = "white"
-        context.fillRect(time_to_x(0), 0, 3, 100)
-        let now = 0
-        if(audioContext) now = audioContext.currentTime
-
-        // context.fillStyle = "green"
-        // for (let i = 0; i < basslineValues.length-1; i++) {
-        //   const pair = basslineValues[i];
-        //   const nextPair = basslineValues[i+1];
-
-        //   let time = pair[0] - now
-        //   let note = pair[1]
-        //   let endTime = nextPair[0] - now
-        //   let noteIndex = {"G3": -1, "A3": 0, "B3": 1, "C4": 2, "D4": 3}[note]
-          
-        //   context.fillRect(time_to_x(time), 50-10*noteIndex, time_to_x(endTime)-time_to_x(time), 10)
-        // }
-
-        for (const name in samplers) {
-          samplers[name].draw(now)
-        }
-        
-        if (myTimer.isPlaying) {
-          window.requestAnimationFrame(draw)
-        }
-      }
-
-      requestAnimationFrame(draw);
-
-      function playAudio() {
-        // Check if for whatever reason we weren't able to make the context yet
-        if (!audioContext) {
-          setup();
-          addMySong()
-        }
-
-        myTimer.isPlaying = true
-        if (makeRecording) {
-          isRecording = true
-          mediaRecorder.start()
-        }
-
-        // Check if context is in suspended state (autoplay policy)
-        if (audioContext.state === "suspended") {
-          audioContext.resume();
-        }
-
-        rhythmGame.setAudioContext(audioContext)
-        rhythmGame.playAudio()
-
-        currentNote = 0;
-        nextNoteTime = audioContext.currentTime;
-        scheduler(); // kick off scheduling
-        requestAnimationFrame(draw); // start the drawing loop.
+
+<head>
+	<title>Golden music</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="/css/style.css" rel="stylesheet">
+	<link href="keyboard.css" rel="stylesheet">
+	<style>
+		.settingsBar {
+			padding: 8px;
+			width: 100%;
+			display: flex;
+			font-size: 80%;
+		}
+
+		.volumes-container>span {
+			display: inline-block;
+			width: 25%;
+		}
+
+		.volumes-container>input {
+			display: inline-block;
+			width: 60%;
+		}
+
+		.volumes-container * {
+			vertical-align: middle;
+		}
+
+		.pads {
+			display: flex;
+			width: 100%;
+		}
+
+		.pads>button {
+			height: 1.7em;
+			opacity: 20%;
+			background-color: var(--framing);
+			border: 1.5px solid var(--hc-bg);
+			padding: 0;
+			cursor: pointer;
+		}
+
+		button[data-selected] {
+			background-color: var(--framing);
+			opacity: 100%;
+		}
+
+		.round-btn {
+			width: 1.7em;
+			height: 1.7em;
+			padding: 0;
+			margin: 0px 1px;
+			/* border: 1px solid var(--deep-framing); */
+			min-width: 0;
+			border-radius: 100%;
+		}
+	</style>
+</head>
+
+<body class="main-content">
+	<script src="/js/Color.js"></script>
+	<script src="/css/palettize.js"></script>
+	<script src="/js/particles.js"></script>
+	<script src="/js/SVGRequests.js"></script>
+
+	<a class="basic-btn home-btn" href="/" lang="en">home</a>
+	<a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
+	<a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+
+	<header id="main-header">
+		<h1 lang="en">Golden ratio music tests</h1>
+	</header>
+	<script src="/js/themes.js"></script>
+	<script src="/js/languages.js" data-page-languages="en"></script>
+
+	<div class="landscape-row">
+		<div class="landscape-column">
+			<p>Warning: this won't work on some browsers, especially mobile, though in my experience you can generate the
+				audio (without hearing it) and then listen to the recording.</p>
+
+			<canvas id="music-canvas" height="100" width="400"></canvas><br>
+
+			<div class="keyboard-container" style="max-width: 50vw;">
+				<div class="keyboard"></div>
+			</div>
+			<div class="settingsBar">
+				<div class="volumes-container" style="width: 50%;">
+					<span>Synths: </span>
+					<input type="range" min="0.0" max="1.0" step="0.01" value="0.3" list="synth-volumes" name="synth-volume" />
+					<datalist id="synth-volumes">
+						<option value="0.0" label="Mute"></option>
+						<option value="1.0" label="100%"></option>
+					</datalist>
+					<br>
+					<span>Drums: </span>
+					<input type="range" min="0.0" max="1.0" step="0.01" value="0.5" list="drum-volumes" name="drum-volume" />
+					<datalist id="drum-volumes">
+						<option value="0.0" label="Mute"></option>
+						<option value="1.0" label="100%"></option>
+					</datalist>
+					<br>
+					<span>Master: </span>
+					<input type="range" min="0.0" max="1.0" step="0.01" value="0.2" list="master-volumes" name="master-volume" />
+					<datalist id="master-volumes">
+						<option value="0.0" label="Mute"></option>
+						<option value="1.0" label="100%"></option>
+					</datalist>
+				</div>
+				<div style="width: 50%;">
+					<span>Synth waveform: </span>
+					<select name="waveform">
+						<option value="sine">Sine</option>
+						<option value="square" selected>Square</option>
+						<option value="sawtooth">Sawtooth</option>
+						<option value="triangle">Triangle</option>
+						<option value="custom">Custom</option>
+					</select>
+				</div>
+			</div>
+
+			<button style="font-size: 120%;" class="basic-btn" onclick="togglePlaying()">Play/Pause</button>
+			<p>(The keyboard doesn't work while the beat isn't playing. Also it'll end eventually, and then you have to
+				refresh the page.)</p>
+
+			<h2 lang="en">Pads</h2>
+			<div id="pad-container"></div>
+
+			<h2 lang="en">Recording</h2>
+			<p lang="en">This element will store the audio after you press pause. You can then save it as a file by right
+				clicking.</p>
+			<audio id="audio-recording" controls></audio>
+
+		</div>
+
+		<div class="landscape-column" style="position: relative; height: 80vh;">
+			<div id="rhythm-container" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%;" tabindex="0">
+				<canvas id="rhythm-canvas">
+				</canvas>
+			</div>
+			<script src="/rhythm/rhythm.js"></script>
+		</div>
+	</div>
+
+	<h2 lang="en">What?</h2>
+	<p lang="en">This is an experiment of <a href="https://www.youtube.com/watch?v=pM-e_csNupM">key patterns</a> with a
+		ratio of φ. The music is made of long and short beats according to the <a
+			href="https://en.wikipedia.org/wiki/Fibonacci_word">Fibonacci word</a>: <span style="font-family: monospace;">long
+			short long, long short, long short long. long short long, long short. etc.</span> You can then think of the music
+		as having long and short measures that follow that same pattern.</p>
+	<p>This idea came about while trying to come up with a <a href="../unnatural">number system that doesn't use natural
+			numbers</a>.</p>
+
+	<script src="/js/phinary.js"></script>
+	<script src="musicTools.js"></script>
+	<script src="keyboard.js"></script>
+	<script>
+		const synthVolumeControl = document.querySelector("input[name='synth-volume']");
+		const drumVolumeControl = document.querySelector("input[name='drum-volume']");
+		const masterVolumeControl = document.querySelector("input[name='master-volume']");
+
+		const padContainer = document.getElementById("pad-container")
+
+		let myPadSet
+
+		const canvas = document.getElementById("music-canvas")
+		const context = canvas.getContext("2d")
+
+		let audioContext
+
+		// // recording example from https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/createMediaStreamDestination
+		let isRecording = false
+		let makeRecording = true
+		const chunks = [];
+		let recordingDestination
+		let mediaRecorder
+
+
+		const myTimer = fibonacciTimer
+		// const myTimer = binaryTimer
+
+		// Sample loading from https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Advanced_techniques
+		async function getFile(audioContext, filepath) {
+			const response = await fetch(filepath);
+			const arrayBuffer = await response.arrayBuffer();
+			const audioBuffer = await audioContext.decodeAudioData(arrayBuffer);
+			return audioBuffer;
+		}
+
+		async function setupSample(samplePath) {
+			const sample = await getFile(audioContext, samplePath);
+			return sample;
+		}
+
+		// setupSample("samples/clap1.wav").then((sample) => {
+		//   // loadingEl.style.display = "none";
+		//   playSample(audioContext, sample, 0)
+		// });
+
+		// let tempo = 60.0;
+		// let currentNote = 0; // The note we are currently playing
+		// let nextNoteTime = 0.0; // when the next note is due.
+		// function nextNote() {
+		//   const secondsPerBeat = 60.0 / tempo;
+
+		//   nextNoteTime += secondsPerBeat; // Add beat length to last beat time
+
+		//   // Advance the beat number, wrap to zero when reaching 4
+		//   currentNote = (currentNote + 1) % 4;
+		// }
+
+
+		let timerID;
+		const scheduleAheadTime = 0.1; // How far ahead to schedule audio (sec)
+		const lookahead = 25.0; // How frequently to call scheduling function (in milliseconds)
+		function scheduler() {
+			// While there are notes that will need to play before the next interval,
+			// schedule them and advance the pointer.
+			// while (nextNoteTime < audioContext.currentTime + scheduleAheadTime) {
+			//   // scheduleNote(currentNote, nextNoteTime);
+			//   nextNote();
+			// }
+			// for (const sampler of samplers) {
+			//   if (sampler.time < audioContext.currentTime + scheduleAheadTime) {
+			//     sampler.addNextPart()
+			//   }
+			// }
+			for (const name in padSets) {
+				const set = padSets[name]
+				if (set.sampleTrack.time < audioContext.currentTime + scheduleAheadTime) {
+					set.addNextPart()
+				}
 			}
-      function pauseAudio() {
-        myTimer.isPlaying = false
-        if (isRecording) {
-          mediaRecorder.requestData();
-          mediaRecorder.stop();
-          isRecording = false
-        }
-        audioContext.suspend()
-        window.clearTimeout(timerID);
+			timerID = setTimeout(scheduler, lookahead);
+		}
 
-        rhythmGame.pauseAudio()
-      }
-      function togglePlaying() {
-        myTimer.isPlaying ? pauseAudio() : playAudio()
-      }
-      // pauseAudio()
-    </script>
-    
-    
-  </body>
+
+		let playbackRate = 1;
+		function playSample(audioContext, audioBuffer, time, playbackRate, gainNode = mainGainNode) {
+			const sampleSource = new AudioBufferSourceNode(audioContext, {
+				buffer: audioBuffer,
+				playbackRate: playbackRate,
+			});
+			if (playbackRate) sampleSource.playbackRate.value = playbackRate;
+			sampleSource.connect(gainNode);
+			sampleSource.start(time);
+			return sampleSource;
+		}
+
+		let samplers = {}
+		let padSets = {}
+
+		let setupFuncs = [setupKeyboard];
+		function setup() {
+			audioContext = new AudioContext();
+			recordingDestination = audioContext.createMediaStreamDestination();
+			mediaRecorder = new MediaRecorder(recordingDestination.stream);
+			mediaRecorder.ondataavailable = (evt) => {
+				// Push each chunk (blobs) in an array
+				chunks.push(evt.data);
+			};
+			mediaRecorder.onstop = (evt) => {
+				// Make blob out of our blobs, and open it.
+				const blob = new Blob(chunks, { type: "audio/ogg; codecs=opus" });
+				document.getElementById("audio-recording").src = URL.createObjectURL(blob);
+			};
+
+			mainGainNode = audioContext.createGain();
+			mainGainNode.connect(audioContext.destination);
+			mainGainNode.connect(recordingDestination)
+			synthGainNode = audioContext.createGain();
+			synthGainNode.connect(mainGainNode)
+			drumGainNode = audioContext.createGain();
+			drumGainNode.connect(mainGainNode)
+
+			function updateVolume(gainNode, controlNode) {
+				gainNode.gain.value = controlNode.value;
+			}
+			synthVolumeControl.addEventListener("change", event => { updateVolume(synthGainNode, synthVolumeControl) });
+			drumVolumeControl.addEventListener("change", event => { updateVolume(drumGainNode, drumVolumeControl) });
+			masterVolumeControl.addEventListener("change", event => { updateVolume(mainGainNode, masterVolumeControl) });
+			updateVolume(synthGainNode, synthVolumeControl)
+			updateVolume(drumGainNode, drumVolumeControl)
+			updateVolume(mainGainNode, masterVolumeControl)
+
+
+			// for (const name in samplers) {
+			//   samplers[name].addUntilTime(300)
+			// }
+
+			function addSamplePadSet(name, sampleName, defaultPattern, level, sublevel, artist = undefined, preventOverlap = false) {
+				samplers[name] = new SampleTrack(sampleName, defaultPattern, sublevel, artist, preventOverlap, drumGainNode)
+				padSets[name] = new PadSet(name, level, sublevel, samplers[name], defaultPattern)
+			}
+
+			// golden
+			// addSamplePadSet('hat', "ch1.flac", "#.", -2, -3, new TimelineArtist("white"))
+			addSamplePadSet('hat', "closed-hat1", "#.", -2, -3, new TimelineArtist("white"))
+			addSamplePadSet('snare', "snare1", "..#...#.", 2, -2)
+			// addSamplePadSet('kick', "MSXKICK_019", "#.", 1, 0, undefined, true)
+			addSamplePadSet('kick', "kick1", "#..#.#..", 2, -2, undefined, true)
+			addSamplePadSet('clap', "clap1", "#....#....##.#..#.###", 4, -2, new TimelineArtist("#da4", 30, 7))
+
+			// // binary (4/4)
+			// // addSamplePadSet('hat', "ch1.flac", "#.", -2, -3, new TimelineArtist("white"))
+			// addSamplePadSet('hat', "closed-hat1", "#.", -3, -4, new TimelineArtist("white"))
+			// addSamplePadSet('snare', "snare1", "..#...#.", 1, -2)
+			// // addSamplePadSet('kick', "MSXKICK_019", "#.", 1, 0, undefined, true)
+			// addSamplePadSet('kick', "kick1", "#..#.#..", 1, -2, undefined, true)
+			// // addSamplePadSet('clap', "clap1", "#....#....##.#..#.###", 4, -2, new TimelineArtist("#da4", 30, 7))
+
+			for (const f of setupFuncs) {
+				f()
+			}
+		}
+
+		rhythmGame.rhythmContainer.addEventListener("keydown", function (event) {
+			if (event.code == "Space") {
+				togglePlaying()
+				event.preventDefault()
+			}
+		});
+
+		const m1 = new MonoMelody(["C4", "E4", "G4", "F4", "E4"], 3)
+		const m2 = new MonoMelody(["C4", "G4", "E4"], 2)
+		const m22 = new MonoMelody(["E4", "G4", "~"], 2)
+		const m3 = new MonoMelody(["C4", "D4", "G4"], 3)
+		const m4 = new MonoMelody(["F4", "E4", "D4"], 2)
+		const melodySynth = "triangle"
+		// const melodySynth = new SampleSynth("oldskool.wav", noteFreq[4]["C"])
+		const mm1 = new MonoMelody(["C4", "~", "G4", "F4", "~", "E4", "F4", "~"], 3, melodySynth)
+		// "C4 "
+		const mm2 = new MonoMelody([
+			"E4", "~", "~", "F4", "~", "~", "~", "~",
+			"G4", "F4", "~", "E4", "~", "~", "~", "~", "~", "~", "D4", "~", "~",
+			"~", "~", "E4", "D4", "~", "C4", "~", "~", "~", "~", "~", "~", "~"
+		], 4, melodySynth)
+		const mm3 = new MonoMelody(["E4", "D4", "~", "~", "~"], 2, melodySynth)
+		// const mySampleSynth = new SampleSynth("oldskool.wav", noteFreq[4]["C"])
+		const mySampleSynth = new SampleSynth("Toytown-C3-127-SPOWting.wav", noteFreq[4]["C"])
+		// const mySampleSynth = "triangle"
+		// const mySampleSynth = new SampleSynth("Short Pluck For Arps-C4-127-4JLK_1.wav", noteFreq[4]["C"])
+		// const arp1 = new MonoMelody(["D2", "G2", "A2", "D2", "G2", "A2", "G2", "A2"], 2, mySampleSynth)
+		// const arp2 = new MonoMelody(["C3", "B2", "A2", "G2", "A2"], 1, mySampleSynth)
+		// const arp12 = arp1.concat(arp2)
+		// const arp12 = new MonoSection([["E3", "A3", "C#4", "E3", "A3", "C#4", "A3", "C#4"], ["D4", "C#4", "B3", "A3", "B3"]], -2, 1, mySampleSynth)
+		const arp12 = new MonoSection([["D3", "G3", "A3", "D3", "G3", "A3", "G3", "A3"], ["C4", "B3", "A3", "G3", "A3"]], -2, 1, mySampleSynth)
+		const over1 = new MonoMelody([""])
+		function pause(level) {
+			return new MonoMelody(["."], level)
+		}
+
+		// Keyboard, pitch significance
+		const arrows11 = new RhythmChart("12312323", 2)
+		const arrows12 = new RhythmChart("43212", 1)
+		// Maybe interesting dance with legs crossing
+		// const arrows11 = new MyRhythm("12442112", 2)
+		// const arrows12 = new MyRhythm("34124", 1)
+		const arrows21 = new RhythmChart("1.43.23.", 3)
+		const arrows22 = new RhythmChart("2..3....43.2......1....32.1.......", 4)
+		const arrows23 = new RhythmChart("21...", 2)
+
+		function addMySong() {
+			// myTimer.playSequenceAtNextBeat([m1, m2, m1, m3, m22, m1, m4])
+			myTimer.playSequenceAtNextBeat([mm1, mm3, mm1, mm2, pause(5), mm1, mm3, mm1, mm2])
+			// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22])
+			myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
+			arp12.playBasicPattern(200, 0)
+			// playRepeatedPair(arrows11, arrows12, 200, 8)
+
+			let changeTime = myTimer.getNextBeat(6, 1)
+			if (myTimer === binaryTimer) changeTime = myTimer.getNextBeat(4, 1)
+
+
+			let hum = setupSample(getSamplePath("heaven_loop2.flac"))
+			hum.then((sample) => {
+				let sampleSource = playSample(audioContext, sample, changeTime, 2 ** (-2 / 12))
+				sampleSource.loop = true
+			})
+
+			let phaser = setupSample(getSamplePath("mid lifter Happy Hardcore FX 05"))
+			phaser.then((sample) => {
+				let sampleSource = playSample(audioContext, sample, changeTime - 3.8)
+			})
+		}
+
+		function time_to_x(t) { return 50 + t * 50 }
+		function draw() {
+			context.clearRect(0, 0, canvas.width, canvas.height)
+			context.fillStyle = "white"
+			context.fillRect(time_to_x(0), 0, 3, 100)
+			let now = 0
+			if (audioContext) now = audioContext.currentTime
+
+			// context.fillStyle = "green"
+			// for (let i = 0; i < basslineValues.length-1; i++) {
+			//   const pair = basslineValues[i];
+			//   const nextPair = basslineValues[i+1];
+
+			//   let time = pair[0] - now
+			//   let note = pair[1]
+			//   let endTime = nextPair[0] - now
+			//   let noteIndex = {"G3": -1, "A3": 0, "B3": 1, "C4": 2, "D4": 3}[note]
+
+			//   context.fillRect(time_to_x(time), 50-10*noteIndex, time_to_x(endTime)-time_to_x(time), 10)
+			// }
+
+			for (const name in samplers) {
+				samplers[name].draw(now)
+			}
+
+			if (myTimer.isPlaying) {
+				window.requestAnimationFrame(draw)
+			}
+		}
+
+		requestAnimationFrame(draw);
+
+		function playAudio() {
+			// Check if for whatever reason we weren't able to make the context yet
+			if (!audioContext) {
+				setup();
+				addMySong()
+			}
+
+			myTimer.isPlaying = true
+			if (makeRecording) {
+				isRecording = true
+				mediaRecorder.start()
+			}
+
+			// Check if context is in suspended state (autoplay policy)
+			if (audioContext.state === "suspended") {
+				audioContext.resume();
+			}
+
+			rhythmGame.setAudioContext(audioContext)
+			rhythmGame.playAudio()
+
+			currentNote = 0;
+			nextNoteTime = audioContext.currentTime;
+			scheduler(); // kick off scheduling
+			requestAnimationFrame(draw); // start the drawing loop.
+		}
+		function pauseAudio() {
+			myTimer.isPlaying = false
+			if (isRecording) {
+				mediaRecorder.requestData();
+				mediaRecorder.stop();
+				isRecording = false
+			}
+			audioContext.suspend()
+			window.clearTimeout(timerID);
+
+			rhythmGame.pauseAudio()
+		}
+		function togglePlaying() {
+			myTimer.isPlaying ? pauseAudio() : playAudio()
+		}
+		// pauseAudio()
+	</script>
+
+
+</body>
+
 </html>
