@@ -330,33 +330,33 @@
 		}
 
 		function addMySong() {
-			let m1 = new MonoMelody(["C4", "E4", "G4", "F4", "E4"], 3)
-			let m2 = new MonoMelody(["C4", "G4", "E4"], 2)
-			let m22 = new MonoMelody(["E4", "G4", "~"], 2)
-			let m3 = new MonoMelody(["C4", "D4", "G4"], 3)
-			let m4 = new MonoMelody(["F4", "E4", "D4"], 2)
+			let m1 = new MonoMelody("CEGFE", -1)
+			let m2 = new MonoMelody("CGE", -1)
+			let m22 = new MonoMelody("EG~", -1)
+			let m3 = new MonoMelody("CDG", 0)
+			let m4 = new MonoMelody("FED", -1)
 			let melodySynth = "triangle"
 			// let melodySynth = sampleSynths["oldskool"]
-			let mm1 = new MonoMelody(["C4", "~", "G4", "F4", "~", "E4", "F4", "~"], 3, melodySynth)
-			// "C4 "
-			let mm2 = new MonoMelody([
-				"E4", "~", "~", "F4", "~", "~", "~", "~",
-				"G4", "F4", "~", "E4", "~", "~", "~", "~", "~", "~", "D4", "~", "~",
-				"~", "~", "E4", "D4", "~", "C4", "~", "~", "~", "~", "~", "~", "~"
-			], 4, melodySynth)
-			let mm3 = new MonoMelody(["E4", "D4", "~", "~", "~"], 2, melodySynth)
-			// let mySampleSynth = sampleSynths["toytown"]
-			// let mySampleSynth = sampleSynths["oldskool"]
-			let mySampleSynth = "triangle"
-			// let mySampleSynth = sampleSynths["short pluck"]
-			// let arp1 = new MonoMelody(["D2", "G2", "A2", "D2", "G2", "A2", "G2", "A2"], 2, mySampleSynth)
-			// let arp2 = new MonoMelody(["C3", "B2", "A2", "G2", "A2"], 1, mySampleSynth)
+			let mm1 = new MonoMelody("C~GF~EF~", -1, melodySynth)
+			let mm2 = new MonoMelody(
+				"E~~F~~~~GF~E~~~~~~D~~~~ED~C~~~~~~~",
+				-3, melodySynth
+			)
+			let mm3 = new MonoMelody("ED~~~", -1, melodySynth)
+
+			// let arpSynth = sampleSynths["toytown"]
+			// let arpSynth = sampleSynths["oldskool"]
+			let arpSynth = "triangle"
+			// let arpSynth = sampleSynths["short pluck"]
+			// let arp1 = new MonoMelody("D2 G2 A2 D2 G2 A2 G2 A2"], -1, arpSynth)
+			// let arp2 = new MonoMelody("C3 B2 A2 G2 A2"], -1, arpSynth)
 			// let arp12 = arp1.concat(arp2)
-			// let arp12 = new MonoSection([["E3", "A3", "C#4", "E3", "A3", "C#4", "A3", "C#4"], ["D4", "C#4", "B3", "A3", "B3"]], -2, 1, mySampleSynth)
-			let arp12 = new MonoSection([["D3", "G3", "A3", "D3", "G3", "A3", "G3", "A3"], ["C4", "B3", "A3", "G3", "A3"]], -2, 1, mySampleSynth)
-			let over1 = new MonoMelody([""])
+			// let arp12 = new MonoSection(["E3 A3 C#4 E3 A3 C#4 A3 C#4", "D4 C#4 B3 A3 B3"], -2, 1, arpSynth)
+			let arp12 = new MonoSection(["3 DGADGAGA", "3 C'BAGA"], -2, 1, arpSynth)
+			console.log(arp12.melodies[0])
+			let over1 = new MonoMelody("")
 			function pause(level) {
-				return new MonoMelody(["."], level)
+				return new MonoMelody(".", level)
 			}
 
 			// Keyboard, pitch significance
@@ -373,7 +373,7 @@
 			// myTimer.playSequenceAtNextBeat([m1, m2, m1, m3, m22, m1, m4])
 			myTimer.playSequenceAtNextBeat([mm1, mm3, mm1, mm2, pause(5), mm1, mm3, mm1, mm2])
 			// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22])
-			myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
+			// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
 			arp12.playBasicPattern(200, 0)
 			// playRepeatedPair(arrows11, arrows12, 200, 8)
 

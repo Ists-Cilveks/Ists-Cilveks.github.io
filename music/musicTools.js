@@ -105,7 +105,6 @@ class PadSet {
 }
 
 const fibonacciBarLength = 3.6
-// The element that knows the metric hierarchy. Ideally everything should be written so that just by changing this you can also write songs in 4/4, 3/4, silver ratio etc.
 const fibonacciTimer = {
   isPlaying: false,
   barLength: fibonacciBarLength,
@@ -122,10 +121,14 @@ const fibonacciTimer = {
     return new Phinary(from / this.beatLength).getNextAtLevel(level + 1).v * this.beatLength
   },
   getBeatTime(n, level = 0) {
-    return Phinary.fromBeatNumber(n, level).v
+    return Phinary.fromBeatNumber(n, level).v * this.beatLength
   },
   beatsBetweenLevels(upper, lower) {
     return FIB.sequence[upper - lower]
+  },
+  levelOfLength(n) {
+    // Determine the level of a pattern from its length
+    return FIB.reverse[n]
   },
 
   extendRhythm(rhythm) {
@@ -199,10 +202,14 @@ const binaryTimer = {
     return Math.ceil(from / this.getBeatLength(0, level)) * this.getBeatLength(0, level)
   },
   getBeatTime(n, level = 0) {
-    return this.getUnitLength(level) * n
+    return this.getUnitLength(level) * n * this.beatLength
   },
   beatsBetweenLevels(upper, lower) {
     return 2 ** (upper - lower)
+  },
+  levelOfLength(n) {
+    // Determine the level of a pattern from its length
+    return Math.round(Math.log2(n))
   },
 
   extendRhythm(rhythm) {
@@ -317,23 +324,92 @@ class FixedPlayer {
 // }
 
 class MonoMelody extends FixedPlayer {
-  constructor(pattern, level = 4, synth = new OscillatorSynth()) {
+  constructor(pattern, noteLevel = 1, synth = new OscillatorSynth()) {
+    // Parsing the pattern
+    let freqs = []
+    let state = "blank"
+    let octave = 4
+    let curOctave = octave
+    let curTone = undefined
+    const letterTones = { "A": 0, "B": 2, "C": -9, "D": -7, "E": -5, "F": -4, "G": -2 }
+    function endCurNote() {
+      if (state == "blank") return
+      freqs.push(440 * 2 ** (curOctave - 4 + curTone / 12))
+      state = "blank"
+      curOctave = octave
+      curTone = undefined
+    }
+    for (let i = 0; i < pattern.length; i++) {
+      const c = pattern[i]
+
+      if ("0" <= c && c <= "9") {
+        // Set lasting octave
+        if (state == "blank") {
+          octave = Number(c)
+          curOctave = octave
+        }
+        // Set temporary octave
+        else if (state == "named note") {
+          curOctave = Number(c)
+          endCurNote()
+        }
+      }
+      else if ("A" <= c && c <= "G") {
+        endCurNote()
+        curTone = letterTones[c]
+        state = "named note"
+      }
+      else if ("a" <= c && c <= "g") {
+        endCurNote()
+        curTone = letterTones[c.toUpperCase()]
+        curOctave -= 1
+        state = "named note"
+      }
+      else if (c == " " || c == "\n" || c == "\t") {
+        endCurNote()
+      }
+      else if (c == "~" || c == ".") {
+        endCurNote()
+        freqs.push(c)
+      }
+      else if (state == "named note") {
+        switch (c) {
+          case "'":
+            curOctave += 1
+            break
+          case ",":
+            curOctave -= 1
+            break
+          case "#":
+            curTone += 1
+            break
+          default:
+            console.error("Parsing error: unexpected symbol \"" + c + "\" after named note")
+        }
+      }
+      else {
+        console.error("Parsing error: unexpected symbol in " + state + " state: \"" + c + "\"")
+      }
+    }
+    endCurNote()
+
+    // Level of melody
+    let level = myTimer.levelOfLength(freqs.length) + noteLevel
     super(level)
+    this.noteLevel = noteLevel
     this.pattern = pattern
+    this.freqs = freqs
+
+    // Getting the synth
     if (typeof (synth) === "string") this.synth = new OscillatorSynth(synth)
     else this.synth = synth
   }
 
   play(time) {
-    this.endTime = time + this.duration
-    const unit = this.duration / myTimer.getBeatTime(this.pattern.length)
-    // console.log(this.duration);          
-    // console.log(myTimer.getBeatTime([this.pattern.length]);          
-    // console.log(this.pattern.length);          
-    // console.log(unit);          
     let current = 0
     let beat = 0
     let activeNotes = []
+    this.endTime = time + this.duration
 
     function stopActiveNotes() {
       for (const osc of activeNotes) {
@@ -341,9 +417,11 @@ class MonoMelody extends FixedPlayer {
       }
     }
 
-    for (const note of this.pattern) {
+    for (const note of this.freqs) {
       beat++
-      let next = unit * myTimer.getBeatTime(beat)
+
+      let next = myTimer.getBeatTime(beat, this.noteLevel)
+      // let next = unit * myTimer.getBeatTime(beat)
       if (note == "~") { // Keep playing
 
       }
@@ -353,12 +431,12 @@ class MonoMelody extends FixedPlayer {
         if (note == ".") {
 
         }
+        else if (typeof (note) == "number") {
+          // activeNotes = this.synth.playFreq(time+current, note, time+next)
+          activeNotes = this.synth.playFreq(time + current, note, undefined)
+        }
         else {
-          let freq
-          if (note.length == 2) freq = noteFreq[note[1]][note[0]]
-          else if (note.length == 3) freq = noteFreq[note[2]][note[0] + note[1]]
-          // activeNotes = this.synth.playFreq(time+current, freq, time+next)
-          activeNotes = this.synth.playFreq(time + current, freq, undefined)
+          console.error("Invalid value in melody: " + note)
         }
       }
       current = next
@@ -386,7 +464,8 @@ class MonoMelody extends FixedPlayer {
 }
 
 class RhythmChart extends FixedPlayer {
-  constructor(pattern, level = 4, game = rhythmGame) {
+  constructor(pattern, noteLevel = 1, game = rhythmGame) {
+    let level = myTimer.levelOfLength(pattern.length) + noteLevel
     super(level)
     this.pattern = pattern
     this.game = game
@@ -402,7 +481,6 @@ class RhythmChart extends FixedPlayer {
   play(time) {
     this.data["HitObjects"] = []
     this.endTime = time + this.duration
-    const unit = this.duration / myTimer.getBeatTime(this.pattern.length)
     let current = 0
     let beat = new Zeckendorf()
     // let activeNotes = []
@@ -416,7 +494,7 @@ class RhythmChart extends FixedPlayer {
     for (const note of this.pattern) {
       let level = beat.getLevel()
       beat.increment()
-      let next = unit * myTimer.getBeatTime(beat.n)
+      let next = myTimer.getBeatTime(beat.n, this.noteLevel)
       if (note == "~") { // Keep playing
 
       }
@@ -465,8 +543,7 @@ class MonoSection {
     this.prominence = prominence
     this.melodies = []
     for (const pat of patterns) {
-      let level = noteLevel + FIB.reverse[pat.length]
-      this.melodies.push(new MonoMelody(pat, level, this.soundType))
+      this.melodies.push(new MonoMelody(pat, noteLevel, this.soundType))
     }
   }
 
