@@ -120,7 +120,15 @@
 				</div>
 			</div>
 
-			<button style="font-size: 120%;" class="basic-btn" onclick="togglePlaying()">Play/Pause</button>
+			<div class="settingsBar">
+				<div>Song select:
+					<select name="song-select">
+						<option value="bonfire" selected>Bonfire</option>
+						<option value="wip">WIP</option>
+					</select>
+				</div>
+				<button style="font-size: 180%;" class="basic-btn" onclick="togglePlaying()">Play/Pause</button>
+			</div>
 			<p>(The keyboard doesn't work while the beat isn't playing. Also it'll end eventually, and then you have to refresh the page.)</p>
 
 			<h2 lang="en">Pads</h2>
@@ -322,67 +330,97 @@
 		}
 
 		function addMySong() {
-			let m1 = new MonoMelody("CEGFE", -1)
-			let m2 = new MonoMelody("CGE", -1)
-			let m22 = new MonoMelody("EG~", -1)
-			let m3 = new MonoMelody("CDG", 0)
-			let m4 = new MonoMelody("FED", -1)
-			let melodySynth = "triangle"
-			// let melodySynth = sampleSynths["oldskool"]
-			let mm1 = new MonoMelody("C~GF~EF~", -1, melodySynth)
-			let mm2 = new MonoMelody(
-				"E~~F~~~~GF~E~~~~~~D~~~~ED~C~~~~~~~",
-				-3, melodySynth
-			)
-			let mm3 = new MonoMelody("ED~~~", -1, melodySynth)
+			let songSelect = document.querySelector("select[name='song-select']")
+			let songName = songSelect.options[songSelect.selectedIndex].value
 
-			// let arpSynth = sampleSynths["toytown"]
-			// let arpSynth = sampleSynths["oldskool"]
-			let arpSynth = "triangle"
-			// let arpSynth = sampleSynths["short pluck"]
-			// let arp1 = new MonoMelody("D2 G2 A2 D2 G2 A2 G2 A2"], -1, arpSynth)
-			// let arp2 = new MonoMelody("C3 B2 A2 G2 A2"], -1, arpSynth)
-			// let arp12 = arp1.concat(arp2)
-			// let arp12 = new MonoSection(["E3 A3 C#4 E3 A3 C#4 A3 C#4", "D4 C#4 B3 A3 B3"], -2, 1, arpSynth)
-			let arp12 = new MonoSection(["3 DGADGAGA", "3 C'BAGA"], -2, 1, arpSynth)
-			console.log(arp12.melodies[0])
-			let over1 = new MonoMelody("")
-			function pause(level) {
-				return new MonoMelody(".", level)
+			if (songName == "bonfire") {
+				let m1 = new MonoMelody("CEGFE", -1)
+				let m2 = new MonoMelody("CGE", -1)
+				let m22 = new MonoMelody("EG~", -1)
+				let m3 = new MonoMelody("CDG", 0)
+				let m4 = new MonoMelody("FED", -1)
+				let melodySynth = "triangle"
+				// let melodySynth = sampleSynths["oldskool"]
+				let mm1 = new MonoMelody("C~GF~EF~", -1, melodySynth)
+				let mm2 = new MonoMelody(
+					"E~~F~~~~GF~E~~~~~~D~~~~ED~C~~~~~~~",
+					-3, melodySynth
+				)
+				let mm3 = new MonoMelody("ED~~~", -1, melodySynth)
+	
+				// let arpSynth = sampleSynths["toytown"]
+				// let arpSynth = sampleSynths["oldskool"]
+				let arpSynth
+				if (true) arpSynth = "triangle"
+				// let arpSynth = sampleSynths["short pluck"]
+				// let arp1 = new MonoMelody("D2 G2 A2 D2 G2 A2 G2 A2"], -1, arpSynth)
+				// let arp2 = new MonoMelody("C3 B2 A2 G2 A2"], -1, arpSynth)
+				// let arp12 = arp1.concat(arp2)
+				// let arp12 = new MonoSection(["E3 A3 C#4 E3 A3 C#4 A3 C#4", "D4 C#4 B3 A3 B3"], -2, 1, arpSynth)
+				let arp12 = new MonoSection(["3 DGADGAGA", "3 C'BAGA"], -2, 1, arpSynth)
+				console.log(arp12.melodies[0])
+				let over1 = new MonoMelody("")
+				function pause(level) {
+					return new MonoMelody(".", level)
+				}
+	
+				// Keyboard, pitch significance
+				let arrows11 = new RhythmChart("12312323", 2)
+				let arrows12 = new RhythmChart("43212", 1)
+				// Maybe interesting dance with legs crossing
+				// let arrows11 = new MyRhythm("12442112", 2)
+				// let arrows12 = new MyRhythm("34124", 1)
+				let arrows21 = new RhythmChart("1.43.23.", 3)
+				let arrows22 = new RhythmChart("2..3....43.2......1....32.1.......", 4)
+				let arrows23 = new RhythmChart("21...", 2)
+	
+	
+				// myTimer.playSequenceAtNextBeat([m1, m2, m1, m3, m22, m1, m4])
+				myTimer.playSequenceAtNextBeat([mm1, mm3, mm1, mm2, pause(5), mm1, mm3, mm1, mm2])
+				// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22])
+				// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
+				arp12.playBasicPattern(200, 0)
+				// playRepeatedPair(arrows11, arrows12, 200, 8)
+	
+				let changeTime = myTimer.getNextBeat(6, 1)
+				if (myTimer === binaryTimer) changeTime = myTimer.getNextBeat(4, 1)
+	
+	
+				let hum = setupSample(getSamplePath("heaven_loop2.flac"))
+				hum.then((sample) => {
+					let sampleSource = playSample(audioContext, sample, changeTime, 2 ** (-2 / 12))
+					sampleSource.loop = true
+				})
+	
+				let phaser = setupSample(getSamplePath("mid lifter Happy Hardcore FX 05"))
+				phaser.then((sample) => {
+					let sampleSource = playSample(audioContext, sample, changeTime - 3.8)
+				})
 			}
+			else if (songName == "wip") {
+				padSets['hat'].setPadsFromString("..")
+				padSets['snare'].setPadsFromString(".##...#.")
+				padSets['kick'].setPadsFromString("#.##.#.#")
+				padSets['clap'].setPadsFromString("#.......#....#.....##")
 
-			// Keyboard, pitch significance
-			let arrows11 = new RhythmChart("12312323", 2)
-			let arrows12 = new RhythmChart("43212", 1)
-			// Maybe interesting dance with legs crossing
-			// let arrows11 = new MyRhythm("12442112", 2)
-			// let arrows12 = new MyRhythm("34124", 1)
-			let arrows21 = new RhythmChart("1.43.23.", 3)
-			let arrows22 = new RhythmChart("2..3....43.2......1....32.1.......", 4)
-			let arrows23 = new RhythmChart("21...", 2)
+				// let melodySynth = sampleSynths["oldskool"]
+				let melodySynth = "square"
+				let mm1 = new MonoMelody(
+				 "C~~~~ GGG F~~~~  EEE F~~~~  DDD G~~~~ F~F~F\
+					C~~~~ GGG F~~~~  EEE D~D~D\
+					C~~~~ GGG F~~~~  EEE F~~~~  GGGC'~~C~ C~~~~", -3, melodySynth)
+				myTimer.playSequenceAtNextBeat([mm1])
 
-
-			// myTimer.playSequenceAtNextBeat([m1, m2, m1, m3, m22, m1, m4])
-			myTimer.playSequenceAtNextBeat([mm1, mm3, mm1, mm2, pause(5), mm1, mm3, mm1, mm2])
-			// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22])
-			// myTimer.playSequenceAtNextBeat([arrows21, arrows23, arrows21, arrows22, arrows11, arrows12, arrows11, arrows11, arrows12, arrows21, arrows23])
-			arp12.playBasicPattern(200, 0)
-			// playRepeatedPair(arrows11, arrows12, 200, 8)
-
-			let changeTime = myTimer.getNextBeat(6, 1)
-			if (myTimer === binaryTimer) changeTime = myTimer.getNextBeat(4, 1)
-
-
-			let hum = setupSample(getSamplePath("heaven_loop2.flac"))
-			hum.then((sample) => {
-				let sampleSource = playSample(audioContext, sample, changeTime, 2 ** (-2 / 12))
-				sampleSource.loop = true
-			})
-
-			let phaser = setupSample(getSamplePath("mid lifter Happy Hardcore FX 05"))
-			phaser.then((sample) => {
-				let sampleSource = playSample(audioContext, sample, changeTime - 3.8)
-			})
+				let harmSynth = "sawtooth"
+				let harms = [ //    I  V vi IV   I  V IV  I  V vi IV   I
+					new MonoMelody("3 CC b CC CCC  CC b CC  CC b CC CCC  CC", 0, harmSynth),
+					new MonoMelody("3 EE D EE FFF  EE D FF  EE D EE FFF  EE", 0, harmSynth),
+					new MonoMelody("3 GG G AA AAA  GG G AA  GG G AA AAA  GG", 0, harmSynth),
+				]
+				for (const harm of harms) {
+					myTimer.playSequenceAtNextBeat([harm])
+				}
+			}
 		}
 
 		function time_to_x(t) { return 50 + t * 50 }

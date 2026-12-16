@@ -33,11 +33,26 @@ class PadSet {
     this.makePads()
   }
 
+  setPadState(n, state) {
+    if (state) {
+      this.pads[n].setAttribute("data-selected", "")
+    }
+    else {
+      this.pads[n].removeAttribute("data-selected")
+    }
+  }
+
   padIsActive(n) {
     return this.pads[n].hasAttribute("data-selected")
   }
 
-  updateSampleTrack() {
+  setPadsFromString(newState) {
+    for (let i = 0; i < newState.length; i++) {
+      this.setPadState(i, newState[i] == "#")
+    }
+  }
+
+  updatePadsFromHTML() {
     let str = ""
     for (let i = 0; i < this.numPads; i++) {
       str += this.padIsActive(i) ? "#" : "."
@@ -45,8 +60,9 @@ class PadSet {
     this.sampleTrack.pattern = str
   }
 
+
   addNextPart(t = audioContext.currentTime) {
-    this.updateSampleTrack()
+    this.updatePadsFromHTML()
     this.sampleTrack.addNextPart()
   }
 
