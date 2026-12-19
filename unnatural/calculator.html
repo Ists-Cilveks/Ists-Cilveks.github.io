@@ -63,7 +63,7 @@
     <div class="hr"></div>
 
     <p>
-      <p>Enter an Unnatural formula. Substitute Unnatural digits with 1–9. Supports <code>+</code>, <code>*</code>, <code>**</code>, <code>^</code></p>
+      <p>Enter an Unnatural formula. Unnatural digits are written using <code>1</code>–<code>9</code>. Supports <code>-</code>, <code>+</code>, <code>/</code>, <code>*</code>, <code>//</code>, <code>**</code>, <code>^</code>. Order of operations may be unexpected.</p>
 
       <!-- <textarea style="width: 100%; max-width: 100%;" name="in-free" id="in-free">43</textarea> -->
       <div class="unnatural-free-input" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()"> </div>
@@ -123,10 +123,14 @@
         }
 
         readInputs() {
-          // this.inputHTML = this.input.innerHTML
-          this.inputHTML = this.input.childNodes[0].textContent
-          if (this.inputHTML == "" || this.inputHTML == " ") this.inputHTML = "1"
-          this.inputHTML = this.inputHTML.replaceAll(",", ".")
+          // this.inputString = this.input.innerHTML
+          this.inputString = this.input.childNodes[0].textContent
+          if (this.inputString == "" || this.inputString == " ") this.inputString = "1"
+          this.inputString = this.inputString.
+            replace(/\s+/g, "").
+            replaceAll(",", ".").
+            replaceAll("**", "⊙").
+            replaceAll("//", "⊘")
         }
 
         parseString(my_str) {
@@ -135,8 +139,11 @@
           let foundOperators = false
           
           for (const op of [
+              ["-", 0, (a,b)=>a-b],
               ["+", 0, (a,b)=>a+b],
+              ["/", 1, (a,b)=>a/b],
               ["*", 1, (a,b)=>a*b],
+              ["⊘", phi, (a,b)=>phi**(Math.log(a)/Math.log(b))],
               ["⊙", phi, (a,b)=>phi**(Math.log(a)*Math.log(b)/logphi/logphi)],
               ["^", undefined, (a,b)=>a**b],
           ]
@@ -171,17 +178,19 @@
         }
 
         parseInputs() {
-          let res = this.inputHTML
-          res = res.replaceAll("**", "⊙")
-          res = res.replace(/\s+/g, "")
+          let res = this.inputString
           this.parse = this.parseString(res)
         }
 
         updateDisplay() {
           this.display.innerHTML = ""
-          const calculatorTransformations = {"*": " · "}
+          const calculatorTransformations = {
+            "*": " · ",
+            "⊘": "//",
+            "⊙": "··",
+          }
 
-          for (const char of this.inputHTML) {
+          for (const char of this.inputString) {
             let el
             if (char in Unnatural.inputTransformations) {
               el = Unnatural.digit_svg(Unnatural.inputTransformations[char])
