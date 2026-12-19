@@ -23,7 +23,7 @@
       .unnatural-container {
         font-size: 130%;
       }
-      .unnatural-free-container {
+      .unnatural-free-input {
         border: 2px inset;
         padding: 0.1em;
       }
@@ -63,10 +63,17 @@
     <div class="hr"></div>
 
     <p>
+      <p>Enter an Unnatural formula. Substitute Unnatural digits with 1–9. Supports <code>+</code>, <code>*</code>, <code>**</code>, <code>^</code></p>
+
       <!-- <textarea style="width: 100%; max-width: 100%;" name="in-free" id="in-free">43</textarea> -->
-      <div class="unnatural-free-container" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()">43</div>
-      <span style="margin-right: 1em;">Result:</span>
-      <span class="output unnatural-container" id="out-free"></span>
+      <div class="unnatural-free-input" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()"> </div>
+      <div class="unnatural-free-display output unnatural-container" style="width: 100%;" id="display-free"></div>
+      
+      <span style="margin-right: 0.2em;">=</span>
+      <span class="output unnatural-container" id="out-free-unnatural"></span>
+      <br>
+      <span style="margin-right: 0.2em;">=</span>
+      <span class="output" id="out-free-decimal"></span>
     </p>
     
     <script src="unnatural.js"></script>
@@ -107,32 +114,101 @@
       let myCalcContainer = new CalcContainer(...elements)
 
       class FreeCalcContainer {
-        constructor(input, output) {
+        constructor(input, display, outputDecimal, outputUnnatural) {
           this.input = input
-          this.output = output
+          this.display = display
+          this.outputDecimal = outputDecimal
+          this.outputUnnatural = outputUnnatural
           this.update()
         }
 
         readInputs() {
-          this.inputHTML = this.input.innerHTML
-          // console.log(this.inputHTML);
-          
+          // this.inputHTML = this.input.innerHTML
+          this.inputHTML = this.input.childNodes[0].textContent
+          if (this.inputHTML == "" || this.inputHTML == " ") this.inputHTML = "1"
+          this.inputHTML = this.inputHTML.replaceAll(",", ".")
         }
 
+        parseString(my_str) {
+          let runningParse = {"subparses": [], "full_string": my_str}
+
+          let foundOperators = false
+          
+          for (const op of [
+              ["+", 0, (a,b)=>a+b],
+              ["*", 1, (a,b)=>a*b],
+              ["⊙", phi, (a,b)=>phi**(Math.log(a)*Math.log(b)/logphi/logphi)],
+              ["^", undefined, (a,b)=>a**b],
+          ]
+          ) {
+            const symbol = op[0]
+            if (my_str.indexOf(symbol) == -1) continue // Character not found
+            
+            my_str = my_str.split(symbol)
+
+            const unit = op[1]
+            const operation = op[2]
+
+            let res = undefined
+            for (const sub of my_str) {
+              let subparse = this.parseString(sub)
+              runningParse.subparses.push(subparse)
+
+              if (res === undefined) res = subparse.res
+              else if (subparse.res !== undefined) res = operation(res, subparse.res)
+              // else leave res as it is
+            }
+            runningParse.res = res
+            foundOperators = true
+            break
+          }
+
+          if (!foundOperators) {
+            runningParse.res = Unnatural.to_float(my_str)
+          }
+
+          return runningParse
+        }
+
+        parseInputs() {
+          let res = this.inputHTML
+          res = res.replaceAll("**", "⊙")
+          res = res.replace(/\s+/g, "")
+          this.parse = this.parseString(res)
+        }
+
+        updateDisplay() {
+          this.display.innerHTML = ""
+          const calculatorTransformations = {"*": " · "}
+
+          for (const char of this.inputHTML) {
+            let el
+            if (char in Unnatural.inputTransformations) {
+              el = Unnatural.digit_svg(Unnatural.inputTransformations[char])
+            }
+            else if (char in calculatorTransformations) {
+              el = document.createTextNode(calculatorTransformations[char])
+            }
+            else {
+              el = document.createTextNode(char)
+            }
+            this.display.appendChild(el)
+          }
+        }
         
 
         update() {
-          Unnatural.replaceDigits(this.input)
+          // Unnatural.replaceDigits(this.input)
           this.readInputs()
-          // this.res = phi**(Math.log(this.v1)*Math.log(this.v2)/logphi/logphi)
-          // this.output0.innerHTML = this.res
-          // Unnatural.writeUnnaturalToOutput(this.output1, this.v1)
-          // Unnatural.writeUnnaturalToOutput(this.output2, this.v2)
-          // Unnatural.writeUnnaturalToOutput(this.output3, this.res)
+          this.parseInputs()
+          this.updateDisplay()
+          
+          this.outputDecimal.innerHTML = this.parse.res
+          Unnatural.writeUnnaturalToOutput(this.outputUnnatural, this.parse.res)
         }
       }
 
-      const myFreeCalcContainer = new FreeCalcContainer(document.getElementById("in-free"), document.getElementById("out-free"))
+      const myFreeCalcContainer = new FreeCalcContainer(document.getElementById("in-free"), document.getElementById("display-free"), document.getElementById("out-free-decimal"), document.getElementById("out-free-unnatural"))
 
     </script>
     

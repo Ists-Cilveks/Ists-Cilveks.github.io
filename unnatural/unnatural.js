@@ -50,6 +50,28 @@ const Unnatural = {
     return text
   },
 
+  to_float: function(s) {
+    if (s == "" || s == ".") return undefined
+    let newS = ""
+    for (let i = 0; i < s.length; i++) {
+      newS += this.inputTransformations[s[i]]
+    }
+    s = newS
+    s = s.split(".")
+    let integerPart = s[0]
+    let res
+    if (integerPart == "") res = 0
+    else res = Number.parseInt(integerPart, this.base)
+    if (s.length > 1) {
+      let pastDecimal = s[1]
+      if (pastDecimal != "") {
+        let fractionalPart = Number.parseInt(pastDecimal, this.base)
+        res += fractionalPart / this.base ** pastDecimal.length
+      }
+    }
+    return Math.exp(res*logphi) // Interpret number in base 9
+  },
+
   represent_standard: function(v) {
     return (Math.log(v)/logphi).toString(this.base) // Represent in base 9
   },
