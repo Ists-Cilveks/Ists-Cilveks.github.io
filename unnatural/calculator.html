@@ -63,7 +63,7 @@
     <div class="hr"></div>
 
     <p>
-      <p>Enter an Unnatural formula. Unnatural digits are written using <code>1</code>–<code>9</code>. Supports <code>-</code>, <code>+</code>, <code>/</code>, <code>*</code>, <code>//</code>, <code>**</code>, <code>^</code>. Order of operations may be unexpected.</p>
+      <p>Enter an Unnatural formula. Unnatural digits are written using <code>1</code>–<code>9</code>. Supports <code>()</code>, <code>-</code>, <code>+</code>, <code>/</code>, <code>*</code>, <code>//</code>, <code>**</code>, <code>^</code>. Order of operations may be unexpected.</p>
 
       <!-- <textarea style="width: 100%; max-width: 100%;" name="in-free" id="in-free">43</textarea> -->
       <div class="unnatural-free-input" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()"> </div>
@@ -124,22 +124,46 @@
 
         readInputs() {
           // this.inputString = this.input.innerHTML
-          this.inputString = this.input.childNodes[0].textContent
-          if (this.inputString == "" || this.inputString == " ") this.inputString = "1"
-          this.inputString = this.inputString.
-            replace(/\s+/g, "").
-            replaceAll(",", ".").
-            replaceAll("**", "⊙").
-            replaceAll("//", "⊘")
+          let s = this.input.childNodes[0].textContent
+          if (s == "" || s == " ") s = "1"
+          s = s
+            // Remove whitespace 
+            .replace(/\s+/g, "") // I may want to move this to the parser if maybe I want spaces to show up in the Unnatural display
+            // Fuck commas
+            .replaceAll(",", ".")
+            // Turn paired symbols into single symbols
+            .replaceAll("**", "⊙")
+            .replaceAll("//", "⊘")
+            // // Unarify subtraction, division
+            // .replaceAll("-", "+-")
+            // .replaceAll("/", "*/")
+            // .replaceAll("⊘", "⊙⊘")
+          
+          // Pair up parentheses
+          let numOpening = (s.match(/\(/g) || []).length
+          let numClosing = (s.match(/\)/g) || []).length
+          if (numOpening > numClosing) s = s + ")".repeat(numOpening - numClosing)
+          if (numClosing > numOpening) s = "(".repeat(numClosing - numOpening) + s
+
+          this.inputString = s
         }
 
         parseString(my_str) {
           let runningParse = {"subparses": [], "full_string": my_str}
 
-          let foundOperators = false
+          // Look for parentheses
+          if (my_str[0] == "(" && my_str[my_str.length-1] == ")") {
+            let parse = this.parseString(my_str.slice(1, my_str.length-1))
+            runningParse.subparses.push(parse)
+            runningParse.res = parse.res
+            runningParse.op = "()"
+            return runningParse
+          }
           
+          // Look for operators
+          let foundOperators = false
           for (const op of [
-              ["-", 0, (a,b)=>a-b],
+              ["-", undefined, (a,b)=>a-b],
               ["+", 0, (a,b)=>a+b],
               ["/", 1, (a,b)=>a/b],
               ["*", 1, (a,b)=>a*b],
@@ -149,15 +173,31 @@
           ]
           ) {
             const symbol = op[0]
-            if (my_str.indexOf(symbol) == -1) continue // Character not found
+
+            let nestingDepth = 0
+            let acc = ""
+            let split = []
             
-            my_str = my_str.split(symbol)
+            for (const char of my_str) {
+              if (char == "(") nestingDepth++
+              else if (char == ")") nestingDepth--
+              else if (char == symbol && nestingDepth == 0) {
+                split.push(acc)
+                acc = ""
+                foundOperators = true
+                continue
+              }
+              acc += char
+            }
+            split.push(acc)
+            if (!foundOperators) continue
+
 
             const unit = op[1]
             const operation = op[2]
 
-            let res = undefined
-            for (const sub of my_str) {
+            let res = unit
+            for (const sub of split) {
               let subparse = this.parseString(sub)
               runningParse.subparses.push(subparse)
 
@@ -166,15 +206,16 @@
               // else leave res as it is
             }
             runningParse.res = res
-            foundOperators = true
-            break
+            runningParse.op = op
+
+            return runningParse
           }
 
+          // A number is left
           if (!foundOperators) {
             runningParse.res = Unnatural.to_float(my_str)
+            return runningParse
           }
-
-          return runningParse
         }
 
         parseInputs() {
