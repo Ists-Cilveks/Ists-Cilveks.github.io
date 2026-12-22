@@ -85,3 +85,15 @@ function setLanguage(language) {
 }
 
 resetLanguageFromURL()
+
+// Takes all the ifJS elements and makes their contents visible in a div. This is mainly so js-disabled browsers would show a reasonable webpage (in English only) instead of interspersing all languages.
+window.onload = function() {
+  let templates = document.getElementsByClassName("ifJS")
+  for (var i = templates.length - 1; i >= 0; --i) {
+    const template = templates[i]
+    // let newEl = document.createElement("div")
+    // newEl.innerHTML = template.innerHTML
+    template.insertAdjacentHTML("afterend", template.innerHTML)
+    template.remove()
+  }
+}
