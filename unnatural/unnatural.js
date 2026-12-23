@@ -7,6 +7,10 @@ const Unnatural = {
     "0":"1", "1":"φ", "2":"θ", "3":"ᘔ", "4":"ᘔ<sub>φ</sub>", "5":"ᘔ<sub>θ</sub>", "6":"ε", "7":"ε<sub>φ</sub>", "8":"ε<sub>θ</sub>",
     ".":".", "-":"/",
   },
+  // altTexts:{"0":"one", "1":"phi", "2":"theta", "3":"ona", "4":"ophi", "5":"othey", "6":"epsilon", "7":"epsiphi", "8":"epsithey",
+  // ".":"point", "-":"slash",},
+  altTexts:{"1":"one", "2":"phi", "3":"theta", "4":"ona", "5":"ophi", "6":"othey", "7":"epsilon", "8":"epsiphi", "9":"epsithey",
+  "dot":"point", "-":"slash",},
   inputTransformations: {"1":"0","2":"1","3":"2","4":"3","5":"4","6":"5","7":"6","8":"7","9":"8",".":".","-":"/"},
 
   digit_utf8: function(d){
@@ -42,6 +46,9 @@ const Unnatural = {
       container.appendChild(svg)
       svg.style = "height: "+h_em+"em; position: absolute; left: -0.13em;"
       svg.setAttribute("viewBox", "0 0 1000 1000")
+      var title = document.createElementNS("http://www.w3.org/2000/svg", 'title')
+      title.innerHTML = this.altTexts[d]
+      svg.appendChild(title)
       var use = document.createElementNS("http://www.w3.org/2000/svg", 'use')
       use.setAttributeNS("http://www.w3.org/1999/xlink", "xlink:href", "#"+id)
       svg.appendChild(use)

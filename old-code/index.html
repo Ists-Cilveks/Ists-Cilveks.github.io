@@ -21,15 +21,21 @@
 	<script src="/js/SVGRequests.js"></script>
 		
 	<div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex;">
-		<a class="basic-btn home-btn" href="/" lang="en">home</a>
-    <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
-    <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
 
-		<div style="height: 100%; width: 15em; height: 100%; z-index: 2; background-color: var(--bg-color); padding: 0.5em; overflow: scroll;">
+		<div style="height: 100%; width: 18em; height: 100%; z-index: 2; background-color: var(--bg-color); padding: 0.5em; overflow: scroll;">
+
+			<a class="basic-btn home-btn" style="position: relative;" href="/" lang="en">home</a>
+			<script class="ifJS" type="text/html">
+				<a class="basic-btn home-btn" style="position: relative;" href="/index.html?l=lv" lang="lv">uz sākumu</a>
+				<a class="basic-btn home-btn ll" style="position: relative;" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+			</script>
+
 			<header id="main-header">
-				<h1 lang="en">Programming projects</h1>
-				<h1 lang="tok">mi toki tawa ilo</h1>
-				<h1 lang="lv">Programmēšanas projekti</h1>
+				<h1 lang="en">Program&shy;ming projects</h1>
+				<script class="ifJS" type="text/html">
+					<h1 lang="tok">mi toki tawa ilo</h1>
+					<h1 lang="lv">Program&shy;mēšanas projekti</h1>
+				</script>
 			</header>
 			<script src="/js/themes.js"></script>
 			<script src="/js/languages.js" data-page-languages="en"></script>
@@ -42,33 +48,34 @@
 						<a href="?file=mandelbrot">A mandelbrot set viewer</a>
 						<template id="mandelbrot"><iframe src="mandelbrot.html"></iframe></template>
 					</li>
-					<li>Ray tracers:</li>
-					<ul>
-						<li>
-							<a href="?file=3d-dark">A scene that warps the further you go</a>
-							<template id="3d-dark"><iframe src="3d-dark.html"></iframe></template>
-						</li>
-						<li>
-							<a href="?file=3d-balls">Balls</a>
-							<template id="3d-balls"><iframe src="3d-balls.html"></iframe></template>
-						</li>
-						<li>
-							<a href="?file=3d-octants">Balls with parts that glow</a>
-							<template id="3d-octants"><iframe src="3d-octants.html"></iframe></template>
-						</li>
-						<li>
-							<a href="?file=3d-snowman">A ray marched scene with a snowman</a>
-							<template id="3d-snowman"><iframe src="3d-snowman.html"></iframe></template>
-						</li>
-						<li>
-							<a href="?file=3d-stars">View from inside a dodecahedron with mirror faces</a>
-							<template id="3d-stars"><iframe src="3d-stars.html"></iframe></template>
-						</li>
-						<li>
-							<a href="?file=3d-stereo">A stereoscopic image pair with several objects</a>
-							<template id="3d-stereo"><iframe src="3d-stereo.html"></iframe></template>
-						</li>
-					</ul>
+					<li>Ray tracers:
+						<ul>
+							<li>
+								<a href="?file=3d-dark">A scene that warps the further you go</a>
+								<template id="3d-dark"><iframe src="3d-dark.html"></iframe></template>
+							</li>
+							<li>
+								<a href="?file=3d-balls">Balls</a>
+								<template id="3d-balls"><iframe src="3d-balls.html"></iframe></template>
+							</li>
+							<li>
+								<a href="?file=3d-octants">Balls with parts that glow</a>
+								<template id="3d-octants"><iframe src="3d-octants.html"></iframe></template>
+							</li>
+							<li>
+								<a href="?file=3d-snowman">A ray marched scene with a snowman</a>
+								<template id="3d-snowman"><iframe src="3d-snowman.html"></iframe></template>
+							</li>
+							<li>
+								<a href="?file=3d-stars">View from inside a dodecahedron with mirror faces</a>
+								<template id="3d-stars"><iframe src="3d-stars.html"></iframe></template>
+							</li>
+							<li>
+								<a href="?file=3d-stereo">A stereoscopic image pair with several objects</a>
+								<template id="3d-stereo"><iframe src="3d-stereo.html"></iframe></template>
+							</li>
+						</ul>
+					</li>
 					<li>
 						<a href="?file=collatz">Tree visualization of the Collatz conjecture</a>
 						<template id="collatz"><iframe src="collatz.html"></iframe></template>

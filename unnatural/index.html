@@ -23,8 +23,10 @@
     <script src="/js/SVGRequests.js"></script>
     
     <a class="basic-btn home-btn" href="/" lang="en">home</a>
-    <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
-    <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+    <script class="ifJS" type="text/html">
+      <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
+      <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+    </script>
     
     <header id="main-header">
       <h1 lang="en">Unnatural</h1>
@@ -40,7 +42,7 @@
     <p lang="en">If you ask for sums of nice-looking numbers to also be somewhat nice-looking, you get that if 1 is a digit (i.e. maximally nice-looking), then 2, 3, 4 etc. will also be nice-looking. I don't want that, so this number system focuses much more on multiplication.</p>
     
 
-    <h2>The number system</h2>
+    <h2 lang="en">The number system</h2>
 
     <p lang="en">In short, we represent numbers greater than 1 as their base <span class="unnatural-2">φ</span> logarithm expressed in base 9 using the digits <span class="unnatural-1">1</span>, <span class="unnatural-2">φ</span>, <span class="unnatural-3">θ</span>, …</p>
 
@@ -54,49 +56,76 @@
         <th>Value</th>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-1">1</span></td>
-        <td lang="en">one<br>/wʌn/</td>
-        <td>1</td>
+        <td rowspan="2"><span class="big-column unnatural-1">1</span></td>
+        <td lang="en">one</td>
+        <td rowspan="2">1</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-2">φ</span></td>
-        <td lang="en">phi<br>/faɪ/</td>
-        <td><span class="unnatural-2">φ</span> ≈ 1.628</td>
+        <td>/wʌn/</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-3">θ</span></td>
-        <td lang="en">theta<br>/θeɪtə/</td>
-        <td><span class="unnatural-2">φ</span><sup>2</sup> ≈ 2.628</td>
+        <td rowspan="2"><span class="big-column unnatural-2">φ</span></td>
+        <td lang="en">phi</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span> ≈ 1.628</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-4">ᘔ</span></td>
-        <td lang="en">ona<br>/oʊnə/</td>
-        <td><span class="unnatural-2">φ</span><sup>3</sup> ≈ 4.236</td>
+        <td>/faɪ/</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-5">ᘔ<sub>φ</sub></span></td>
-        <td lang="en">ophi<br>/oʊfaɪ/</td>
-        <td><span class="unnatural-2">φ</span><sup>4</sup> ≈ 6.854</td>
+        <td rowspan="2"><span class="big-column unnatural-3">θ</span></td>
+        <td lang="en">theta</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>2</sup> ≈ 2.628</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-6">ᘔ<sub>θ</sub></span></td>
-        <td lang="en">othey<br>/oʊθeɪ/</td>
-        <td><span class="unnatural-2">φ</span><sup>5</sup> ≈ 11.09</td>
+        <td>/θeɪtə/</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-7">ε</span></td>
-        <td lang="en">epsilon<br>/ɛpsɪlɑn/</td>
-        <td><span class="unnatural-2">φ</span><sup>6</sup> ≈ 17.94</td>
+        <td rowspan="2"><span class="big-column unnatural-4">ζ</span></td>
+        <td lang="en">ona</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>3</sup> ≈ 4.236</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-8">ε<sub>φ</sub></span></td>
-        <td lang="en">epsiphi<br>/ɛpsɪfaɪ/</td>
-        <td><span class="unnatural-2">φ</span><sup>7</sup> ≈ 29.03</td>
+        <td>/oʊnə/</td>
       </tr>
       <tr>
-        <td><span class="big-column unnatural-9">ε<sub>θ</sub></span></td>
-        <td lang="en">epsithey<br>/ɛpsɪθeɪ/</td>
-        <td><span class="unnatural-2">φ</span><sup>8</sup> ≈ 46.98</td>
+        <td rowspan="2"><span class="big-column unnatural-5">ζ<sub>φ</sub></span></td>
+        <td lang="en">ophi</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>4</sup> ≈ 6.854</td>
+      </tr>
+      <tr>
+        <td>/oʊfaɪ/</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><span class="big-column unnatural-6">ζ<sub>θ</sub></span></td>
+        <td lang="en">othey</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>5</sup> ≈ 11.09</td>
+      </tr>
+      <tr>
+        <td>/oʊθeɪ/</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><span class="big-column unnatural-7">ε</span></td>
+        <td lang="en">epsilon</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>6</sup> ≈ 17.94</td>
+      </tr>
+      <tr>
+        <td>/ɛpsɪlɑn/</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><span class="big-column unnatural-8">ε<sub>φ</sub></span></td>
+        <td lang="en">epsiphi</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>7</sup> ≈ 29.03</td>
+      </tr>
+      <tr>
+        <td>/ɛpsɪfaɪ/</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><span class="big-column unnatural-9">ε<sub>θ</sub></span></td>
+        <td lang="en">epsithey</td>
+        <td rowspan="2"><span class="unnatural-2">φ</span><sup>8</sup> ≈ 46.98</td>
+      </tr>
+      <tr>
+        <td>/ɛpsɪθeɪ/</td>
       </tr>
     </table>
     <p lang="en">We use base 9 with a subbase of 3. This is not necessarily naturalistic, but I just don't want to memorize too many names and symbols. These digits are arbitrary and I'm not super proud of them, but that's not the focus.</p>
@@ -128,8 +157,12 @@
       <li>
         π =
         <span class="unnatural-2">φ</span><sup>2+3/9+3/81+6/729+1/6561+…</sup>
-        = <span class="unnatural-2">φ</span><sup>2</sup>.<span class="unnatural-2">φ</span><sup>3</sup><span class="unnatural-2">φ</span><sup>3</sup><span class="unnatural-2">φ</span><sup>6</sup><span class="unnatural-2">φ</span><sup>1</sup>…
-        = <span class="unnatural-3">θ</span><span class="unnatural-dot">.</span><span class="unnatural-4">ᘔ</span><span class="unnatural-4">ᘔ</span><span class="unnatural-7">ε</span><span class="unnatural-2">φ</span>…
+        <span style="display: inline-block;"> =
+          <span class="unnatural-2">φ</span><sup>2</sup><span class="unnatural-dot">.</span><span class="unnatural-2">φ</span><sup>3</sup><span class="unnatural-2">φ</span><sup>3</sup><span class="unnatural-2">φ</span><sup>6</sup><span class="unnatural-2">φ</span><sup>1</sup>…
+        </span>
+        <span style="display: inline-block;"> =
+          <span class="unnatural-3">θ</span><span class="unnatural-dot">.</span><span class="unnatural-4">ζ</span><span class="unnatural-4">ζ</span><span class="unnatural-7">ε</span><span class="unnatural-2">φ</span>…
+        </span>
       </li>
     </ul>
 
@@ -146,7 +179,7 @@
 
     <img style="width: 100%;" class="invert-in-light-mode" src="number line.png" alt="number line with various examples in unnatural">
 
-    <h2>Operations</h2>
+    <h2 lang="en">Operations</h2>
 
     <p lang="en">Multiplication (·) replaces addition (+), and a special new operation (··) that's similar to exponentiation replaces multiplication (·). They have inverses respectively (/) and (//). Addition (+) is still possible (some cases like 1+<span class="unnatural-2">φ</span>=<span class="unnatural-3">θ</span> are still simple) but in general it's not pretty. I imagine the society using this number system would see addition as a pretty weird and difficult operation, since it only has a few pretty cases. Exponentiation is not nice (since raising numbers to irrational powers is generally not nice).</p>
 
@@ -158,13 +191,13 @@
     <li>a··b=<span class="unnatural-2">φ</span><sup>log(a··b)</sup>=<span class="unnatural-2">φ</span><sup>log a · log b</sup></li>
     </ul>
 
-    <h3>Integration</h3>
+    <h3 lang="en">Integration</h3>
     <p lang="en"><a href="https://en.wikipedia.org/wiki/Product_integral">Product integrals</a>, as far as I can tell, become somewhat easier, and can be defined more directly than regular integrals.</p>
 
-    <h3>Intuition</h3>
+    <h3 lang="en">Intuition</h3>
     <p lang="en">Since multiplication is elementary, some operations will be much simpler. Multiplying a circle's diameter by pi with high precision is as easy as long addition. Compound interest is as easy as multiplication if the rate is constant, or an integral if not. I think. I'm still not quite sure how integrals work. They would have better intuition about exponential processes like bacteria growth or epidemics (or, y'know, <a href="https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem">chessboards of rice</a>).</p>
 
-    <h3>Geometric mean</h3>
+    <h3 lang="en">Geometric mean</h3>
     <p lang="en">
       Calculating the geometric mean here is just like calculating the average in the usual notation.
       
@@ -172,21 +205,23 @@
       <span class="unnatural-2">φ</span>
       and
       <span class="unnatural-2">φ</span><sup>3</sup>
-      = <span class="unnatural-4">ᘔ</span>
+      = <span class="unnatural-4">ζ</span>
 
       is
 
-      (<span class="unnatural-2">φ</span> · <span class="unnatural-4">ᘔ</span>)
+      (<span class="unnatural-2">φ</span> · <span class="unnatural-4">ζ</span>)
       // (<span class="unnatural-2">φ</span><sup>2</sup>)
-      = <span class="unnatural-5">ᘔ<sub>φ</sub></span>
+      = <span class="unnatural-5">ζ<sub>φ</sub></span>
       // <span class="unnatural-3">θ</span>
       = <span class="unnatural-3">θ</span>
       = <span class="unnatural-2">φ</span><sup>2</sup>,
 
       just like the average of 1 and 3 is (1 + 3) / 2 = 4 / 2 = 2. Allegedly the geometric mean is in some sense more intuitive, and imo makes more sense for errors of scientific measurements, so it's good that this system makes it easy to calculate.</p>
 
+    <h3 lang="en">Rulers</h3>
+    <p lang="en">Even though addition is hard numerically, any normal pair of rulers (which of course have an exponential scale) can be used as a slide rule to do addition! I plan to add an image of what that would look like.</p>
 
-    <h2>Music</h2>
+    <h2 lang="en">Music</h2>
 
     <p lang="en">This number system was a nice way to explore a musical idea I had had: fractal swing. So you know how you can have swing eighths or swing sixteenths, where the notes make pairs of longer and shorter notes? Could you combine them, along with quarter notes and half notes, and measures? Then you'd get rhythms that at no level repeat quite the same way, but instead get sped up a bit.</p>
 
@@ -194,9 +229,9 @@
 
     <p lang="en">For the (work in progress) result, see my page on <a href="/music">golden ratio music</a>.</p>
 
-    <h2>Calculator</h2>
+    <h2 lang="en">Calculator</h2>
     
-    I made a basic <a href="calculator.html">calculator</a> to work with this number system.
+    I made a basic <a href="calculator.html">calculator</a> to work with this number system<noscript> (requires JavaScript)</noscript>.
 
     <script>
       Unnatural.replaceSpecialElements(document)

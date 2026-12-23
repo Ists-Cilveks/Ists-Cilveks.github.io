@@ -36,8 +36,10 @@
     <script src="/js/SVGRequests.js"></script>
     
     <a class="basic-btn home-btn" href="/" lang="en">home</a>
-    <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
-    <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+    <script class="ifJS" type="text/html">
+      <a class="basic-btn home-btn" href="/index.html?l=lv" lang="lv">uz sākumu</a>
+      <a class="basic-btn home-btn ll" href="/index.html?l=tok" style="font-size: 250%;" lang="tok">lipu-open</a>
+    </script>
     
     <header id="main-header">
       <h1 lang="en">Unnatural calculator</h1>
@@ -63,7 +65,7 @@
     <div class="hr"></div>
 
     <p>
-      <p>Enter an Unnatural formula. Unnatural digits are written using <code>1</code>–<code>9</code>. Supports <code>()</code>, <code>-</code>, <code>+</code>, <code>/</code>, <code>*</code>, <code>//</code>, <code>**</code>, <code>^</code>. Order of operations may be unexpected.</p>
+      <p>Enter an <a href="./index.html">Unnatural</a> formula. Unnatural digits are written using <code>1</code>–<code>9</code>. Supports <code>()</code>, <code>-</code>, <code>+</code>, <code>/</code>, <code>*</code>, <code>//</code>, <code>**</code>, <code>^</code>. Order of operations may be unexpected.</p>
 
       <!-- <textarea style="width: 100%; max-width: 100%;" name="in-free" id="in-free">43</textarea> -->
       <div class="unnatural-free-input" style="width: 100%;" id="in-free" contenteditable="true" onkeyup="myFreeCalcContainer.update()" onkeypress="myFreeCalcContainer.update()" onchange="myFreeCalcContainer.update()"> </div>

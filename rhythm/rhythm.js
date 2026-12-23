@@ -4,7 +4,7 @@ class RhythmGame {
 		this.canvas=document.getElementById("rhythm-canvas");
 		this.context=this.canvas.getContext("2d");
 		this.rhythmContainer=document.getElementById("rhythm-container");
-		this.playButton=document.getElementById("rhythm-play-button");
+		// this.playButton=document.getElementById("rhythm-play-button");
 		this.paused=true;
 		this.keys=[];
 		this.currentlyHeldLanes=[];
@@ -31,6 +31,7 @@ class RhythmGame {
 		this.recentRealeases = []
 		this.currentlyHeldNotes = []
 		this.noteData = {"TimingPoints": [], "HitObjects": []}
+		this.noteDataLoaded = false
 
 		const dataPath = document.currentScript.getAttribute("data-chart")
 		if (dataPath != null) {this.fetchJSONChart(dataPath)}
@@ -58,8 +59,8 @@ class RhythmGame {
 		}
 
 
-		function startRhythmGame() {game.startRhythmGame()}
-		if (this.playButton) this.playButton.addEventListener("click", startRhythmGame)
+		// function startRhythmGame() {game.startRhythmGame()}
+		// if (this.playButton) this.playButton.addEventListener("click", startRhythmGame)
 
 		// canvas.addEventListener("mousemove",function(){
 		//   // lastx=event.clientX;
@@ -396,7 +397,12 @@ class RhythmGame {
 			const timingPoint = data.TimingPoints[0] // FIXME: won't work for charts with multiple timing points
 			note.positionName = this.getNotePositionName(note, timingPoint)
 		}
-		if (this.playButton) this.playButton.removeAttribute("disabled")
+		this.noteDataLoaded = true
+		this.attemptEnablePlayButton()
+	}
+	attemptEnablePlayButton() {
+		let playButton = document.getElementById("rhythm-play-button")
+		if (playButton && this.noteDataLoaded) playButton.removeAttribute("disabled")
 	}
 
 	fetchJSONChart(path) {
@@ -516,7 +522,8 @@ class RhythmGame {
 		if (document.getElementById('info-before-rhythm-game')) document.getElementById('info-before-rhythm-game').style.display = 'none'
 		
 		if (this.audioElement) this.audioElement.play()
-		if (this.playButton) this.rhythmContainer.focus() // Only focus if started with a dedicated play button. If there is none, we assume there's other stuff interacting with the audio and so you don't want to snatch focus like that.
+		// if (this.playButton) this.rhythmContainer.focus() // Only focus if started with a dedicated play button. If there is none, we assume there's other stuff interacting with the audio and so you don't want to snatch focus like that.
+		this.rhythmContainer.focus()
 	}
 	stopRhythmGame() {
 		if (this.audioElement) this.audioElement.pause()

@@ -111,7 +111,8 @@ hr {
 	margin-bottom: 1em;
 }
 txt-pop {
-	color: var(--highlights);
+	/* color: var(--subtle-tinted); */
+	text-decoration: solid underline var(--framing) 1px;
 }
 
 .mini-img {
@@ -354,4 +355,8 @@ details {
 .container-8831 img {
 	height: 62px;
 	image-rendering: pixelated;
+}
+
+abbr {
+	text-decoration: none;
 }

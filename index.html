@@ -144,27 +144,29 @@
 				
 			<div class="landscape-column" style="position: relative; height: 80vh;">
 				<div id="rhythm-container" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%;" tabindex="0">
-					<canvas id="rhythm-canvas">
+					<canvas id="rhythm-canvas" title="Rhythm game" role="application">
 					</canvas>
 				</div>
 				<div id="info-before-rhythm-game" style="position: absolute; text-align: center;">
-					<p lang="en">I have made <a href="https://quavergame.com/user/784084#maps">some maps</a> for Quaver, a rhythm game. You can try this one out!</p>
+					<h2 lang="en">rhythm games</h2>
+					<script class="ifJS" type="text/html">
+						<h2 lang="lv">ritma spēles</h2>
+						<h2 lang="tok">musi kalama</h2>
+					</script>
+
+					<p lang="en">I have made <a href="https://quavergame.com/user/784084#maps">some maps</a> for Quaver, a rhythm game.<script class="ifJS" type="text/html"> You can try this one out!</script></p>
 					<script class="ifJS" type="text/html">
 						<p lang="lv">Es esmu uztaisījis <a href="https://quavergame.com/user/784084#maps">dažus līmeņus</a> ritma spēlei <cite>Quaver</cite>. Šeit vari vienu izmēģināt!</p>
 						<p lang="tok">mi musi Kewa <cite lang="en">(Quaver)</cite>. ona la kalama musi en sitelen kalama li lon. sina o luka e sitelen kalama lon tenpo ni: ona li kama lon anpa. mi kin li pana <a href="https://quavergame.com/user/784084#maps">e kalama e sitelen kalama</a> tawa musi Kewa.</p>
-					</script>
-					<p lang="en">Music: <a href="https://patriciataxxon.bandcamp.com/album/doraemon"><cite>The Loudest Patch of Grass</cite><i></i></a> by Patricia Taxxon.</p>
-					<script class="ifJS" type="text/html">
+						<p lang="en">Music: <a href="https://patriciataxxon.bandcamp.com/album/doraemon"><cite>The Loudest Patch of Grass</cite><i></i></a> by Patricia Taxxon.</p>
 						<p lang="lv">Izmantots Patrīcijas Taksonas skaņdarbs <a href="https://patriciataxxon.bandcamp.com/album/doraemon"><cite lang="en">The Loudest Patch of Grass</cite></a>.</p>
 						<p lang="tok">musi Kewa li sama seme? o lukin: sina ken musi lon poki ni! mi pana e sitelen kalama tawa kalama musi <a href="https://patriciataxxon.bandcamp.com/album/doraemon"><cite lang="en">The Loudest Patch of Grass</cite></a>. kalama li tan soweli <i lang="en">Patricia Taxxon</i>.</p>
-					</script>
-					<div lang="en">Controls:
-						<ul class="no-bullets">
-							<li><kbd class="font-unset">space</kbd> – pause/resume</li>
-							<li><kbd>A</kbd> <kbd>S</kbd> <kbd>K</kbd> <kbd>L</kbd> or tapping – hit the notes</li>
-						</ul>
-					</div>
-					<script class="ifJS" type="text/html">
+						<div lang="en">Controls:
+							<ul class="no-bullets">
+								<li><kbd class="font-unset">space</kbd> – pause/resume</li>
+								<li><kbd>A</kbd> <kbd>S</kbd> <kbd>K</kbd> <kbd>L</kbd> or tapping – hit the notes</li>
+							</ul>
+						</div>
 						<div lang="lv">Taustiņi:
 							<ul class="no-bullets">
 								<li><kbd class="font-unset">atstarpe</kbd> – apstādināt/atsākt</li>
@@ -177,21 +179,25 @@
 								<li>o weka e sitelen kalama kepeken nena <kbd>A</kbd> <kbd>S</kbd> <kbd>K</kbd> <kbd>L</kbd> anu kepeken luka</li>
 							</ul>
 						</div>
-					</script>
-					<button disabled class="big-btn" id="rhythm-play-button" style="font-size: 150%; margin: 0.4em; padding: 0.2em 0.3em;">
-						<span lang="en">Start</span>
-						<script class="ifJS" type="text/html">
+						<button disabled class="big-btn" id="rhythm-play-button" style="font-size: 150%; margin: 0.4em; padding: 0.2em 0.3em;" onclick="rhythmGame.startRhythmGame();">
+							<span lang="en">Start</span>
 							<span lang="lv">Sākt</span>
 							<span lang="tok">o musi!</span>
-						</script>
-						<span lang="unlws" id="play-unlws">
-							<script type="text/javascript">
-								insertSVG("img/unlws-play.svg", document.getElementById("play-unlws"), function (e, svg) {
-									svg.style += ";stroke: var(--main-color);width:100%;"
-								})
-							</script>
-						</span>
-					</button>
+							<span lang="unlws" id="play-unlws">
+								<svg style="height: 2em;" viewBox="0 0 14.474 10.86">
+									<use xlink:href="#unlws-play-symbol"/>
+								</svg>
+							</span>
+						</button>
+					</script>
+					<script type="text/javascript">
+						insertSVG("img/unlws-play-symbol.svg", undefined, function (e, svg) {
+							svg.getElementById("unlws-play-symbol").style += ";stroke: var(--main-color);width:100%;"
+						})
+						window.addEventListener("load", function() {
+							rhythmGame.attemptEnablePlayButton()
+						})
+					</script>
 					<div lang="unlws" id="rhythm-unlws">
 						<script type="text/javascript">
 							insertSVG("img/unlws-rhythm-explanation.svg", document.getElementById("rhythm-unlws"), function (e, svg) {
@@ -199,15 +205,24 @@
 							})
 						</script>
 					</div>
+
+					<audio id="rhythm-track">
+						<source src="/rhythm/tlpog.mp3" type="audio/mpeg">
+						Your browser does not support the audio element which is needed to play the embedded rhythm game.
+					</audio>
 				</div>
 			</div>
 			
 		</div>
 
 		<script class="ifJS" type="text/html">
-			<p class="centered deco-text">·✧<non-portrait>*✭✧</non-portrait>✾<txt-pop>❀</txt-pop>❉<txt-pop>✿</txt-pop>❉<txt-pop>❀</txt-pop>✾<non-portrait>✧✭*</non-portrait>✧·</p>
+			<p class="centered deco-text">·✧<non-portrait>*✭✧</non-portrait>✾<span style="color: var(--highlights);">❀</span>❉<span style="color: var(--highlights);">✿</span>❉<span style="color: var(--highlights);">❀</span>✾<non-portrait>✧✭*</non-portrait>✧·</p>
 		</script>
-		<h3 class="centered">Buttons!</h3>
+		<h2 class="centered" style="text-decoration: none; size: 80%;" lang="en">buttons!</h2>
+		<script class="ifJS" type="text/html">
+			<h2 class="centered" style="text-decoration: none; size: 80%;" lang="lv">piespraudes!</h2>
+			<h2 class="centered" style="text-decoration: none; size: 80%;" lang="tok">sitelen lili!</h2>
+		</script>
 		<p class="centered container-8831">
 			<span class="only-in-dark-mode">
 				<span lang="en">
@@ -245,10 +260,6 @@
 		</p>
 	</div>
 	
-	<audio id="rhythm-track">
-		<source src="/rhythm/tlpog.mp3" type="audio/mpeg">
-		Your browser does not support the audio element.
-	</audio>
 	<script src="/rhythm/rhythm.js" data-chart="rhythm/tlpog.json"></script>
 
 	<div id="wallpaper-container" style="width: 100%; height: 30vh;">
