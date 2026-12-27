@@ -1,0 +1,3283 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="205.26pt"
+   height="210.85pt"
+   viewBox="0 0 205.26 210.85"
+   version="1.1"
+   id="svg530"
+   sodipodi:docname="colored cross replacement.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview530"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt" />
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:date>2026-05-22T11:50:28.123268</dc:date>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+          </cc:Agent>
+        </dc:creator>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs1">
+    <style
+       type="text/css"
+       id="style1">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+  </defs>
+  <g
+     id="figure_1"
+     transform="translate(-83.975,-67.962)">
+    <g
+       id="axes_1">
+      <g
+         id="Poly3DCollection_1">
+        <path
+           d="m 221.13,141.45 0.16,-14.93 14.98,4.1 -0.23,14.97 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path3" />
+        <path
+           d="m 221.13,141.45 14.91,4.14 -8.24,7.24 -14.98,-4.19 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path4" />
+        <path
+           d="m 212.94,133.64 8.35,-7.12 -0.16,14.93 -8.31,7.19 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path5" />
+      </g>
+      <g
+         id="Poly3DCollection_2">
+        <path
+           d="m 212.7,163.5 0.12,-14.86 14.98,4.19 -0.19,14.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path6" />
+        <path
+           d="m 212.7,163.5 14.91,4.23 -8.32,7.41 -14.98,-4.29 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path7" />
+        <path
+           d="m 204.39,155.92 8.43,-7.28 -0.12,14.86 -8.39,7.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path8" />
+      </g>
+      <g
+         id="Poly3DCollection_3">
+        <path
+           d="m 197.95,144.48 0.1,-14.96 14.93,4.12 -0.12,15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path9" />
+        <path
+           d="m 197.95,144.48 14.87,4.16 -8.43,7.28 -14.93,-4.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path10" />
+        <path
+           d="m 189.48,136.67 8.53,-7.15 -0.1,14.96 -8.49,7.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path11" />
+      </g>
+      <g
+         id="Poly3DCollection_4">
+        <path
+           d="m 236.04,145.59 0.23,-14.97 15.09,4.13 -0.29,15.01 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path12" />
+        <path
+           d="m 236.04,145.59 15.03,4.17 -8.18,7.29 -15.09,-4.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path13" />
+        <path
+           d="m 242.89,157.05 8.18,-7.29 0.29,-15.01 -8.21,7.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path14" />
+      </g>
+      <g
+         id="Poly3DCollection_5">
+        <path
+           d="m 221.29,126.52 0.16,-15.06 15.05,4.06 -0.23,15.1 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path15" />
+        <path
+           d="m 213.07,118.51 8.38,-7.05 -0.16,15.06 -8.35,7.12 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path16" />
+        <path
+           d="m 213.07,118.51 15.11,4.11 8.32,-7.1 -15.05,-4.06 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path17" />
+      </g>
+      <g
+         id="Poly3DCollection_6">
+        <path
+           d="m 187.16,230.24 v -14.67 l 14.98,4.48 -0.1,14.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path18" />
+        <path
+           d="m 187.16,230.24 14.92,4.51 -8.55,7.91 -14.98,-4.58 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path19" />
+        <path
+           d="m 178.52,223.35 8.65,-7.78 v 14.67 l -8.61,7.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path20" />
+      </g>
+      <g
+         id="Poly3DCollection_7">
+        <path
+           d="m 227.61,167.73 0.19,-14.9 15.09,4.22 -0.26,14.94 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path21" />
+        <path
+           d="m 227.61,167.73 15.02,4.26 -8.25,7.46 -15.09,-4.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path22" />
+        <path
+           d="m 234.38,179.45 8.25,-7.46 0.26,-14.94 -8.29,7.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path23" />
+      </g>
+      <g
+         id="Poly3DCollection_8">
+        <path
+           d="m 198.01,129.52 0.1,-15.1 15,4.09 -0.13,15.13 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path24" />
+        <path
+           d="m 189.5,121.51 8.57,-7.09 -0.1,15.1 -8.53,7.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path25" />
+        <path
+           d="m 189.5,121.51 15.07,4.14 8.5,-7.14 -15,-4.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path26" />
+      </g>
+      <g
+         id="Poly3DCollection_9">
+        <path
+           d="m 178.58,252.68 v -14.6 l 14.98,4.58 v 14.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path27" />
+        <path
+           d="m 178.58,252.68 14.91,4.61 -8.63,8.07 -14.98,-4.67 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path28" />
+        <path
+           d="m 169.82,246.03 8.73,-7.95 v 14.6 l -8.7,8.01 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path29" />
+      </g>
+      <g
+         id="Poly3DCollection_10">
+        <path
+           d="m 127.63,153.65 -0.25,-15.04 14.79,4.19 0.19,15.08 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path30" />
+        <path
+           d="m 127.63,153.65 14.73,4.23 -8.97,7.41 L 118.6,161 Z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path31" />
+        <path
+           d="m 118.31,145.89 9.07,-7.28 0.25,15.04 -9.03,7.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path32" />
+      </g>
+      <g
+         id="Poly3DCollection_11">
+        <path
+           d="m 163.68,233.54 -0.1,-14.69 14.93,4.5 v 14.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path33" />
+        <path
+           d="m 163.68,233.54 14.87,4.54 -8.73,7.95 -14.93,-4.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path34" />
+        <path
+           d="m 154.75,226.67 8.84,-7.82 0.1,14.69 -8.79,7.89 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path35" />
+      </g>
+      <g
+         id="Poly3DCollection_12">
+        <path
+           d="m 236.27,130.62 0.23,-15.1 15.16,4.09 -0.3,15.14 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path36" />
+        <path
+           d="m 243.15,141.98 8.21,-7.23 0.3,-15.14 -8.25,7.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path37" />
+        <path
+           d="m 228.18,122.62 15.23,4.14 8.25,-7.15 -15.16,-4.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path38" />
+      </g>
+      <g
+         id="Poly3DCollection_13">
+        <path
+           d="m 204.31,170.85 14.98,4.29 -8.44,7.5 -15.04,-4.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path39" />
+        <path
+           d="m 195.86,163.29 8.53,-7.37 -0.1,14.93 -8.5,7.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path40" />
+        <path
+           d="m 210.85,182.64 0.12,-15.04 -15.11,-4.31 -0.1,15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path41" />
+      </g>
+      <g
+         id="Poly3DCollection_14">
+        <path
+           d="m 189.46,151.7 14.93,4.22 -8.53,7.37 -15,-4.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path42" />
+        <path
+           d="m 180.84,143.93 8.64,-7.26 v 15.03 l -8.6,7.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path43" />
+        <path
+           d="m 195.86,163.29 v -15.13 l -15.06,-4.23 v 15.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path44" />
+      </g>
+      <g
+         id="Poly3DCollection_15">
+        <path
+           d="m 118.9,175.98 -0.3,-14.98 14.79,4.29 0.23,15.02 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path45" />
+        <path
+           d="m 118.9,175.98 14.72,4.33 -9.05,7.57 -14.78,-4.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path46" />
+        <path
+           d="m 109.45,168.45 9.15,-7.45 0.3,14.98 -9.11,7.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path47" />
+      </g>
+      <g
+         id="Poly3DCollection_16">
+        <path
+           d="m 103.93,156.75 -0.36,-15.08 14.74,4.22 0.29,15.11 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path48" />
+        <path
+           d="m 103.93,156.75 14.67,4.25 -9.15,7.45 -14.734,-4.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path49" />
+        <path
+           d="m 94.313,148.99 9.257,-7.32 0.36,15.08 -9.214,7.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path50" />
+      </g>
+      <g
+         id="Poly3DCollection_17">
+        <path
+           d="m 202.08,234.75 0.1,-14.7 15.1,4.51 -0.15,14.74 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path51" />
+        <path
+           d="m 202.08,234.75 15.02,4.55 -8.48,7.96 -15.09,-4.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path52" />
+        <path
+           d="m 208.62,247.26 8.48,-7.96 0.15,-14.74 -8.52,7.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path53" />
+      </g>
+      <g
+         id="Poly3DCollection_18">
+        <path
+           d="m 219.29,175.14 15.09,4.31 -8.36,7.56 -15.17,-4.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path54" />
+        <path
+           d="m 226.02,187.01 8.36,-7.56 0.22,-15.01 -8.4,7.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path55" />
+        <path
+           d="m 226.02,187.01 0.18,-15.07 -15.23,-4.34 -0.12,15.04 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path56" />
+      </g>
+      <g
+         id="Poly3DCollection_19">
+        <path
+           d="m 187.17,215.57 v -14.8 l 15.05,4.44 -0.1,14.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path57" />
+        <path
+           d="m 178.49,208.48 8.69,-7.71 v 14.8 l -8.65,7.78 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path58" />
+        <path
+           d="m 178.49,208.48 15.12,4.5 8.62,-7.77 -15.05,-4.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path59" />
+      </g>
+      <g
+         id="Poly3DCollection_20">
+        <path
+           d="m 180.82,128.7 8.68,-7.19 v 15.16 l -8.64,7.26 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path60" />
+        <path
+           d="m 180.82,128.7 15.13,4.19 8.62,-7.24 -15.07,-4.14 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path61" />
+        <path
+           d="m 195.9,148.16 v -15.27 l -15.13,-4.19 v 15.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path62" />
+      </g>
+      <g
+         id="Poly3DCollection_21">
+        <path
+           d="m 242.89,157.05 0.26,-15.07 15.28,4.21 -0.33,15.12 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path63" />
+        <path
+           d="m 242.89,157.05 15.21,4.26 -8.22,7.45 -15.28,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path64" />
+        <path
+           d="m 249.88,168.76 8.22,-7.45 0.33,-15.12 -8.26,7.38 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path65" />
+      </g>
+      <g
+         id="Poly3DCollection_22">
+        <path
+           d="m 193.49,257.29 v -14.63 l 15.09,4.6 -0.1,14.68 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path66" />
+        <path
+           d="m 193.49,257.29 15.03,4.65 -8.56,8.13 -15.1,-4.71 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path67" />
+        <path
+           d="m 199.96,270.07 8.56,-8.13 0.1,-14.68 -8.59,8.07 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path68" />
+      </g>
+      <g
+         id="Poly3DCollection_23">
+        <path
+           d="m 142.36,157.88 -0.19,-15.08 14.9,4.22 0.12,15.13 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path69" />
+        <path
+           d="m 142.36,157.88 14.83,4.27 -8.9,7.46 -14.9,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path70" />
+        <path
+           d="m 148.29,169.61 8.9,-7.46 -0.12,-15.13 -8.95,7.4 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path71" />
+      </g>
+      <g
+         id="Poly3DCollection_24">
+        <path
+           d="m 213.07,118.51 0.12,-15.27 15.18,4.07 -0.19,15.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path72" />
+        <path
+           d="m 204.66,110.31 8.53,-7.07 -0.12,15.27 -8.5,7.14 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path73" />
+        <path
+           d="m 204.66,110.31 15.25,4.13 8.46,-7.13 -15.18,-4.07 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path74" />
+      </g>
+      <g
+         id="Poly3DCollection_25">
+        <path
+           d="m 127.38,138.61 -0.26,-15.18 14.85,4.15 0.2,15.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path75" />
+        <path
+           d="m 118.01,130.64 9.11,-7.21 0.26,15.18 -9.07,7.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path76" />
+        <path
+           d="m 118.01,130.64 14.91,4.21 9.05,-7.27 -14.85,-4.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path77" />
+      </g>
+      <g
+         id="Poly3DCollection_26">
+        <path
+           d="m 163.59,218.85 -0.1,-14.83 15,4.46 v 14.87 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path78" />
+        <path
+           d="m 154.62,211.77 8.87,-7.75 0.1,14.83 -8.84,7.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path79" />
+        <path
+           d="m 154.62,211.77 15.06,4.53 8.81,-7.82 -15,-4.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path80" />
+      </g>
+      <g
+         id="Poly3DCollection_27">
+        <path
+           d="m 195.86,163.29 15.11,4.31 -8.58,7.54 -15.19,-4.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path81" />
+        <path
+           d="m 187.21,155.57 8.69,-7.41 v 15.13 l -8.66,7.48 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path82" />
+      </g>
+      <g
+         id="Poly3DCollection_28">
+        <path
+           d="m 202.15,220.05 0.1,-14.84 15.16,4.48 -0.14,14.87 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path83" />
+        <path
+           d="m 208.73,232.46 8.52,-7.9 0.14,-14.87 -8.55,7.83 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path84" />
+        <path
+           d="m 193.61,212.98 15.23,4.54 8.55,-7.83 -15.16,-4.48 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path85" />
+      </g>
+      <g
+         id="Poly3DCollection_29">
+        <path
+           d="m 133.62,180.31 -0.23,-15.02 14.9,4.32 0.16,15.05 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path86" />
+        <path
+           d="m 133.62,180.31 14.83,4.35 -8.98,7.64 -14.9,-4.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path87" />
+        <path
+           d="m 139.47,192.3 8.98,-7.64 -0.16,-15.05 -9.03,7.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path88" />
+      </g>
+      <g
+         id="Poly3DCollection_30">
+        <path
+           d="m 169.88,260.69 14.98,4.67 -8.74,8.18 -15.04,-4.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path89" />
+        <path
+           d="m 160.97,254.08 8.85,-8.05 0.1,14.66 -8.8,8.12 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path90" />
+        <path
+           d="m 176.12,273.54 v -14.76 l -15.11,-4.7 0.11,14.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path91" />
+      </g>
+      <g
+         id="Poly3DCollection_31">
+        <path
+           d="m 154.89,241.43 14.93,4.6 -8.85,8.05 -15,-4.66 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path92" />
+        <path
+           d="m 145.8,234.59 8.95,-7.92 0.14,14.76 -8.92,7.99 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path93" />
+        <path
+           d="m 160.97,254.08 -0.11,-14.86 -15.06,-4.63 0.17,14.83 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path94" />
+      </g>
+      <g
+         id="Poly3DCollection_32">
+        <path
+           d="m 103.57,141.67 -0.36,-15.2 14.8,4.17 0.3,15.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path95" />
+        <path
+           d="m 93.905,133.72 9.305,-7.25 0.36,15.2 -9.257,7.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path96" />
+        <path
+           d="m 93.905,133.72 14.865,4.23 9.24,-7.31 -14.8,-4.17 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path97" />
+      </g>
+      <g
+         id="Poly3DCollection_33">
+        <path
+           d="m 243.15,141.98 0.26,-15.22 15.35,4.18 -0.33,15.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path98" />
+        <path
+           d="m 250.17,153.57 8.26,-7.38 0.33,-15.25 -8.29,7.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path99" />
+        <path
+           d="m 235.05,134.02 15.42,4.23 8.29,-7.31 -15.35,-4.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path100" />
+      </g>
+      <g
+         id="Poly3DCollection_34">
+        <path
+           d="m 228.18,122.62 0.19,-15.31 15.3,4.11 -0.26,15.34 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path101" />
+        <path
+           d="m 235.05,134.02 8.36,-7.26 0.26,-15.34 -8.39,7.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path102" />
+        <path
+           d="m 219.91,114.44 15.37,4.16 8.39,-7.18 -15.3,-4.11 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path103" />
+      </g>
+      <g
+         id="Poly3DCollection_35">
+        <path
+           d="m 142.17,142.8 -0.2,-15.22 14.97,4.18 0.13,15.26 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path104" />
+        <path
+           d="m 148.12,154.42 8.95,-7.4 -0.13,-15.26 -8.98,7.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path105" />
+        <path
+           d="m 132.92,134.85 15.04,4.24 8.98,-7.33 -14.97,-4.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path106" />
+      </g>
+      <g
+         id="Poly3DCollection_36">
+        <path
+           d="m 109.79,183.49 14.78,4.39 -9.17,7.67 -14.85,-4.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path107" />
+        <path
+           d="m 100.17,175.99 9.28,-7.54 0.34,15.04 -9.24,7.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path108" />
+        <path
+           d="m 115.4,195.55 -0.31,-15.15 -14.92,-4.41 0.38,15.12 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path109" />
+      </g>
+      <g
+         id="Poly3DCollection_37">
+        <path
+           d="m 178.49,208.48 v -15 l 15.18,4.47 v 15.03 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path110" />
+        <path
+           d="m 169.61,201.23 8.85,-7.75 v 15 l -8.81,7.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path111" />
+      </g>
+      <g
+         id="Poly3DCollection_38">
+        <path
+           d="m 94.716,164.14 14.734,4.31 -9.28,7.54 -14.794,-4.36 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path112" />
+        <path
+           d="m 84.928,156.42 9.385,-7.43 0.403,15.15 -9.34,7.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path113" />
+        <path
+           d="m 100.17,175.99 -0.38,-15.24 -14.862,-4.33 0.448,15.21 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path114" />
+      </g>
+      <g
+         id="Poly3DCollection_39">
+        <path
+           d="m 234.6,164.44 15.28,4.32 -8.33,7.55 -15.35,-4.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path115" />
+        <path
+           d="m 241.55,176.31 8.33,-7.55 0.29,-15.19 -8.36,7.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path116" />
+        <path
+           d="m 241.55,176.31 0.26,-15.25 -15.42,-4.34 -0.19,15.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path117" />
+      </g>
+      <g
+         id="Poly3DCollection_40">
+        <path
+           d="m 148.29,169.61 -0.17,-15.19 15.08,4.31 0.1,15.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path118" />
+        <path
+           d="m 148.29,169.61 15.01,4.35 -8.96,7.62 -15.08,-4.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path119" />
+      </g>
+      <g
+         id="Poly3DCollection_41">
+        <path
+           d="m 184.86,265.36 15.1,4.71 -8.67,8.24 -15.17,-4.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path120" />
+        <path
+           d="m 191.29,278.31 8.67,-8.24 0.1,-14.74 -8.71,8.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path121" />
+        <path
+           d="m 191.29,278.31 v -14.8 l -15.24,-4.73 v 14.76 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path122" />
+      </g>
+      <g
+         id="Poly3DCollection_42">
+        <path
+           d="m 196,117.48 8.66,-7.17 -0.1,15.34 -8.62,7.24 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path123" />
+        <path
+           d="m 196,117.48 15.32,4.19 8.59,-7.23 -15.25,-4.13 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path124" />
+        <path
+           d="m 211.21,137.12 0.11,-15.45 -15.32,-4.19 -0.1,15.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path125" />
+      </g>
+      <g
+         id="Poly3DCollection_43">
+        <path
+           d="m 145.62,219.64 9,-7.87 0.13,14.9 -8.95,7.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path126" />
+        <path
+           d="m 145.62,219.64 15.13,4.58 8.93,-7.92 -15.06,-4.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path127" />
+        <path
+           d="m 160.86,239.22 -0.11,-15 -15.13,-4.58 0.18,14.95 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path128" />
+      </g>
+      <g
+         id="Poly3DCollection_44">
+        <path
+           d="m 187.2,170.77 15.19,4.37 -8.71,7.63 -15.25,-4.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path129" />
+        <path
+           d="m 178.4,163.08 8.81,-7.51 v 15.2 l -8.77,7.58 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path130" />
+      </g>
+      <g
+         id="Poly3DCollection_45">
+        <path
+           d="m 187.2,170.77 v -15.2 l 15.25,4.32 -0.1,15.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path131" />
+        <path
+           d="m 187.2,170.77 15.19,4.37 -8.71,7.63 -15.25,-4.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path132" />
+        <path
+           d="m 178.4,163.08 8.81,-7.51 v 15.2 l -8.77,7.58 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path133" />
+      </g>
+      <g
+         id="Poly3DCollection_46">
+        <path
+           d="m 208.62,247.26 0.11,-14.8 15.28,4.61 -0.17,14.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path134" />
+        <path
+           d="m 208.62,247.26 15.22,4.65 -8.53,8.13 -15.28,-4.71 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path135" />
+        <path
+           d="m 215.31,260.04 8.53,-8.13 0.17,-14.84 -8.56,8.06 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path136" />
+      </g>
+      <g
+         id="Poly3DCollection_47">
+        <path
+           d="m 210.97,167.6 15.23,4.34 -8.51,7.59 -15.3,-4.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#000088;stroke:#000000;stroke-opacity:0.4"
+           id="path137" />
+        <path
+           d="m 217.69,179.53 8.51,-7.59 0.19,-15.22 -8.55,7.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path138" />
+      </g>
+      <g
+         id="Poly3DCollection_48">
+        <path
+           d="m 124.57,187.88 14.9,4.42 -9.11,7.73 -14.96,-4.48 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path139" />
+        <path
+           d="m 130.36,200.03 9.11,-7.73 -0.21,-15.13 -9.14,7.67 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path140" />
+        <path
+           d="m 130.36,200.03 -0.24,-15.19 -15.03,-4.44 0.31,15.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path141" />
+      </g>
+      <g
+         id="Poly3DCollection_49">
+        <path
+           d="m 187.22,140.23 8.73,-7.34 v 15.27 l -8.69,7.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path142" />
+        <path
+           d="m 187.22,140.23 15.32,4.28 8.67,-7.39 -15.26,-4.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path143" />
+      </g>
+      <g
+         id="Poly3DCollection_50">
+        <path
+           d="m 163.3,173.96 -0.1,-15.23 15.2,4.35 v 15.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path144" />
+        <path
+           d="m 163.3,173.96 15.13,4.39 -8.89,7.68 -15.2,-4.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path145" />
+      </g>
+      <g
+         id="Poly3DCollection_51">
+        <path
+           d="m 178.46,193.48 v -15.13 l 15.25,4.42 v 15.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path146" />
+        <path
+           d="m 169.54,186.03 8.89,-7.68 v 15.13 l -8.85,7.75 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path147" />
+      </g>
+      <g
+         id="Poly3DCollection_52">
+        <path
+           d="m 178.46,193.48 v -15.13 l 15.25,4.42 v 15.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path148" />
+        <path
+           d="m 178.46,193.48 15.18,4.47 -8.78,7.81 -15.25,-4.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path149" />
+        <path
+           d="m 169.54,186.03 8.89,-7.68 v 15.13 l -8.85,7.75 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path150" />
+      </g>
+      <g
+         id="Poly3DCollection_53">
+        <path
+           d="m 84.475,141.07 9.43,-7.35 0.408,15.27 -9.385,7.43 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path151" />
+        <path
+           d="m 84.475,141.07 14.928,4.29 9.367,-7.41 -14.865,-4.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path152" />
+        <path
+           d="m 99.79,160.75 -0.387,-15.39 -14.928,-4.29 0.453,15.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path153" />
+      </g>
+      <g
+         id="Poly3DCollection_54">
+        <path
+           d="m 241.81,161.06 8.36,-7.49 0.3,-15.32 -8.4,7.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path154" />
+        <path
+           d="m 226.58,141.37 15.49,4.3 8.4,-7.42 -15.42,-4.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path155" />
+        <path
+           d="m 241.81,161.06 0.26,-15.39 -15.49,-4.3 -0.19,15.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path156" />
+      </g>
+      <g
+         id="Poly3DCollection_55">
+        <path
+           d="m 163.3,173.96 -0.1,-15.23 15.2,4.35 v 15.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path157" />
+        <path
+           d="m 163.3,173.96 15.13,4.39 -8.89,7.68 -15.2,-4.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path158" />
+        <path
+           d="m 154.21,166.28 8.99,-7.55 0.1,15.23 -8.96,7.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path159" />
+      </g>
+      <g
+         id="Poly3DCollection_56">
+        <path
+           d="m 226.58,141.37 8.47,-7.35 0.23,-15.42 -8.51,7.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path160" />
+        <path
+           d="m 211.32,121.67 15.45,4.21 8.51,-7.28 -15.37,-4.16 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path161" />
+        <path
+           d="m 226.58,141.37 0.19,-15.49 -15.45,-4.21 -0.11,15.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000e1;stroke:#000000;stroke-opacity:0.4"
+           id="path162" />
+      </g>
+      <g
+         id="Poly3DCollection_57">
+        <path
+           d="m 118.01,130.64 -0.3,-15.38 14.98,4.16 0.23,15.43 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path163" />
+        <path
+           d="m 108.42,122.49 9.29,-7.23 0.3,15.38 -9.24,7.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path164" />
+        <path
+           d="m 108.42,122.49 15.05,4.23 9.22,-7.3 -14.98,-4.16 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path165" />
+      </g>
+      <g
+         id="Poly3DCollection_58">
+        <path
+           d="m 208.73,232.46 0.11,-14.94 15.35,4.57 -0.18,14.98 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path166" />
+        <path
+           d="m 215.45,245.13 8.56,-8.06 0.18,-14.98 -8.6,8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path167" />
+        <path
+           d="m 200.17,225.46 15.42,4.63 8.6,-8 -15.35,-4.57 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path168" />
+      </g>
+      <g
+         id="Poly3DCollection_59">
+        <path
+           d="m 217.84,164.25 8.55,-7.53 0.19,-15.35 -8.59,7.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#00006a;stroke:#000000;stroke-opacity:0.4"
+           id="path169" />
+        <path
+           d="m 202.54,144.51 15.45,4.32 8.59,-7.46 -15.37,-4.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#0000c3;stroke:#000000;stroke-opacity:0.4"
+           id="path170" />
+      </g>
+      <g
+         id="Poly3DCollection_60">
+        <path
+           d="m 193.61,212.98 v -15.03 l 15.31,4.49 -0.11,15.08 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path171" />
+        <path
+           d="m 200.17,225.46 8.67,-7.94 0.11,-15.08 -8.71,7.88 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path172" />
+      </g>
+      <g
+         id="Poly3DCollection_61">
+        <path
+           d="m 160.97,254.08 15.11,4.7 -8.89,8.22 -15.19,-4.76 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path173" />
+        <path
+           d="m 151.85,247.31 9.01,-8.09 0.11,14.86 -8.97,8.16 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path174" />
+        <path
+           d="m 167.19,267 -0.1,-14.96 -15.25,-4.73 0.15,14.93 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path175" />
+      </g>
+      <g
+         id="Poly3DCollection_62">
+        <path
+           d="m 200.03,255.33 15.28,4.71 -8.64,8.24 -15.35,-4.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path176" />
+        <path
+           d="m 206.67,268.28 8.64,-8.24 0.14,-14.91 -8.68,8.18 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path177" />
+        <path
+           d="m 206.67,268.28 0.1,-14.97 -15.42,-4.73 v 14.93 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path178" />
+      </g>
+      <g
+         id="Poly3DCollection_63">
+        <path
+           d="m 148.12,154.42 -0.16,-15.33 15.15,4.27 0.1,15.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path179" />
+        <path
+           d="m 138.85,146.51 15.22,4.33 9.04,-7.48 -15.15,-4.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path180" />
+      </g>
+      <g
+         id="Poly3DCollection_64">
+        <path
+           d="m 202.39,175.14 15.3,4.39 -8.63,7.7 -15.38,-4.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path181" />
+        <path
+           d="m 209.06,187.23 8.63,-7.7 0.15,-15.28 -8.67,7.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path182" />
+      </g>
+      <g
+         id="Poly3DCollection_65">
+        <path
+           d="m 202.39,175.14 0.1,-15.25 15.38,4.36 -0.15,15.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path183" />
+        <path
+           d="m 202.39,175.14 15.3,4.39 -8.63,7.7 -15.38,-4.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path184" />
+        <path
+           d="m 209.06,187.23 8.63,-7.7 0.15,-15.28 -8.67,7.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path185" />
+      </g>
+      <g
+         id="Poly3DCollection_66">
+        <path
+           d="m 132.92,134.85 -0.23,-15.43 15.1,4.2 0.17,15.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path186" />
+        <path
+           d="m 138.85,146.51 9.11,-7.42 -0.17,-15.47 -9.15,7.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path187" />
+        <path
+           d="m 123.47,126.72 15.17,4.25 9.15,-7.35 -15.1,-4.2 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path188" />
+      </g>
+      <g
+         id="Poly3DCollection_67">
+        <path
+           d="m 178.37,147.67 8.85,-7.44 v 15.34 l -8.81,7.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path189" />
+        <path
+           d="m 178.37,147.67 15.4,4.34 8.77,-7.5 -15.32,-4.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path190" />
+      </g>
+      <g
+         id="Poly3DCollection_68">
+        <path
+           d="m 160.64,209.09 8.97,-7.86 0.1,15.07 -8.93,7.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path191" />
+        <path
+           d="m 176,228.85 v -15.17 l -15.32,-4.59 0.11,15.13 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path192" />
+      </g>
+      <g
+         id="Poly3DCollection_69">
+        <path
+           d="m 187.21,155.57 v -15.34 l 15.32,4.28 -0.1,15.38 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path193" />
+        <path
+           d="m 178.37,147.67 8.85,-7.44 v 15.34 l -8.81,7.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path194" />
+        <path
+           d="m 178.37,147.67 15.4,4.34 8.77,-7.5 -15.32,-4.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path195" />
+      </g>
+      <g
+         id="Poly3DCollection_70">
+        <path
+           d="m 100.17,175.99 14.92,4.41 -9.34,7.71 -14.98,-4.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path196" />
+        <path
+           d="m 90.342,168.33 9.448,-7.58 0.38,15.24 -9.4,7.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path197" />
+        <path
+           d="m 105.75,188.11 -0.36,-15.36 -15.048,-4.42 0.428,15.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path198" />
+      </g>
+      <g
+         id="Poly3DCollection_71">
+        <path
+           d="m 139.26,177.17 15.08,4.41 -9.08,7.73 -15.14,-4.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path199" />
+        <path
+           d="m 145.26,189.31 -0.18,-15.37 -15.21,-4.43 0.25,15.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path200" />
+      </g>
+      <g
+         id="Poly3DCollection_72">
+        <path
+           d="m 176.08,258.78 15.24,4.73 -8.83,8.29 -15.3,-4.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#004400;stroke:#000000;stroke-opacity:0.4"
+           id="path201" />
+        <path
+           d="m 182.49,271.8 8.83,-8.29 v -14.93 l -8.87,8.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path202" />
+        <path
+           d="m 182.49,271.8 v -15 l -15.38,-4.76 0.1,14.96 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path203" />
+      </g>
+      <g
+         id="Poly3DCollection_73">
+        <path
+           d="m 193.64,197.95 v -15.18 l 15.38,4.46 -0.11,15.21 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path204" />
+        <path
+           d="m 200.24,210.32 8.71,-7.88 0.11,-15.21 -8.75,7.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path205" />
+      </g>
+      <g
+         id="Poly3DCollection_74">
+        <path
+           d="m 193.64,197.95 v -15.18 l 15.38,4.46 -0.11,15.21 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path206" />
+        <path
+           d="m 193.64,197.95 15.31,4.49 -8.71,7.88 -15.38,-4.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path207" />
+        <path
+           d="m 200.24,210.32 8.71,-7.88 0.11,-15.21 -8.75,7.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path208" />
+      </g>
+      <g
+         id="Poly3DCollection_75">
+        <path
+           d="m 151.7,232.25 9.05,-8.03 0.11,15 -9.01,8.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path209" />
+        <path
+           d="m 151.7,232.25 15.32,4.69 8.98,-8.09 -15.25,-4.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path210" />
+        <path
+           d="m 167.1,252.04 -0.1,-15.1 -15.32,-4.69 0.15,15.06 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path211" />
+      </g>
+      <g
+         id="Poly3DCollection_76">
+        <path
+           d="m 99.013,129.83 9.407,-7.34 0.35,15.46 -9.367,7.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path212" />
+        <path
+           d="m 99.013,129.83 15.117,4.28 9.34,-7.39 -15.05,-4.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path213" />
+        <path
+           d="m 114.45,149.68 -0.32,-15.57 -15.117,-4.28 0.39,15.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path214" />
+      </g>
+      <g
+         id="Poly3DCollection_77">
+        <path
+           d="m 163.2,158.73 -0.1,-15.37 15.26,4.31 v 15.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path215" />
+        <path
+           d="m 154.07,150.84 15.33,4.37 8.97,-7.54 -15.26,-4.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path216" />
+      </g>
+      <g
+         id="Poly3DCollection_78">
+        <path
+           d="m 163.2,158.73 -0.1,-15.37 15.26,4.31 v 15.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path217" />
+        <path
+           d="m 154.07,150.84 9.04,-7.48 0.1,15.37 -8.99,7.55 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path218" />
+        <path
+           d="m 154.07,150.84 15.33,4.37 8.97,-7.54 -15.26,-4.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path219" />
+      </g>
+      <g
+         id="Poly3DCollection_79">
+        <path
+           d="m 206.77,253.31 8.68,-8.18 0.14,-15.04 -8.72,8.11 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path220" />
+        <path
+           d="m 191.38,233.51 15.49,4.69 8.72,-8.11 -15.42,-4.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path221" />
+        <path
+           d="m 206.77,253.31 0.1,-15.11 -15.49,-4.69 v 15.07 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path222" />
+      </g>
+      <g
+         id="Poly3DCollection_80">
+        <path
+           d="m 209.17,171.88 8.67,-7.63 0.15,-15.42 -8.71,7.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path223" />
+        <path
+           d="m 193.77,152.01 15.51,4.38 8.71,-7.56 -15.45,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path224" />
+      </g>
+      <g
+         id="Poly3DCollection_81">
+        <path
+           d="m 191.38,233.51 8.79,-8.05 0.1,-15.14 -8.83,7.98 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path225" />
+        <path
+           d="M 191.38,233.51 V 218.3 l -15.45,-4.62 v 15.17 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path226" />
+      </g>
+      <g
+         id="Poly3DCollection_82">
+        <path
+           d="m 202.46,159.89 0.1,-15.38 15.45,4.32 -0.15,15.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path227" />
+        <path
+           d="m 209.17,171.88 8.67,-7.63 0.15,-15.42 -8.71,7.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path228" />
+        <path
+           d="m 193.77,152.01 15.51,4.38 8.71,-7.56 -15.45,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path229" />
+      </g>
+      <g
+         id="Poly3DCollection_83">
+        <path
+           d="m 115.09,180.4 15.03,4.44 -9.28,7.77 -15.09,-4.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888800;stroke:#000000;stroke-opacity:0.4"
+           id="path230" />
+        <path
+           d="m 120.84,192.61 9.28,-7.77 -0.25,-15.33 -9.32,7.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path231" />
+        <path
+           d="m 120.84,192.61 -0.29,-15.4 -15.16,-4.46 0.36,15.36 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path232" />
+      </g>
+      <g
+         id="Poly3DCollection_84">
+        <path
+           d="m 160.53,193.82 9.01,-7.79 0.1,15.2 -8.97,7.86 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path233" />
+        <path
+           d="m 175.96,213.68 v -15.31 l -15.39,-4.55 0.11,15.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path234" />
+      </g>
+      <g
+         id="Poly3DCollection_85">
+        <path
+           d="m 169.61,201.23 15.25,4.53 -8.9,7.92 -15.32,-4.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path235" />
+        <path
+           d="m 160.53,193.82 9.01,-7.79 0.1,15.2 -8.97,7.86 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path236" />
+        <path
+           d="m 175.96,213.68 v -15.31 l -15.39,-4.55 0.11,15.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path237" />
+      </g>
+      <g
+         id="Poly3DCollection_86">
+        <path
+           d="m 89.909,152.87 9.494,-7.51 0.387,15.39 -9.448,7.58 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path238" />
+        <path
+           d="m 89.909,152.87 15.111,4.38 9.43,-7.57 -15.047,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path239" />
+        <path
+           d="m 105.39,172.75 -0.37,-15.5 -15.111,-4.38 0.433,15.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path240" />
+      </g>
+      <g
+         id="Poly3DCollection_87">
+        <path
+           d="m 154.34,181.58 15.2,4.45 -9.01,7.79 -15.27,-4.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path241" />
+        <path
+           d="m 160.53,193.82 -0.11,-15.41 -15.34,-4.47 0.18,15.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path242" />
+      </g>
+      <g
+         id="Poly3DCollection_88">
+        <path
+           d="m 154.34,181.58 15.2,4.45 -9.01,7.79 -15.27,-4.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path243" />
+        <path
+           d="m 145.08,173.94 9.13,-7.66 0.13,15.3 -9.08,7.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path244" />
+        <path
+           d="m 160.53,193.82 -0.11,-15.41 -15.34,-4.47 0.18,15.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path245" />
+      </g>
+      <g
+         id="Poly3DCollection_89">
+        <path
+           d="m 209.06,187.23 0.11,-15.35 15.56,4.45 -0.18,15.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path246" />
+        <path
+           d="m 209.06,187.23 15.49,4.49 -8.68,7.87 -15.56,-4.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path247" />
+      </g>
+      <g
+         id="Poly3DCollection_90">
+        <path
+           d="m 129.61,154.04 15.29,4.39 9.17,-7.59 -15.22,-4.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path248" />
+        <path
+           d="m 145.08,173.94 -0.18,-15.51 -15.29,-4.39 0.26,15.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path249" />
+      </g>
+      <g
+         id="Poly3DCollection_91">
+        <path
+           d="m 182.48,256.8 8.87,-8.22 v -15.07 l -8.92,8.16 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#003500;stroke:#000000;stroke-opacity:0.4"
+           id="path250" />
+        <path
+           d="m 167.02,236.94 15.44,4.73 8.92,-8.16 -15.38,-4.66 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#006200;stroke:#000000;stroke-opacity:0.4"
+           id="path251" />
+        <path
+           d="m 182.48,256.8 v -15.13 l -15.44,-4.73 0.1,15.1 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#007100;stroke:#000000;stroke-opacity:0.4"
+           id="path252" />
+      </g>
+      <g
+         id="Poly3DCollection_92">
+        <path
+           d="m 129.61,154.04 9.24,-7.53 -0.21,-15.54 -9.28,7.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path253" />
+        <path
+           d="m 114.13,134.11 15.23,4.31 9.28,-7.45 -15.17,-4.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path254" />
+        <path
+           d="m 129.61,154.04 -0.25,-15.62 -15.23,-4.31 0.32,15.57 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path255" />
+      </g>
+      <g
+         id="Poly3DCollection_93">
+        <path
+           d="m 248.65,188.43 0.29,-15.36 15.74,4.46 -0.36,15.4 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path256" />
+        <path
+           d="m 248.65,188.43 15.67,4.5 -8.41,7.89 -15.74,-4.57 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path257" />
+        <path
+           d="m 240.42,180.82 8.52,-7.75 -0.29,15.36 -8.48,7.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path258" />
+      </g>
+      <g
+         id="Poly3DCollection_94">
+        <path
+           d="m 178.37,147.67 v -15.55 l 15.46,4.3 v 15.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path259" />
+        <path
+           d="m 169.33,139.59 9.02,-7.47 v 15.55 l -8.97,7.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path260" />
+      </g>
+      <g
+         id="Poly3DCollection_95">
+        <path
+           d="m 191.41,218.3 8.83,-7.98 0.1,-15.29 -8.87,7.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path261" />
+        <path
+           d="m 191.41,218.3 v -15.35 l -15.52,-4.58 v 15.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path262" />
+      </g>
+      <g
+         id="Poly3DCollection_96">
+        <path
+           d="m 184.86,205.76 15.38,4.56 -8.83,7.98 -15.45,-4.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path263" />
+        <path
+           d="m 191.41,218.3 8.83,-7.98 0.1,-15.29 -8.87,7.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path264" />
+        <path
+           d="m 191.41,218.3 v -15.35 l -15.52,-4.58 v 15.31 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path265" />
+      </g>
+      <g
+         id="Poly3DCollection_97">
+        <path
+           d="m 120.55,177.21 9.32,-7.7 -0.26,-15.47 -9.36,7.63 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a00;stroke:#000000;stroke-opacity:0.4"
+           id="path266" />
+        <path
+           d="m 105.02,157.25 15.23,4.42 9.36,-7.63 -15.16,-4.36 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c300;stroke:#000000;stroke-opacity:0.4"
+           id="path267" />
+        <path
+           d="m 120.55,177.21 -0.3,-15.54 -15.23,-4.42 0.37,15.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e100;stroke:#000000;stroke-opacity:0.4"
+           id="path268" />
+      </g>
+      <g
+         id="Poly3DCollection_98">
+        <path
+           d="m 224.55,191.72 0.18,-15.39 15.69,4.49 -0.25,15.43 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path269" />
+        <path
+           d="m 224.55,191.72 15.62,4.53 -8.61,7.93 -15.69,-4.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path270" />
+      </g>
+      <g
+         id="Poly3DCollection_99">
+        <path
+           d="m 239.91,211.54 0.26,-15.29 15.74,4.57 -0.33,15.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path271" />
+        <path
+           d="m 239.91,211.54 15.67,4.61 -8.49,8.06 -15.74,-4.67 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path272" />
+        <path
+           d="m 231.56,204.18 8.61,-7.93 -0.26,15.29 -8.56,8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path273" />
+      </g>
+      <g
+         id="Poly3DCollection_100">
+        <path
+           d="m 144.9,158.43 15.41,4.43 9.09,-7.65 -15.33,-4.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path274" />
+        <path
+           d="m 160.42,178.41 -0.11,-15.55 -15.41,-4.43 0.18,15.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path275" />
+      </g>
+      <g
+         id="Poly3DCollection_101">
+        <path
+           d="M 187.25,109.13 V 93.367 l 15.53,4.155 -0.1,15.808 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path276" />
+        <path
+           d="m 187.25,109.13 15.46,4.2 -8.86,7.35 -15.53,-4.26 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path277" />
+        <path
+           d="m 178.28,100.58 8.98,-7.213 v 15.763 l -8.93,7.29 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path278" />
+      </g>
+      <g
+         id="Poly3DCollection_102">
+        <path
+           d="m 144.9,158.43 9.17,-7.59 0.14,15.44 -9.13,7.66 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path279" />
+        <path
+           d="m 144.9,158.43 15.41,4.43 9.09,-7.65 -15.33,-4.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path280" />
+        <path
+           d="m 160.42,178.41 -0.11,-15.55 -15.41,-4.43 0.18,15.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path281" />
+      </g>
+      <g
+         id="Poly3DCollection_103">
+        <path
+           d="m 209.06,187.23 0.11,-15.35 15.56,4.45 -0.18,15.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path282" />
+        <path
+           d="m 209.06,187.23 15.49,4.49 -8.68,7.87 -15.56,-4.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path283" />
+        <path
+           d="m 215.87,199.59 8.68,-7.87 0.18,-15.39 -8.71,7.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path284" />
+      </g>
+      <g
+         id="Poly3DCollection_104">
+        <path
+           d="m 178.37,147.67 v -15.55 l 15.46,4.3 v 15.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path285" />
+        <path
+           d="m 169.33,139.59 9.02,-7.47 v 15.55 l -8.97,7.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path286" />
+        <path
+           d="m 169.33,139.59 15.53,4.36 8.95,-7.53 -15.46,-4.3 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path287" />
+      </g>
+      <g
+         id="Poly3DCollection_105">
+        <path
+           d="m 160.53,193.82 15.39,4.55 -9.06,7.95 -15.46,-4.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path288" />
+        <path
+           d="m 151.24,186.23 9.18,-7.82 0.11,15.41 -9.13,7.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path289" />
+      </g>
+      <g
+         id="Poly3DCollection_106">
+        <path
+           d="m 178.35,132.12 v -15.7 l 15.53,4.26 v 15.74 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path290" />
+        <path
+           d="m 169.26,123.82 9.06,-7.4 v 15.7 l -9.02,7.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path291" />
+      </g>
+      <g
+         id="Poly3DCollection_107">
+        <path
+           d="m 162.91,112.2 -0.1,-15.795 15.47,4.175 v 15.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path292" />
+        <path
+           d="m 162.91,112.2 15.41,4.22 -9.06,7.4 -15.48,-4.28 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path293" />
+        <path
+           d="m 153.64,103.66 9.17,-7.255 0.1,15.795 -9.13,7.34 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path294" />
+      </g>
+      <g
+         id="Poly3DCollection_108">
+        <path
+           d="m 209.17,171.88 0.11,-15.49 15.64,4.41 -0.19,15.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path295" />
+        <path
+           d="m 200.45,164.05 15.71,4.47 8.76,-7.72 -15.64,-4.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path296" />
+      </g>
+      <g
+         id="Poly3DCollection_109">
+        <path
+           d="m 209.17,171.88 0.11,-15.49 15.64,4.41 -0.19,15.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path297" />
+        <path
+           d="m 216.02,184.13 8.71,-7.8 0.19,-15.53 -8.76,7.72 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path298" />
+        <path
+           d="m 200.45,164.05 15.71,4.47 8.76,-7.72 -15.64,-4.41 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path299" />
+      </g>
+      <g
+         id="Poly3DCollection_110">
+        <path
+           d="m 264.32,192.93 0.36,-15.4 15.87,4.5 -0.44,15.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path300" />
+        <path
+           d="m 264.32,192.93 15.79,4.54 -8.34,7.95 -15.86,-4.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path301" />
+        <path
+           d="m 271.77,205.42 8.34,-7.95 0.44,-15.44 -8.37,7.87 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path302" />
+      </g>
+      <g
+         id="Poly3DCollection_111">
+        <path
+           d="m 193.77,152.01 v -15.59 l 15.58,4.33 -0.11,15.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path303" />
+        <path
+           d="m 200.45,164.05 8.83,-7.66 0.11,-15.64 -8.87,7.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path304" />
+      </g>
+      <g
+         id="Poly3DCollection_112">
+        <path
+           d="m 193.77,152.01 v -15.59 l 15.58,4.33 -0.11,15.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path305" />
+        <path
+           d="m 200.45,164.05 8.83,-7.66 0.11,-15.64 -8.87,7.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path306" />
+        <path
+           d="m 184.86,143.95 15.66,4.39 8.87,-7.59 -15.58,-4.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path307" />
+      </g>
+      <g
+         id="Poly3DCollection_113">
+        <path
+           d="m 248.94,173.07 0.3,-15.5 15.81,4.42 -0.37,15.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path308" />
+        <path
+           d="m 240.68,165.24 8.56,-7.67 -0.3,15.5 -8.52,7.75 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path309" />
+        <path
+           d="m 240.68,165.24 15.89,4.49 8.48,-7.74 -15.81,-4.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path310" />
+      </g>
+      <g
+         id="Poly3DCollection_114">
+        <path
+           d="m 160.53,193.82 15.39,4.55 -9.06,7.95 -15.46,-4.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path311" />
+        <path
+           d="m 151.24,186.23 9.18,-7.82 0.11,15.41 -9.13,7.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path312" />
+        <path
+           d="m 166.86,206.32 -0.1,-15.52 -15.53,-4.57 0.16,15.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path313" />
+      </g>
+      <g
+         id="Poly3DCollection_115">
+        <path
+           d="m 200.31,195.03 15.56,4.56 -8.8,7.98 -15.63,-4.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path314" />
+        <path
+           d="m 207.07,207.57 0.11,-15.54 -15.71,-4.57 v 15.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path315" />
+      </g>
+      <g
+         id="Poly3DCollection_116">
+        <path
+           d="m 200.31,195.03 15.56,4.56 -8.8,7.98 -15.63,-4.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path316" />
+        <path
+           d="m 207.07,207.57 8.8,-7.98 0.15,-15.46 -8.84,7.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path317" />
+        <path
+           d="m 207.07,207.57 0.11,-15.54 -15.71,-4.57 v 15.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path318" />
+      </g>
+      <g
+         id="Poly3DCollection_117">
+        <path
+           d="m 255.58,216.15 0.33,-15.33 15.86,4.6 -0.4,15.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path319" />
+        <path
+           d="m 255.58,216.15 15.79,4.64 -8.41,8.13 -15.87,-4.71 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path320" />
+        <path
+           d="m 262.96,228.92 8.41,-8.13 0.4,-15.37 -8.45,8.05 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path321" />
+      </g>
+      <g
+         id="Poly3DCollection_118">
+        <path
+           d="m 202.71,113.33 0.1,-15.808 15.66,4.188 -0.16,15.85 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path322" />
+        <path
+           d="m 202.71,113.33 15.58,4.23 -8.79,7.41 -15.65,-4.29 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path323" />
+        <path
+           d="m 209.5,124.97 8.79,-7.41 0.16,-15.85 -8.83,7.33 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path324" />
+      </g>
+      <g
+         id="Poly3DCollection_119">
+        <path
+           d="M 187.26,93.367 V 77.458 l 15.6,4.11 -0.1,15.954 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path325" />
+        <path
+           d="m 178.25,84.598 9.02,-7.14 v 15.909 l -8.98,7.213 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path326" />
+        <path
+           d="m 178.25,84.598 15.68,4.168 8.94,-7.198 -15.6,-4.11 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path327" />
+      </g>
+      <g
+         id="Poly3DCollection_120">
+        <path
+           d="m 160.19,147.16 9.14,-7.57 0.1,15.62 -9.09,7.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path328" />
+        <path
+           d="m 175.84,167.32 v -15.74 l -15.61,-4.42 0.12,15.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path329" />
+      </g>
+      <g
+         id="Poly3DCollection_121">
+        <path
+           d="m 160.19,147.16 9.14,-7.57 0.1,15.62 -9.09,7.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path330" />
+        <path
+           d="m 160.19,147.16 15.61,4.42 9.06,-7.63 -15.53,-4.36 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path331" />
+        <path
+           d="m 175.84,167.32 v -15.74 l -15.61,-4.42 0.12,15.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path332" />
+      </g>
+      <g
+         id="Poly3DCollection_122">
+        <path
+           d="m 224.73,176.33 0.19,-15.53 15.76,4.44 -0.26,15.58 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path333" />
+        <path
+           d="m 216.16,168.52 15.84,4.51 8.68,-7.79 -15.76,-4.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path334" />
+      </g>
+      <g
+         id="Poly3DCollection_123">
+        <path
+           d="m 151.4,201.72 15.46,4.6 -9.19,8.07 -15.54,-4.67 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path335" />
+        <path
+           d="m 141.94,194.17 9.3,-7.94 0.16,15.49 -9.27,8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path336" />
+      </g>
+      <g
+         id="Poly3DCollection_124">
+        <path
+           d="m 264.68,177.53 0.37,-15.54 15.94,4.45 -0.44,15.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path337" />
+        <path
+           d="m 272.18,189.9 8.37,-7.87 0.44,-15.59 -8.41,7.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path338" />
+        <path
+           d="m 256.57,169.73 16.01,4.51 8.41,-7.8 -15.94,-4.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path339" />
+      </g>
+      <g
+         id="Poly3DCollection_125">
+        <path
+           d="m 175.92,198.37 15.52,4.58 -9,8.02 -15.58,-4.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path340" />
+        <path
+           d="m 182.44,210.97 9,-8.02 v -15.49 l -9.04,7.95 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path341" />
+      </g>
+      <g
+         id="Poly3DCollection_126">
+        <path
+           d="m 193.81,136.42 v -15.74 l 15.65,4.29 -0.11,15.78 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path342" />
+        <path
+           d="m 200.52,148.34 8.87,-7.59 0.11,-15.78 -8.9,7.52 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path343" />
+      </g>
+      <g
+         id="Poly3DCollection_127">
+        <path
+           d="m 175.92,198.37 15.52,4.58 -9,8.02 -15.58,-4.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#888888;stroke:#000000;stroke-opacity:0.4"
+           id="path344" />
+        <path
+           d="m 182.44,210.97 9,-8.02 v -15.49 l -9.04,7.95 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path345" />
+        <path
+           d="m 182.44,210.97 v -15.56 l -15.66,-4.61 0.1,15.52 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path346" />
+      </g>
+      <g
+         id="Poly3DCollection_128">
+        <path
+           d="m 231.35,219.54 15.74,4.67 -8.61,8.17 -15.82,-4.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path347" />
+        <path
+           d="m 222.84,212.22 8.72,-8.04 -0.21,15.36 -8.69,8.11 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path348" />
+        <path
+           d="m 238.48,232.38 0.25,-15.47 -15.89,-4.69 -0.18,15.43 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path349" />
+      </g>
+      <g
+         id="Poly3DCollection_129">
+        <path
+           d="m 151.09,170.61 9.22,-7.75 0.11,15.55 -9.18,7.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path350" />
+        <path
+           d="m 151.09,170.61 15.6,4.53 9.15,-7.82 -15.53,-4.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path351" />
+      </g>
+      <g
+         id="Poly3DCollection_130">
+        <path
+           d="m 151.09,170.61 9.22,-7.75 0.11,15.55 -9.18,7.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path352" />
+        <path
+           d="m 151.09,170.61 15.6,4.53 9.15,-7.82 -15.53,-4.46 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path353" />
+        <path
+           d="m 166.77,190.8 -0.1,-15.66 -15.6,-4.53 0.15,15.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path354" />
+      </g>
+      <g
+         id="Poly3DCollection_131">
+        <path
+           d="m 215.87,199.59 15.69,4.59 -8.72,8.04 -15.77,-4.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path355" />
+        <path
+           d="m 222.84,212.22 0.18,-15.57 -15.84,-4.62 -0.11,15.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path356" />
+      </g>
+      <g
+         id="Poly3DCollection_132">
+        <path
+           d="m 162.81,96.405 -0.11,-15.942 15.55,4.135 v 15.982 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path357" />
+        <path
+           d="m 153.49,87.646 9.21,-7.183 0.11,15.942 -9.17,7.255 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path358" />
+        <path
+           d="m 153.49,87.646 15.62,4.192 9.14,-7.24 -15.55,-4.135 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path359" />
+      </g>
+      <g
+         id="Poly3DCollection_133">
+        <path
+           d="m 142.33,225.13 -0.2,-15.41 15.54,4.67 0.12,15.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path360" />
+        <path
+           d="m 142.33,225.13 15.46,4.71 -9.28,8.26 -15.53,-4.78 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path361" />
+        <path
+           d="m 132.74,217.84 9.39,-8.12 0.2,15.41 -9.35,8.19 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path362" />
+      </g>
+      <g
+         id="Poly3DCollection_134">
+        <path
+           d="m 191.5,171.82 15.78,4.53 8.88,-7.83 -15.71,-4.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path363" />
+        <path
+           d="m 207.18,192.03 0.1,-15.68 -15.78,-4.53 v 15.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path364" />
+      </g>
+      <g
+         id="Poly3DCollection_135">
+        <path
+           d="m 207.18,192.03 8.84,-7.9 0.14,-15.61 -8.88,7.83 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path365" />
+        <path
+           d="m 191.5,171.82 15.78,4.53 8.88,-7.83 -15.71,-4.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path366" />
+        <path
+           d="m 207.18,192.03 0.1,-15.68 -15.78,-4.53 v 15.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path367" />
+      </g>
+      <g
+         id="Poly3DCollection_136">
+        <path
+           d="m 126.73,205.09 -0.27,-15.52 15.48,4.6 0.19,15.55 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path368" />
+        <path
+           d="m 126.73,205.09 15.4,4.63 -9.39,8.12 -15.47,-4.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path369" />
+        <path
+           d="m 116.95,197.56 9.51,-7.99 0.27,15.52 -9.46,8.05 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path370" />
+      </g>
+      <g
+         id="Poly3DCollection_137">
+        <path
+           d="m 202.79,97.522 0.1,-15.954 15.73,4.143 -0.15,15.999 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path371" />
+        <path
+           d="m 209.62,109.04 8.83,-7.33 0.15,-15.999 -8.86,7.256 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path372" />
+        <path
+           d="m 193.93,88.766 15.81,4.201 8.86,-7.256 -15.73,-4.143 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path373" />
+      </g>
+      <g
+         id="Poly3DCollection_138">
+        <path
+           d="m 191.5,171.82 8.95,-7.77 0.1,-15.71 -8.99,7.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path374" />
+        <path
+           d="m 191.5,171.82 v -15.78 l -15.73,-4.46 v 15.74 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path375" />
+      </g>
+      <g
+         id="Poly3DCollection_139">
+        <path
+           d="m 191.5,171.82 8.95,-7.77 0.1,-15.71 -8.99,7.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path376" />
+        <path
+           d="m 175.8,151.58 15.73,4.46 8.99,-7.7 -15.66,-4.39 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path377" />
+        <path
+           d="m 191.5,171.82 v -15.78 l -15.73,-4.46 v 15.74 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path378" />
+      </g>
+      <g
+         id="Poly3DCollection_140">
+        <path
+           d="m 160.08,131.32 9.18,-7.5 0.1,15.77 -9.14,7.57 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path379" />
+        <path
+           d="m 175.8,151.58 v -15.89 l -15.68,-4.37 0.11,15.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path380" />
+      </g>
+      <g
+         id="Poly3DCollection_141">
+        <path
+           d="m 153.78,119.54 15.48,4.28 -9.18,7.5 -15.55,-4.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path381" />
+        <path
+           d="m 144.34,111.03 9.3,-7.37 0.14,15.88 -9.25,7.43 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path382" />
+        <path
+           d="m 160.08,131.32 -0.12,-16 -15.62,-4.29 0.19,15.94 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path383" />
+      </g>
+      <g
+         id="Poly3DCollection_142">
+        <path
+           d="m 247.09,224.21 15.87,4.71 -8.54,8.24 -15.94,-4.78 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path384" />
+        <path
+           d="m 254.42,237.16 8.54,-8.24 0.36,-15.45 -8.57,8.17 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path385" />
+        <path
+           d="m 254.42,237.16 0.33,-15.52 -16.02,-4.73 -0.25,15.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path386" />
+      </g>
+      <g
+         id="Poly3DCollection_143">
+        <path
+           d="m 182.43,195.41 9.04,-7.95 v -15.64 l -9.08,7.88 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path387" />
+        <path
+           d="m 166.69,175.14 15.73,4.56 9.08,-7.88 -15.66,-4.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:none;stroke:#000000;stroke-opacity:0.4"
+           id="path388" />
+      </g>
+      <g
+         id="Poly3DCollection_144">
+        <path
+           d="m 182.43,195.41 9.04,-7.95 v -15.64 l -9.08,7.88 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a6a6a;stroke:#000000;stroke-opacity:0.4"
+           id="path389" />
+        <path
+           d="m 166.69,175.14 15.73,4.56 9.08,-7.88 -15.66,-4.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c3c3c3;stroke:#000000;stroke-opacity:0.4"
+           id="path390" />
+        <path
+           d="M 182.43,195.41 V 179.7 l -15.73,-4.56 0.1,15.66 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e1e1e1;stroke:#000000;stroke-opacity:0.4"
+           id="path391" />
+      </g>
+      <g
+         id="Poly3DCollection_145">
+        <path
+           d="m 207.28,176.35 15.91,4.58 8.81,-7.9 -15.84,-4.51 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path392" />
+        <path
+           d="m 223.02,196.65 0.17,-15.72 -15.91,-4.58 -0.1,15.68 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path393" />
+      </g>
+      <g
+         id="Poly3DCollection_146">
+        <path
+           d="m 271.77,205.42 0.41,-15.52 16.07,4.6 -0.48,15.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path394" />
+        <path
+           d="m 271.77,205.42 16,4.64 -8.38,8.12 -16.07,-4.71 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path395" />
+        <path
+           d="m 279.39,218.18 8.38,-8.12 0.48,-15.56 -8.41,8.05 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path396" />
+      </g>
+      <g
+         id="Poly3DCollection_147">
+        <path
+           d="m 166.86,206.32 15.58,4.65 -9.12,8.13 -15.65,-4.71 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path397" />
+        <path
+           d="m 173.32,219.1 9.12,-8.13 v -15.56 l -9.16,8.06 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path398" />
+      </g>
+      <g
+         id="Poly3DCollection_148">
+        <path
+           d="m 191.53,156.04 8.99,-7.7 0.1,-15.85 -9.04,7.61 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path399" />
+        <path
+           d="M 191.53,156.04 V 140.1 l -15.8,-4.41 v 15.89 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path400" />
+      </g>
+      <g
+         id="Poly3DCollection_149">
+        <path
+           d="m 240.68,165.24 0.26,-15.72 15.96,4.44 -0.33,15.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path401" />
+        <path
+           d="m 232.22,157.24 8.72,-7.72 -0.26,15.72 -8.68,7.79 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path402" />
+        <path
+           d="m 232.22,157.24 16.04,4.5 8.64,-7.78 -15.96,-4.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path403" />
+      </g>
+      <g
+         id="Poly3DCollection_150">
+        <path
+           d="m 141.73,178.47 9.36,-7.86 0.15,15.62 -9.3,7.94 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path404" />
+        <path
+           d="m 141.73,178.47 15.68,4.59 9.28,-7.92 -15.6,-4.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path405" />
+      </g>
+      <g
+         id="Poly3DCollection_151">
+        <path
+           d="m 144.15,94.929 9.34,-7.283 0.15,16.014 -9.3,7.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path406" />
+        <path
+           d="m 144.15,94.929 15.7,4.252 9.26,-7.343 -15.62,-4.192 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path407" />
+        <path
+           d="m 159.96,115.32 -0.11,-16.139 -15.7,-4.252 0.19,16.101 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path408" />
+      </g>
+      <g
+         id="Poly3DCollection_152">
+        <path
+           d="m 209.5,124.97 0.12,-15.93 15.86,4.28 -0.19,15.98 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path409" />
+        <path
+           d="m 209.5,124.97 15.79,4.33 -8.84,7.57 -15.85,-4.38 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path410" />
+        <path
+           d="m 216.45,136.87 8.84,-7.57 0.19,-15.98 -8.88,7.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path411" />
+      </g>
+      <g
+         id="Poly3DCollection_153">
+        <path
+           d="m 157.79,229.84 -0.12,-15.45 15.65,4.71 0.1,15.49 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path412" />
+        <path
+           d="m 157.79,229.84 15.59,4.75 -9.21,8.32 -15.66,-4.81 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path413" />
+        <path
+           d="m 164.17,242.91 9.21,-8.32 -0.1,-15.49 -9.25,8.25 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path414" />
+      </g>
+      <g
+         id="Poly3DCollection_154">
+        <path
+           d="M 178.25,84.598 V 68.462 L 194,72.584 v 16.182 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path415" />
+        <path
+           d="m 169.04,75.623 9.18,-7.161 v 16.136 l -9.14,7.24 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path416" />
+        <path
+           d="m 169.04,75.623 15.82,4.181 9.11,-7.22 -15.75,-4.122 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path417" />
+      </g>
+      <g
+         id="Poly3DCollection_155">
+        <path
+           d="m 126.46,189.57 -0.27,-15.65 15.54,4.55 0.21,15.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path418" />
+        <path
+           d="m 116.63,181.83 9.56,-7.91 0.27,15.65 -9.51,7.99 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path419" />
+        <path
+           d="m 116.63,181.83 15.62,4.61 9.48,-7.97 -15.54,-4.55 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path420" />
+      </g>
+      <g
+         id="Poly3DCollection_156">
+        <path
+           d="m 272.18,189.9 0.4,-15.66 16.15,4.56 -0.48,15.7 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path421" />
+        <path
+           d="m 279.84,202.55 8.41,-8.05 0.48,-15.7 -8.45,7.98 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path422" />
+        <path
+           d="m 264.06,182.16 16.22,4.62 8.45,-7.98 -16.15,-4.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path423" />
+      </g>
+      <g
+         id="Poly3DCollection_157">
+        <path
+           d="m 256.57,169.73 0.33,-15.77 16.1,4.48 -0.42,15.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path424" />
+        <path
+           d="m 264.06,182.16 8.52,-7.92 0.42,-15.8 -8.57,7.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path425" />
+        <path
+           d="m 248.26,161.74 16.17,4.54 8.57,-7.84 -16.1,-4.48 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path426" />
+      </g>
+      <g
+         id="Poly3DCollection_158">
+        <path
+           d="m 173.27,203.47 9.16,-8.06 V 179.7 l -9.21,7.99 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path427" />
+        <path
+           d="m 157.41,183.06 15.8,4.63 9.21,-7.99 -15.73,-4.56 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path428" />
+      </g>
+      <g
+         id="Poly3DCollection_159">
+        <path
+           d="m 222.84,212.22 15.89,4.69 -8.77,8.22 -15.97,-4.76 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path429" />
+        <path
+           d="m 214.13,204.73 8.89,-8.08 -0.18,15.57 -8.85,8.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path430" />
+        <path
+           d="m 229.96,225.13 0.21,-15.68 -16.04,-4.72 -0.14,15.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path431" />
+      </g>
+      <g
+         id="Poly3DCollection_160">
+        <path
+           d="m 132.98,233.32 15.53,4.78 -9.4,8.37 -15.61,-4.85 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path432" />
+        <path
+           d="m 123.22,226.07 9.52,-8.23 0.24,15.48 -9.48,8.3 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path433" />
+        <path
+           d="m 139.11,246.47 -0.22,-15.59 -15.67,-4.81 0.28,15.55 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path434" />
+      </g>
+      <g
+         id="Poly3DCollection_161">
+        <path
+           d="m 117.27,213.14 15.47,4.7 -9.52,8.23 -15.55,-4.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path435" />
+        <path
+           d="m 107.31,205.65 9.64,-8.09 0.32,15.58 -9.6,8.16 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path436" />
+        <path
+           d="m 123.22,226.07 -0.3,-15.69 -15.61,-4.73 0.36,15.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path437" />
+      </g>
+      <g
+         id="Poly3DCollection_162">
+        <path
+           d="m 263.32,213.47 16.07,4.71 -8.49,8.23 -16.15,-4.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path438" />
+        <path
+           d="m 270.9,226.41 8.49,-8.23 0.45,-15.63 -8.53,8.17 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path439" />
+        <path
+           d="m 270.9,226.41 0.41,-15.69 -16.23,-4.73 -0.33,15.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path440" />
+      </g>
+      <g
+         id="Poly3DCollection_163">
+        <path
+           d="m 209.62,109.04 0.12,-16.073 15.93,4.236 -0.19,16.117 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path441" />
+        <path
+           d="m 216.6,120.82 8.88,-7.5 0.19,-16.117 -8.92,7.417 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path442" />
+        <path
+           d="m 200.74,100.33 16.01,4.29 8.92,-7.417 -15.93,-4.236 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path443" />
+      </g>
+      <g
+         id="Poly3DCollection_164">
+        <path
+           d="M 193.93,88.766 V 72.584 l 15.88,4.156 -0.11,16.227 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path444" />
+        <path
+           d="m 200.74,100.33 9,-7.363 0.11,-16.227 -9.03,7.278 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path445" />
+        <path
+           d="m 184.86,79.804 15.96,4.214 9.03,-7.278 -15.88,-4.156 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path446" />
+      </g>
+      <g
+         id="Poly3DCollection_165">
+        <path
+           d="m 223.38,165.06 8.84,-7.82 -0.22,15.79 -8.81,7.9 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path447" />
+        <path
+           d="m 223.38,165.06 16.11,4.56 8.77,-7.88 -16.04,-4.5 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path448" />
+        <path
+           d="m 239.24,185.54 0.25,-15.92 -16.11,-4.56 -0.19,15.87 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path449" />
+      </g>
+      <g
+         id="Poly3DCollection_166">
+        <path
+           d="m 160.08,131.32 15.68,4.37 -9.24,7.67 -15.75,-4.44 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path450" />
+        <path
+           d="m 150.61,122.85 9.35,-7.53 0.12,16 -9.31,7.6 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path451" />
+        <path
+           d="m 166.52,143.36 -0.1,-16.12 -15.82,-4.39 0.16,16.07 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path452" />
+      </g>
+      <g
+         id="Poly3DCollection_167">
+        <path
+           d="m 200.6,132.49 15.85,4.38 -8.96,7.68 -15.93,-4.45 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path453" />
+        <path
+           d="m 207.49,144.55 8.96,-7.68 0.15,-16.05 -9,7.61 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path454" />
+        <path
+           d="m 207.49,144.55 0.11,-16.12 -16.01,-4.41 v 16.08 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path455" />
+      </g>
+      <g
+         id="Poly3DCollection_168">
+        <path
+           d="m 238.73,216.91 16.02,4.73 -8.69,8.29 -16.1,-4.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880088;stroke:#000000;stroke-opacity:0.4"
+           id="path456" />
+        <path
+           d="m 246.06,229.93 8.69,-8.29 0.33,-15.65 -8.73,8.21 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path457" />
+        <path
+           d="m 246.06,229.93 0.29,-15.73 -16.18,-4.75 -0.21,15.68 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path458" />
+      </g>
+      <g
+         id="Poly3DCollection_169">
+        <path
+           d="m 148.51,238.1 15.66,4.81 -9.33,8.44 -15.73,-4.88 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path459" />
+        <path
+           d="m 154.84,251.35 9.33,-8.44 -0.1,-15.56 -9.38,8.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path460" />
+        <path
+           d="m 154.84,251.35 -0.15,-15.63 -15.8,-4.84 0.22,15.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path461" />
+      </g>
+      <g
+         id="Poly3DCollection_170">
+        <path
+           d="m 214.27,188.93 8.92,-8 -0.17,15.72 -8.89,8.08 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path462" />
+        <path
+           d="m 214.27,188.93 16.12,4.68 8.85,-8.07 -16.05,-4.61 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path463" />
+        <path
+           d="m 230.17,209.45 0.22,-15.84 -16.12,-4.68 -0.14,15.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path464" />
+      </g>
+      <g
+         id="Poly3DCollection_171">
+        <path
+           d="m 159.73,82.886 9.31,-7.263 0.1,16.215 -9.26,7.343 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path465" />
+        <path
+           d="m 159.73,82.886 15.9,4.24 9.23,-7.322 -15.82,-4.181 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path466" />
+        <path
+           d="M 175.67,103.47 V 87.126 l -15.9,-4.24 0.12,16.295 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path467" />
+      </g>
+      <g
+         id="Poly3DCollection_172">
+        <path
+           d="m 106.94,189.85 9.69,-8.02 0.32,15.73 -9.64,8.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path468" />
+        <path
+           d="m 106.94,189.85 15.69,4.68 9.62,-8.09 -15.62,-4.61 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path469" />
+        <path
+           d="m 122.92,210.38 -0.29,-15.85 -15.69,-4.68 0.37,15.8 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path470" />
+      </g>
+      <g
+         id="Poly3DCollection_173">
+        <path
+           d="m 271.31,210.72 8.53,-8.17 0.44,-15.77 -8.56,8.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path471" />
+        <path
+           d="m 255.41,190.18 16.31,4.69 8.56,-8.09 -16.22,-4.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path472" />
+        <path
+           d="m 271.31,210.72 0.41,-15.85 -16.31,-4.69 -0.33,15.81 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path473" />
+      </g>
+      <g
+         id="Poly3DCollection_174">
+        <path
+           d="m 173.32,219.1 v -15.63 l 15.86,4.71 v 15.67 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path474" />
+        <path
+           d="m 173.32,219.1 15.79,4.75 -9.18,8.32 -15.86,-4.82 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path475" />
+        <path
+           d="m 179.93,232.17 9.18,-8.32 v -15.67 l -9.22,8.24 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path476" />
+      </g>
+      <g
+         id="Poly3DCollection_175">
+        <path
+           d="m 255.41,190.18 8.65,-8.02 0.37,-15.88 -8.68,7.95 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path477" />
+        <path
+           d="m 239.49,169.62 16.26,4.61 8.68,-7.95 -16.17,-4.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path478" />
+        <path
+           d="m 255.41,190.18 0.34,-15.95 -16.26,-4.61 -0.25,15.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path479" />
+      </g>
+      <g
+         id="Poly3DCollection_176">
+        <path
+           d="m 175.76,135.69 15.8,4.41 -9.16,7.73 -15.88,-4.47 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#885800;stroke:#000000;stroke-opacity:0.4"
+           id="path480" />
+        <path
+           d="m 182.4,147.83 9.16,-7.73 v -16.08 l -9.2,7.65 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path481" />
+        <path
+           d="m 182.4,147.83 v -16.16 l -15.96,-4.43 0.1,16.12 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path482" />
+      </g>
+      <g
+         id="Poly3DCollection_177">
+        <path
+           d="m 141.73,178.47 -0.2,-15.84 15.75,4.54 0.13,15.89 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path483" />
+        <path
+           d="m 132,170.52 9.53,-7.89 0.2,15.84 -9.48,7.97 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path484" />
+        <path
+           d="m 132,170.52 15.82,4.62 9.46,-7.97 -15.75,-4.54 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path485" />
+      </g>
+      <g
+         id="Poly3DCollection_178">
+        <path
+           d="m 150.45,106.63 9.4,-7.449 0.11,16.139 -9.35,7.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path486" />
+        <path
+           d="m 150.45,106.63 15.89,4.35 9.33,-7.51 -15.82,-4.289 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path487" />
+        <path
+           d="m 166.43,127.24 -0.1,-16.26 -15.89,-4.35 0.16,16.22 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path488" />
+      </g>
+      <g
+         id="Poly3DCollection_179">
+        <path
+           d="m 207.6,128.43 9,-7.61 0.15,-16.2 -9.04,7.53 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path489" />
+        <path
+           d="m 191.62,107.79 16.09,4.36 9.04,-7.53 -16.01,-4.29 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path490" />
+        <path
+           d="m 207.6,128.43 0.11,-16.28 -16.09,-4.36 v 16.23 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path491" />
+      </g>
+      <g
+         id="Poly3DCollection_180">
+        <path
+           d="m 246.35,214.2 8.73,-8.21 0.33,-15.81 -8.77,8.14 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a006a;stroke:#000000;stroke-opacity:0.4"
+           id="path492" />
+        <path
+           d="m 230.39,193.61 16.25,4.71 8.77,-8.14 -16.17,-4.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c300c3;stroke:#000000;stroke-opacity:0.4"
+           id="path493" />
+        <path
+           d="m 246.35,214.2 0.29,-15.88 -16.25,-4.71 -0.22,15.84 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e100e1;stroke:#000000;stroke-opacity:0.4"
+           id="path494" />
+      </g>
+      <g
+         id="Poly3DCollection_181">
+        <path
+           d="m 191.62,107.79 9.12,-7.46 0.1,-16.312 -9.16,7.383 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path495" />
+        <path
+           d="m 175.63,87.126 16.03,4.275 9.16,-7.383 -15.96,-4.214 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path496" />
+        <path
+           d="M 191.62,107.79 V 91.401 l -16.03,-4.275 v 16.344 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path497" />
+      </g>
+      <g
+         id="Poly3DCollection_182">
+        <path
+           d="m 173.27,203.47 -0.1,-15.78 15.94,4.66 v 15.83 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path498" />
+        <path
+           d="m 179.91,216.42 9.22,-8.24 v -15.83 l -9.27,8.17 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path499" />
+        <path
+           d="m 163.88,195.79 16,4.73 9.27,-8.17 -15.94,-4.66 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path500" />
+      </g>
+      <g
+         id="Poly3DCollection_183">
+        <path
+           d="m 157.41,183.06 -0.13,-15.89 15.88,4.59 0.1,15.93 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path501" />
+        <path
+           d="m 163.88,195.79 9.33,-8.1 -0.1,-15.93 -9.38,8.02 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path502" />
+        <path
+           d="m 147.82,175.14 15.96,4.64 9.38,-8.02 -15.88,-4.59 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path503" />
+      </g>
+      <g
+         id="Poly3DCollection_184">
+        <path
+           d="m 182.39,131.67 9.2,-7.65 v -16.23 l -9.25,7.57 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a4500;stroke:#000000;stroke-opacity:0.4"
+           id="path504" />
+        <path
+           d="m 166.34,110.98 16.03,4.38 9.25,-7.57 -15.95,-4.32 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c37e00;stroke:#000000;stroke-opacity:0.4"
+           id="path505" />
+        <path
+           d="m 182.39,131.67 v -16.31 l -16.03,-4.38 0.1,16.26 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e19200;stroke:#000000;stroke-opacity:0.4"
+           id="path506" />
+      </g>
+      <g
+         id="Poly3DCollection_185">
+        <path
+           d="m 123.22,226.07 15.67,4.81 -9.59,8.41 -15.74,-4.87 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path507" />
+        <path
+           d="m 113.22,218.65 9.7,-8.27 0.3,15.69 -9.66,8.35 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path508" />
+        <path
+           d="m 129.3,239.29 -0.26,-15.81 -15.82,-4.83 0.34,15.77 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path509" />
+      </g>
+      <g
+         id="Poly3DCollection_186">
+        <path
+           d="m 164.07,227.35 15.86,4.82 -9.3,8.44 -15.94,-4.89 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path510" />
+        <path
+           d="m 170.63,240.61 9.3,-8.44 v -15.75 l -9.35,8.37 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path511" />
+        <path
+           d="m 170.63,240.61 -0.1,-15.82 -16.01,-4.85 0.14,15.78 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path512" />
+      </g>
+      <g
+         id="Poly3DCollection_187">
+        <path
+           d="m 122.33,178.54 9.67,-8.02 0.25,15.92 -9.62,8.09 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path513" />
+        <path
+           d="m 122.33,178.54 15.9,4.67 9.59,-8.07 -15.82,-4.62 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path514" />
+        <path
+           d="m 138.45,199.25 -0.22,-16.04 -15.9,-4.67 0.3,15.99 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path515" />
+      </g>
+      <g
+         id="Poly3DCollection_188">
+        <path
+           d="m 138.89,230.88 15.8,4.84 -9.51,8.49 -15.88,-4.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#880000;stroke:#000000;stroke-opacity:0.4"
+           id="path516" />
+        <path
+           d="m 145.18,244.21 9.51,-8.49 -0.14,-15.78 -9.56,8.42 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path517" />
+        <path
+           d="m 145.18,244.21 -0.19,-15.85 -15.95,-4.88 0.26,15.81 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path518" />
+      </g>
+      <g
+         id="Poly3DCollection_189">
+        <path
+           d="m 112.87,202.73 9.76,-8.2 0.29,15.85 -9.7,8.27 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path519" />
+        <path
+           d="m 112.87,202.73 15.9,4.79 9.68,-8.27 -15.82,-4.72 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path520" />
+        <path
+           d="m 129.04,223.48 -0.27,-15.96 -15.9,-4.79 0.35,15.92 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path521" />
+      </g>
+      <g
+         id="Poly3DCollection_190">
+        <path
+           d="m 170.56,224.79 9.35,-8.37 v -15.9 l -9.39,8.29 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path522" />
+        <path
+           d="m 154.4,204.01 16.09,4.8 9.39,-8.29 -16,-4.73 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path523" />
+        <path
+           d="m 170.56,224.79 -0.1,-15.98 -16.09,-4.8 0.15,15.93 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path524" />
+      </g>
+      <g
+         id="Poly3DCollection_191">
+        <path
+           d="m 154.4,204.01 9.48,-8.22 -0.1,-16.01 -9.52,8.15 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path525" />
+        <path
+           d="m 138.23,183.21 16.03,4.72 9.52,-8.15 -15.96,-4.64 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path526" />
+        <path
+           d="m 154.4,204.01 -0.14,-16.08 -16.03,-4.72 0.22,16.04 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path527" />
+      </g>
+      <g
+         id="Poly3DCollection_192">
+        <path
+           d="m 144.99,228.36 9.56,-8.42 -0.15,-15.93 -9.61,8.34 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#6a0000;stroke:#000000;stroke-opacity:0.4"
+           id="path528" />
+        <path
+           d="m 128.77,207.52 16.02,4.83 9.61,-8.34 -15.95,-4.76 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#c30000;stroke:#000000;stroke-opacity:0.4"
+           id="path529" />
+        <path
+           d="m 144.99,228.36 -0.2,-16.01 -16.02,-4.83 0.27,15.96 z"
+           clip-path="url(#pde917c688e)"
+           style="fill:#e10000;stroke:#000000;stroke-opacity:0.4"
+           id="path530" />
+      </g>
+    </g>
+  </g>
+  <defs
+     id="defs530">
+    <clipPath
+       id="pde917c688e">
+      <rect
+         x="0"
+         y="0"
+         width="360"
+         height="360"
+         id="rect530" />
+    </clipPath>
+  </defs>
+</svg>

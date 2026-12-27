@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Snowflake tilings</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="/css/style.css" rel="stylesheet">
+  </head>
+  <body class="main-content" lang="en">
+    <script src="/js/Color.js"></script>
+    <script src="/css/palettize.js"></script>
+    <script src="/js/particles.js"></script>
+    <script src="/js/SVGRequests.js"></script>
+    
+    <a class="basic-btn home-btn" href="/">home</a>
+    
+    <header id="main-header">
+      <h1>Snowflake tilings</h1>
+    </header>
+		<script src="/js/themes.js"></script>
+    <script src="/js/languages.js" data-page-languages="en"></script>
+
+    <p>It turns out that it's possible to tile the plane with congruent shapes that have dihedral symmetry.</p>
+
+    <a href="https://ists-cilveks.github.io/Snowflake-tilings/"><img class="mini-img" src="../img/snowflake.svg" alt=""> I made an app for drawing tilable snowflakes<noscript> (requires JavaScript)</noscript></a>
+
+    <h2>Inspiration</h2>
+    <p>While cutting gingerbread cookies with a snowflake shaped cutter I noticed that sometimes the branches lined up pretty nicely. I got to thinking: I could design a shape where the branches match exactly. Maybe I could fill the whole plane with copies of the same snowflake so that no gaps are left?</p>
+    <p>I tried a bit with pen and paper but couldn't manage to make a snowflake that tiles the plane. I looked online and didn't find anything useful either.</p>
+    <p>Later my highschool needed everyone to write a little research work, so I got to working on this problem.</p>
+    
+    <h2>Combinatorics on words</h2>
+    <p>Eventually I stumbled upon the paper <cite>Combinatorial Properties of Double Square Tiles</cite> which solves a problem that looks very different, but some of the tiles they found are solutions to the problem I was looking at, only instead of 6 branches, the snowflakes have 4 branches. In the case of polyominoes their problem is much more general – shapes like the S tetramino are solutions. But I found a way to apply it to other tilings (including hyperbolic and spherical) and get rid of the non mirror-symmetrical shapes.</p>
+
+    <!-- <div class="gallery-container2"> -->
+      <!-- <figure class="gallery-el"> -->
+      <figure>
+        <div class="centered invert-in-dark-mode"><img src="img/boundary words.png" alt="A snowflake with 18 edges. Its outline has an arrow going around it and the edges are labeled 0, 1, 0, 1, 2 and so on." style="max-width: 12em;" class="gallery-img"></div>
+        <figcaption>Example of a snowflake whose boundary is described by the word 010121232343454505.</figcaption>
+      </figure>
+
+      <!-- <figure class="gallery-el">
+        <div style="display: block;" class="centered invert-in-dark-mode"><img src="img/boundary words.png" alt="A snowflake with 18 edges. Its outline has an arrow going around it and the edges are labeled 0, 1, 0, 1, 2 and so on." height="200"></div>
+        <figcaption>Example of a snowflake whose boundary is described by the word 010121232343454505.</figcaption>
+      </figure> -->
+    <!-- </div> -->
+
+    <figure>
+      <div class="centered gallery-el"><img src="img/operators.png" alt="Five snowflake boundaries with labeled arrows going between them. There is a relatively simple snowflake in the center. An arrow labeled Swap 0 connects to a slightly more complex snowflake on the left. Since Swap 0 is its own inverse, the arrow goes both ways. Similarly, there is a double sided arrow to a slightly simpler snowflake on the right. Two more arrows point from the central snowflake to two snowflakes that are more complex. They are labeled Extend 0 and Extend 1, and there are arrows in the opposite direction labeled respectively Trim 0 and Trim 1. " class="gallery-img" style="min-width: 30em; max-width: 40em;"></div>
+      <figcaption>Extend and Swap operators applied to one snowflake, as well as the inverse Trim operators.</figcaption>
+    </figure>
+    
+    <h2>Generalizing to 3D</h2>
+    <p>The simplest case here would be finding a tiling of R<sup>3</sup> by pansymmetric polycubes, where pansymmetric means that it has all the same symmetries that a cube has. I tried on and off to find examples, but it really got going when I decided to write my bachelor's thesis on it.</p>
+    <p>Quite quicky I found that the monocube (just a single cube) and the pansymmetric heptacube C<sub>1</sub> tile space. I had a lot of trouble finding any examples, but while writing a brute force program I got to thinking about whether a polycube with holes in it could tile space, and I found an example. Then I noticed you can take its complement (which makes what I call C<sub>2</sub>), and also that you can combine multiple of them together to get the new tilable pansymmetric polycube C<sub>1</sub>rC<sub>2</sub>! After that I constructed many more examples, though most of them have holes, so they're not as nice.</p>
+
+    <div class="gallery-container">
+      <figure class="gallery-el">
+        <div style="display: block;" class="centered"><img src="img/colored cross.svg" alt="A cross shaped polycube made by attaching a cube to each face of a central cube. Each cube is a different color."></div>
+        <figcaption>The polycube C<sub>1</sub></figcaption>
+      </figure>
+
+      <figure class="gallery-el">
+        <div style="display: block;" class="centered"><img src="img/thick cross.svg" alt="A cross shaped polycube made of a 2 by 2 by 2 cube which has each of its faces extruded by 1 unit."></div>
+        <figcaption>The polycube C<sub>2</sub></figcaption>
+      </figure>
+      
+      <figure class="gallery-el">
+        <div style="display: block;" class="centered"><img src="img/colored cross replacement.svg" alt="A complex polycube that looks like a cross with long arms that each have a crosses at the end. The center and all the arms are different colors."></div>
+        <figcaption>The composite polycube C<sub>1</sub>rC<sub>2</sub>. It's made by replacing each cell of C<sub>1</sub> with a copy of C<sub>2</sub>. The colors show which cell of C<sub>1</sub> was replaced.</figcaption>
+      </figure>
+    </div>
+    
+  </body>
+</html>
