@@ -1,30 +1,19 @@
-
-/* #sike-pona a {
-  color: inherit;
-} */
-
 #sike-pona {
   height: 100%;
-  margin: 0;
-  box-sizing: border-box;
-  font-size: 1.1em;
-
   display: flex;
+  justify-content: center;
 
-  padding: 0.5em;
+  margin: 0.5em;
+  text-align: center;
 
   flex-wrap: wrap;
-  justify-content: space-evenly;
-  align-content: center;
+  justify-content: space-between;
 }
 
-#sike-pona #left { text-align: left; }
-#sike-pona #mid { text-align: center; }
-#sike-pona #right { text-align: right; }
-
-#sike-pona #left, #sike-pona #right {
+#sike-pona * {
   flex-grow: 1;
   flex-basis: 0;
+  white-space: nowrap;
 }
 
 #sike-pona .tokipona {
@@ -33,7 +22,6 @@
   vertical-align: text-top;
   animation: swim .7s infinite forwards linear;
   transform-origin: 50% 80%;
-
 }
 
 @keyframes swim {
